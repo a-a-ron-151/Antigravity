@@ -1,8 +1,10 @@
 # Antigravity Workspace Handoff Context (PC → Mac)
 
-**Generated:** 2026-11-26  
+**Updated:** 2026-11-26  
+**GitHub Repository:** `https://github.com/a-a-ron-151/Antigravity.git` (`main` branch)  
 **Original Workspace (Windows):** `w:\General_User_Data\amcmilla\antigravity`  
-**How to use on Mac:** Open this folder in Antigravity on macOS and start a new conversation with:  
+
+**How to use on Mac:** Clone the repo, open the folder in Antigravity on macOS, and start a new chat with:
 > *"Read `@HANDOFF_CONTEXT.md` to get up to speed on all my projects."*
 
 ---
@@ -40,68 +42,80 @@ A complete, production-ready LiDAR (`.laz`/`.las`) → Building Footprint extrac
    - **Backend (`mobile_app/backend/`):**
      - `modal_app.py`: Split lightweight `web_image` (fast ~1–2s wake-up) + 4-vCPU / 8-GB-RAM `worker_image`, `modal.Dict` (`bc-lidar-job-state`), `modal.Volume` (`bc-lidar-job-results`).
      - `api.py` + `Dockerfile`: Ready for Google Cloud Run, Oracle Cloud Always Free (Toronto/Montreal), or local testing.
-   - **Note:** After our latest `extract_buildings_opensource.py` recall upgrade (last returns + 2D curvature + solid-roof veg protection), remember to redeploy `modal_app.py` from Mac if not yet redeployed on PC!
-
-### Verified Live BC Open Data Endpoints (Anonymous, Zero API Keys)
-- **BC LidarBC S3 Bucket:** `https://nrs.objectstore.gov.bc.ca/gdwuts/`
-  - Contains `pointcloud/` (1:2,500 `.laz` sub-tiles), `dem/` (full 1:20,000 1 m bare-earth GeoTIFF, ~450 MB per ~165 km² sheet!), `dsm/`, and `chm/` (1 m canopy height).
-- **GeoBC Public Orthophoto WMS:** `https://openmaps.gov.bc.ca/ecwp/ecw_wms.dll` (WMS 1.1.1, layer `IMAGES`, 3-band RGB).
-- **DataBC Public WFS 2.0.0:** `https://openmaps.gov.bc.ca/geo/pub/ows`
-  - `pub:WHSE_IMAGERY_AND_BASE_MAPS.MOT_ROAD_STRUCTURE_SP` (MoTI Bridges & Overpasses)
-  - `pub:WHSE_BASEMAPPING.DRA_DGTL_ROAD_ATLAS_MPAR_SP` (Digital Road Atlas)
-  - `pub:WHSE_BASEMAPPING.GBA_RAILWAY_TRACKS_SP` (BC Railway Tracks)
-  - `pub:WHSE_BASEMAPPING.FWA_STREAM_NETWORKS_SP` (Freshwater Atlas rivers/streams — planned for 3D outdoor rec app)
-
-### Planned Next Project / Idea (Not Yet Built)
-- **BC 3D LiDAR Outdoor Rec App (Hiking & Canoe/Kayak River-Drop Planner):**
-  - Uses GeoBC's pre-built 1 m `dem/` (and `chm/`) GeoTIFFs from `gdwuts` (~165× smaller & >100× faster than raw `.laz` point clouds — handles 50–500+ km² watersheds/rivers in seconds!).
-  - **MapLibre GL JS 3D Terrain** draped with GeoBC Ortho / Satellite / 1 m Bare-Earth Hillshade / Slope-Angle Shading (30°–45° avalanche & >50° cliffs).
-  - **Paddling mode:** Snap put-in / take-out to BC Freshwater Atlas rivers → monotonic-smoothed 1 m elevation drop profile (`m/km` gradient, rapid/ledge highlights) + portage scouting under canopy.
-  - **Hiking mode:** Tap-to-route elevation profile, Tobler hiking time, GPX export (Gaia / Garmin / Avenza).
-  - Deployable on the exact same `amac151` Modal account.
+6. **Live Province-Wide LidarBC Map Sheet Inventory (`LidarBC_20k_MapSheets.csv` & `LidarBC_5k_MapSheets.csv`)**
+   - Crawled all **409,339 objects (77.52 TB)** across **65** 1:250k blocks and **240** year folders on `gdwuts` (0 unmatched files, including legacy 2015/2016 compact filenames):
+     - **3,175** 1:20,000 map sheets (3,113 with pre-built 1 m DEMs; 1,130 GB total raw 1 m DEMs)
+     - **40,273** 1:5,000 map sheets (39,950 with DEM coverage; 90% with DSM coverage)
 
 ---
 
-## Project 2: Medication Schedule Tracker App (`med_app/`)
+## Project 2: BC 1m LiDAR Outdoor Recreation App (`outdoor_app_ideas/`)
 
-- **Status:** Early planning / folder created (`med_app/` is currently empty).
+Planning & regional-pack design for a mobile **Backcountry Camping, Overlanding, Bikepacking, Hiking & Canoe/Kayak River-Drop** app built on GeoBC's pre-built 1 m `dem/`, `dsm/`, and `chm/` GeoTIFFs (~165× smaller and >100× faster than raw `.laz` point clouds!).
+
+### Files Built in `outdoor_app_ideas/`
+- `README.md` — Technical architecture: MapLibre GL JS 3D terrain (Terrain-RGB tiles from 1 m `dem/`), bare-earth hillshade, 30°–45° avalanche & >50° cliff slope shading, `chm/` canopy height, **Freshwater Atlas river-drop gradient profiles** (with downstream monotonic smoothing for rapids/ledges & portage scouting), hiking profiles + GPX/KML export, and Modal free-tier hosting.
+- `REGIONS.md` — Commercial & rollout pack plan dividing all **40,273** 1:5k and **3,175** 1:20k sheets into **8 BC Regions (`R1`–`R8`)** and **25 Sub-Regions** with water-boundary splits across `092f`, `092k`, and `092g` (Strait of Georgia / Johnstone Strait):
+  - **Tier 1 - MVP (`R1` — Vancouver Island & Gulf Islands):** 2,840 5k sheets (2,798 DEM, 79% DSM), 256 20k sheets (240 DEM), **63.5 GB raw 1 m DEM** across 6 sub-regions (South Island & Gulf Islands, Cowichan & South West Coast, Mid-Island & West Coast, Nootka & Kyuquot, North Island & Discovery Islands, North Island & Cape Scott).
+  - **Tier 2 - High Demand (`R2` South Coast / Sea-to-Sky, `R3` Thompson-Okanagan & Shuswap, `R4` Kootenays & Columbia Valley).**
+  - **Tier 3/4 - Interior & Expedition (`R5` Cariboo-Chilcotin, `R6` Central Interior & Robson Valley, `R7` Northwest / Skeena / Haida Gwaii, `R8` Peace & Alaska Hwy).**
+  - Feature badges (`terrain_tier`): `HD Terrain + Canopy` (DEM + DSM: campability, brush-in detection, Starlink/solar sky-view), `HD Terrain Only` (bare-earth hillshade, slope, flat spots, wetness), `Pointcloud Only`.
+- `LidarBC_20k_MapSheets.csv` & `LidarBC_5k_MapSheets.csv` — Raw availability CSVs.
+- `LidarBC_20k_MapSheets_regions.csv` & `LidarBC_5k_MapSheets_regions.csv` — Enriched CSVs with `region_id`, `region_name`, `sub_region`, `launch_tier`, and `terrain_tier`.
+
+### Verified Free BC Open Data Endpoints (Anonymous, Zero API Keys)
+- **BC LidarBC S3 Bucket:** `https://nrs.objectstore.gov.bc.ca/gdwuts/` (`pointcloud/`, `dem/`, `dsm/`, `chm/`)
+- **GeoBC Public Orthophoto WMS:** `https://openmaps.gov.bc.ca/ecwp/ecw_wms.dll` (WMS 1.1.1, layer `IMAGES`, 3-band RGB)
+- **DataBC Public WFS 2.0.0:** `https://openmaps.gov.bc.ca/geo/pub/ows`
+  - `pub:WHSE_IMAGERY_AND_BASE_MAPS.MOT_ROAD_STRUCTURE_SP` (MoTI Bridges & Overpasses)
+  - `pub:WHSE_BASEMAPPING.DRA_DGTL_ROAD_ATLAS_MPAR_SP` (Digital Road Atlas / FSRs)
+  - `pub:WHSE_BASEMAPPING.GBA_RAILWAY_TRACKS_SP` (BC Railway Tracks)
+  - `pub:WHSE_BASEMAPPING.FWA_STREAM_NETWORKS_SP` (Freshwater Atlas rivers/streams)
+
+---
+
+## Project 3: Medication Schedule Tracker App (`med_app/`)
+
+- **Status:** Early planning / folder created (`med_app/.gitkeep`).
 - **Goal:** Help the user's partner manage a complex medication schedule:
   - Flexible recurring/complex dose timing & reminders
   - What to take each medication with (food, empty stomach, water, food conflicts)
   - Possible side effects & drug-to-drug interaction checking
-- **Prior discussion:** Evaluated existing apps (Medisafe, Apple Health Medications, MyTherapy); user created `med_app/` to potentially design/build a custom lightweight mobile/PWA medication tracker tailored to her exact routine.
+- **Prior discussion:** Evaluated Medisafe, Apple Health Medications, and MyTherapy; ready to design/build a custom lightweight mobile PWA medication tracker tailored to her routine.
 
 ---
 
-## Project 3: DIY Thuma Classic Queen Bed Build Guide (`Thuma_Queen_Bed_Build_Guide.pdf`)
+## Project 4: DIY Thuma Classic Queen Bed Build Guide (`Thuma_Queen_Bed_Build_Guide.pdf`)
 
-- **Status:** Completed PDF guide saved at workspace root (`Thuma_Queen_Bed_Build_Guide.pdf`, 1.28 MB).
-- **Details:** Step-by-step woodworking build guide recreating the Thuma Classic Queen Bed, including 3D CAD drawings with dimension labels, detailed joinery process (including Process A2 & saw blade guidance).
+- **Status:** Completed PDF guide saved at workspace root (`1.28 MB`).
+- **Details:** Step-by-step woodworking build guide recreating the Thuma Classic Queen Bed with 3D CAD drawings, dimension labels, and detailed joinery (including Process A2 & saw blade guidance).
 
 ---
 
 ## Workspace Reference File (`FMPDataCatalog_MasterTracker 2025.xlsx`)
 
-- Included in workspace root (0.14 MB).
+- Included at workspace root (`0.14 MB`).
 
 ---
 
 ## Quick Mac Setup Commands
 
 ```bash
-cd ~/path/to/antigravity/Lidar_building_footprints
+# 1. Clone your repository on Mac
+git clone https://github.com/a-a-ron-151/Antigravity.git
+cd Antigravity/Lidar_building_footprints
 
-# 1. Create a Python virtual environment
+# 2. Create a Python virtual environment
 python3 -m venv .venv
 source .venv/bin/activate
 
-# 2. Connect Mac to existing Modal account (amac151) & redeploy latest mobile app
+# 3. Connect Mac to existing Modal account (amac151) & deploy updates
 pip install modal
 modal setup
 cd mobile_app/backend
 modal deploy modal_app.py
 
-# 3. (Optional) Install open-source LiDAR CLI dependencies to run locally on Mac
+# 4. (Optional) Install open-source LiDAR CLI dependencies to run locally on Mac
 cd ../..
 pip install -r requirements_opensource.txt
 ```
