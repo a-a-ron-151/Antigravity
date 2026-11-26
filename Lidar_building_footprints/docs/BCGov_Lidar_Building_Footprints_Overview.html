@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LiDAR Building Footprint Extraction — Executive &amp; User Overview | Province of British Columbia</title>
+  <style>
+    :root {
+      --bc-blue: #003366;
+      --bc-blue-mid: #1A5A96;
+      --bc-blue-soft: #38598A;
+      --bc-gold: #FCBA19;
+      --bc-gold-tint: #FEF6E0;
+      --bc-info-bg: #EBF4FA;
+      --bc-info-border: #1A5A96;
+      --bc-success-bg: #EAF5EC;
+      --bc-success: #2E8540;
+      --bc-text: #313132;
+      --bc-muted: #606060;
+      --bc-border: #D8D8D8;
+      --bc-surface: #F7F8FA;
+      --bc-white: #FFFFFF;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: #ECEFF3;
+      color: var(--bc-text);
+      font-family: "BC Sans", "Noto Sans", "Segoe UI", Calibri, Arial, sans-serif;
+      font-size: 15px;
+      line-height: 1.6;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .page-shell {
+      max-width: 960px;
+      margin: 24px auto;
+      background: var(--bc-white);
+      box-shadow: 0 4px 20px rgba(0, 51, 102, 0.10);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+
+    /* BC Gov Top Banner */
+    .bc-header {
+      background: var(--bc-blue);
+      color: var(--bc-white);
+      border-bottom: 5px solid var(--bc-gold);
+      padding: 26px 40px 24px;
+    }
+
+    .bc-header-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .bc-wordmark {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 13px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #D9E6F2;
+      font-weight: 600;
+    }
+
+    .bc-mark-bar {
+      width: 6px;
+      height: 22px;
+      background: var(--bc-gold);
+      border-radius: 1px;
+      display: inline-block;
+    }
+
+    .doc-badge {
+      background: rgba(252, 186, 25, 0.18);
+      border: 1px solid var(--bc-gold);
+      color: #FFE08A;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 3px;
+    }
+
+    .bc-header h1 {
+      margin: 0 0 8px 0;
+      font-size: 30px;
+      line-height: 1.2;
+      font-weight: 700;
+      color: var(--bc-white);
+    }
+
+    .bc-header .subtitle {
+      margin: 0;
+      font-size: 16px;
+      color: #DCE8F5;
+      max-width: 760px;
+    }
+
+    /* Meta strip */
+    .meta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      background: var(--bc-surface);
+      border-bottom: 1px solid var(--bc-border);
+      padding: 12px 40px;
+      font-size: 13px;
+      color: var(--bc-muted);
+    }
+
+    .meta-bar strong { color: var(--bc-blue); }
+
+    /* Main Content */
+    .content {
+      padding: 32px 40px 40px;
+    }
+
+    h2 {
+      color: var(--bc-blue);
+      font-size: 21px;
+      margin: 30px 0 12px 0;
+      padding-bottom: 6px;
+      border-bottom: 2px solid var(--bc-gold);
+      page-break-after: avoid;
+    }
+
+    h2:first-child { margin-top: 0; }
+
+    h3 {
+      color: var(--bc-blue-mid);
+      font-size: 16px;
+      margin: 18px 0 6px 0;
+      page-break-after: avoid;
+    }
+
+    p { margin: 0 0 12px 0; }
+
+    /* Callout boxes */
+    .callout {
+      background: var(--bc-info-bg);
+      border-left: 5px solid var(--bc-info-border);
+      padding: 16px 20px;
+      margin: 18px 0;
+      border-radius: 0 4px 4px 0;
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+
+    .callout.gold {
+      background: var(--bc-gold-tint);
+      border-left-color: var(--bc-gold);
+    }
+
+    .callout.success {
+      background: var(--bc-success-bg);
+      border-left-color: var(--bc-success);
+    }
+
+    .callout-title {
+      font-weight: 700;
+      color: var(--bc-blue);
+      margin-bottom: 4px;
+      font-size: 15px;
+    }
+
+    /* Highlight stat cards */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin: 20px 0 24px;
+    }
+
+    .kpi-card {
+      background: var(--bc-surface);
+      border: 1px solid var(--bc-border);
+      border-top: 4px solid var(--bc-blue);
+      border-radius: 4px;
+      padding: 14px 14px 12px;
+      text-align: center;
+    }
+
+    .kpi-card .kpi-num {
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--bc-blue);
+      line-height: 1.2;
+      margin-bottom: 4px;
+    }
+
+    .kpi-card .kpi-label {
+      font-size: 12.5px;
+      color: var(--bc-muted);
+      line-height: 1.35;
+    }
+
+    /* Feature cards */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin: 16px 0 20px;
+    }
+
+    .card {
+      background: var(--bc-white);
+      border: 1px solid var(--bc-border);
+      border-radius: 4px;
+      padding: 16px 18px;
+      page-break-inside: avoid;
+    }
+
+    .card h3 {
+      margin-top: 0;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .pill {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 2px 8px;
+      border-radius: 3px;
+      background: var(--bc-blue);
+      color: var(--bc-white);
+    }
+
+    .pill.gold {
+      background: var(--bc-gold);
+      color: var(--bc-blue);
+    }
+
+    /* Step list */
+    .steps {
+      list-style: none;
+      padding: 0;
+      margin: 16px 0 20px;
+    }
+
+    .steps li {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      padding: 12px 16px;
+      margin-bottom: 10px;
+      background: var(--bc-surface);
+      border: 1px solid var(--bc-border);
+      border-radius: 4px;
+      page-break-inside: avoid;
+    }
+
+    .step-num {
+      flex: 0 0 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: var(--bc-blue);
+      color: var(--bc-white);
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 15px;
+      border: 2px solid var(--bc-gold);
+    }
+
+    /* Tables */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0 20px;
+      font-size: 14px;
+      page-break-inside: avoid;
+    }
+
+    thead th {
+      background: var(--bc-blue);
+      color: var(--bc-white);
+      text-align: left;
+      padding: 10px 12px;
+      font-weight: 600;
+    }
+
+    tbody td {
+      padding: 9px 12px;
+      border-bottom: 1px solid var(--bc-border);
+      vertical-align: top;
+    }
+
+    tbody tr:nth-child(even) {
+      background: var(--bc-surface);
+    }
+
+    /* Diagram container */
+    .diagram-box {
+      background: var(--bc-surface);
+      border: 1px solid var(--bc-border);
+      border-radius: 4px;
+      padding: 18px 14px 12px;
+      margin: 16px 0 22px;
+      text-align: center;
+      page-break-inside: avoid;
+    }
+
+    .diagram-caption {
+      font-size: 12.5px;
+      color: var(--bc-muted);
+      margin-top: 8px;
+    }
+
+    /* Footer */
+    .bc-footer {
+      background: var(--bc-blue);
+      color: #D9E6F2;
+      border-top: 4px solid var(--bc-gold);
+      padding: 16px 40px;
+      font-size: 12.5px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    @media (max-width: 720px) {
+      .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+      .card-grid { grid-template-columns: 1fr; }
+      .bc-header, .meta-bar, .content, .bc-footer { padding-left: 20px; padding-right: 20px; }
+    }
+
+    @media print {
+      @page { size: letter; margin: 0.55in; }
+      html, body { background: #FFFFFF; font-size: 11pt; }
+      .page-shell { margin: 0; box-shadow: none; border-radius: 0; max-width: 100%; }
+      .bc-header { padding: 18px 24px 16px; }
+      .meta-bar { padding: 8px 24px; }
+      .content { padding: 20px 24px 24px; }
+      .bc-footer { padding: 10px 24px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-shell">
+    <!-- BC Gov Banner -->
+    <header class="bc-header">
+      <div class="bc-header-top">
+        <div class="bc-wordmark">
+          <span class="bc-mark-bar"></span>
+          <span>Province of British Columbia &nbsp;|&nbsp; Geospatial &amp; LiDAR Services</span>
+        </div>
+        <span class="doc-badge">Executive &amp; User Overview</span>
+      </div>
+      <h1>Automated LiDAR Building Footprint Extraction</h1>
+      <p class="subtitle">
+        Turning Province-wide 3D LiDAR elevation data into clean, accurate building outlines, roof heights,
+        and Google Earth maps — automatically, anywhere in British Columbia.
+      </p>
+    </header>
+
+    <div class="meta-bar">
+      <div><strong>Audience:</strong> Managers, Planners, Analysts &amp; Non-Technical Users</div>
+      <div><strong>Coverage:</strong> Province-wide BC (LidarBC Open Data)</div>
+      <div><strong>Tools Supported:</strong> ArcGIS Pro &amp; Free Open-Source Edition</div>
+      <div><strong>Updated:</strong> November 2026</div>
+    </div>
+
+    <main class="content">
+      <h2>1. What This Tool Does</h2>
+      <p>
+        Mapping every house, barn, shed, and commercial building across a community or wildfire-interface zone
+        traditionally requires hours of manual tracing over aerial photographs. This tool automates the entire
+        process: you simply <strong>draw an Area of Interest (AOI) on a map</strong>, and the tool automatically
+        fetches the newest Province of BC 3D laser-scan (LiDAR) data for that area, identifies every structure,
+        squares off the roof outlines, measures each building's height, and delivers map-ready files.
+      </p>
+
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-num">Zero</div>
+          <div class="kpi-label">Manual LiDAR file downloads required inside BC</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-num">3 Outputs</div>
+          <div class="kpi-label">Building Polygons, Interior Points &amp; Google Earth KML</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-num">3-Layer</div>
+          <div class="kpi-label">Automatic removal of trees, bridges &amp; forest noise</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-num">2 Editions</div>
+          <div class="kpi-label">ArcGIS Pro Toolbox &amp; Zero-License Open-Source CLI</div>
+        </div>
+      </div>
+
+      <div class="callout gold">
+        <div class="callout-title">Built for BC Rural &amp; Wildland–Urban Interface (WUI) Landscapes</div>
+        Standard building-extraction tools often confuse dense coastal conifers or highway bridges with buildings.
+        This suite connects directly to free Province of BC open datasets — <strong>LidarBC</strong>,
+        <strong>GeoBC Orthophotos</strong>, the <strong>BC Digital Road Atlas</strong>, and
+        <strong>BC Ministry of Transportation Bridges</strong> — to keep real rural structures (houses, barns, silos,
+        and yard sheds) while automatically filtering out forest canopy and bridges.
+      </div>
+
+      <h2>2. How It Works at a Glance</h2>
+      <div class="diagram-box">
+        <svg viewBox="0 0 860 155" width="100%" height="auto" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="4-step workflow from Area of Interest to map-ready building footprints">
+          <defs>
+            <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="#1A5A96"/>
+            </marker>
+          </defs>
+          <!-- Box 1 -->
+          <rect x="10" y="18" width="185" height="112" rx="6" fill="#003366"/>
+          <rect x="10" y="18" width="185" height="6" rx="2" fill="#FCBA19"/>
+          <text x="102" y="48" text-anchor="middle" fill="#FCBA19" font-size="11" font-weight="700">STEP 1</text>
+          <text x="102" y="69" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">Define Study Area</text>
+          <text x="102" y="90" text-anchor="middle" fill="#DCE8F5" font-size="11.5">Draw on map, pick a layer,</text>
+          <text x="102" y="106" text-anchor="middle" fill="#DCE8F5" font-size="11.5">or upload KML / GeoJSON</text>
+
+          <line x1="198" y1="74" x2="225" y2="74" stroke="#1A5A96" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+          <!-- Box 2 -->
+          <rect x="230" y="18" width="185" height="112" rx="6" fill="#1A5A96"/>
+          <rect x="230" y="18" width="185" height="6" rx="2" fill="#FCBA19"/>
+          <text x="322" y="48" text-anchor="middle" fill="#FCBA19" font-size="11" font-weight="700">STEP 2</text>
+          <text x="322" y="69" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">Auto-Stream LiDAR</text>
+          <text x="322" y="90" text-anchor="middle" fill="#DCE8F5" font-size="11.5">Finds BC LidarBC tiles,</text>
+          <text x="322" y="106" text-anchor="middle" fill="#DCE8F5" font-size="11.5">processes 1 tile at a time</text>
+
+          <line x1="418" y1="74" x2="445" y2="74" stroke="#1A5A96" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+          <!-- Box 3 -->
+          <rect x="450" y="18" width="185" height="112" rx="6" fill="#1A5A96"/>
+          <rect x="450" y="18" width="185" height="6" rx="2" fill="#FCBA19"/>
+          <text x="542" y="48" text-anchor="middle" fill="#FCBA19" font-size="11" font-weight="700">STEP 3</text>
+          <text x="542" y="69" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">Clean &amp; Verify</text>
+          <text x="542" y="90" text-anchor="middle" fill="#DCE8F5" font-size="11.5">Squares roofs, keeps silos,</text>
+          <text x="542" y="106" text-anchor="middle" fill="#DCE8F5" font-size="11.5">drops trees &amp; bridges</text>
+
+          <line x1="638" y1="74" x2="665" y2="74" stroke="#1A5A96" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+          <!-- Box 4 -->
+          <rect x="670" y="18" width="180" height="112" rx="6" fill="#2E8540"/>
+          <rect x="670" y="18" width="180" height="6" rx="2" fill="#FCBA19"/>
+          <text x="760" y="48" text-anchor="middle" fill="#FFE08A" font-size="11" font-weight="700">STEP 4</text>
+          <text x="760" y="69" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">Deliver Outputs</text>
+          <text x="760" y="90" text-anchor="middle" fill="#E9F7EC" font-size="11.5">Footprints, Points, Heights</text>
+          <text x="760" y="106" text-anchor="middle" fill="#E9F7EC" font-size="11.5">&amp; Google Earth KML</text>
+        </svg>
+        <div class="diagram-caption">
+          Temporary LiDAR downloads are automatically discarded after each tile, so even 30+ tile regions run cleanly without filling up hard drives.
+        </div>
+      </div>
+
+      <h2>3. Key Benefits &amp; Quality Safeguards</h2>
+      <div class="card-grid">
+        <div class="card">
+          <h3><span class="pill">Automatic</span> Zero-Download BC LiDAR Access</h3>
+          <p>
+            Instead of manually browsing and downloading dozens of gigabytes of LiDAR tiles, simply draw a boundary
+            anywhere in BC with LidarBC coverage. The tool finds the newest flights, downloads one tile at a time,
+            extracts buildings seamlessly across tile borders, and deletes temporary files as it goes.
+          </p>
+        </div>
+        <div class="card">
+          <h3><span class="pill gold">Quality</span> Tree &amp; Canopy Removal</h3>
+          <p>
+            Dense trees can sometimes look like roofs in 3D scans. The tool automatically checks free GeoBC aerial
+            imagery to measure how "green" each candidate shape is, removing tree-canopy false alarms while keeping
+            actual roofs intact.
+          </p>
+        </div>
+        <div class="card">
+          <h3><span class="pill gold">Quality</span> Bridge &amp; Overpass Exclusion</h3>
+          <p>
+            Highway overpasses, rural Forest Service Road bridges, rail trestles, and private creek bridges are
+            automatically filtered out using official BC Ministry of Transportation bridge records, BC Digital Road
+            Atlas centerlines, and 3D ground-approach checks.
+          </p>
+        </div>
+        <div class="card">
+          <h3><span class="pill">Smart Shapes</span> Houses, Barns, Sheds &amp; Silos</h3>
+          <p>
+            Rectangular buildings are squared into crisp architectural footprints, while round structures such as
+            farm silos and water tanks are automatically recognized and kept circular rather than forced into squares.
+          </p>
+        </div>
+      </div>
+
+      <h2>4. Two Ways to Use It</h2>
+      <table>
+        <thead>
+          <tr>
+            <th style="width: 24%;">Option</th>
+            <th style="width: 26%;">Best For</th>
+            <th style="width: 50%;">How You Use It</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>ArcGIS Pro Toolbox</strong><br /><span style="color:#606060;font-size:12.5px;">(Desktop Point-and-Click)</span></td>
+            <td>GIS staff &amp; analysts already working in ArcGIS Pro</td>
+            <td>
+              Add the toolbox in ArcGIS Pro, click the <strong>pencil icon</strong> to sketch an area directly on
+              your map (or pick an existing boundary layer / selected parcel), choose an output name, and click
+              <strong>Run</strong>. Results are added straight to your map.
+            </td>
+          </tr>
+          <tr>
+            <td><strong>Open-Source Edition</strong><br /><span style="color:#606060;font-size:12.5px;">(No Esri License Required)</span></td>
+            <td>Staff without ArcGIS Pro, automated servers, or quick batch jobs</td>
+            <td>
+              Draw an area in any free web map (such as <em>geojson.io</em> or Google Earth), save it as a
+              <code>.geojson</code> or <code>.kml</code> file, and run a single command to produce GeoPackage,
+              Shapefile, File Geodatabase, and Google Earth KML outputs.
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>5. Running in ArcGIS Pro (4 Simple Steps)</h2>
+      <ol class="steps">
+        <li>
+          <div class="step-num">1</div>
+          <div>
+            <strong>Open the Tool:</strong> In ArcGIS Pro's <em>Catalog</em> pane, add
+            <code>LidarBuildingFootprints.pyt</code> under Toolboxes and double-click
+            <strong>Extract Building Footprints from LAZ/LAS</strong>.
+          </div>
+        </li>
+        <li>
+          <div class="step-num">2</div>
+          <div>
+            <strong>Choose Your Study Area:</strong> Click the <strong>pencil icon</strong> to draw a polygon right on
+            your map, select an existing polygon layer (optionally checking <em>Use Only Selected Features</em>),
+            or upload a <code>.kml</code> / <code>.kmz</code> / <code>.geojson</code> / <code>.shp</code> file.
+          </div>
+        </li>
+        <li>
+          <div class="step-num">3</div>
+          <div>
+            <strong>Pick Where to Save:</strong> Choose an output name in your project geodatabase (for example,
+            <code>Project.gdb\Community_Buildings</code>). Leave <em>Input LAZ Files</em> blank to auto-download
+            the newest BC LidarBC data automatically.
+          </div>
+        </li>
+        <li>
+          <div class="step-num">4</div>
+          <div>
+            <strong>Click Run &amp; Review:</strong> Your building footprints and roof-center points appear on the
+            map automatically, and a ready-to-share Google Earth <code>.kml</code> file is saved right beside your
+            geodatabase.
+          </div>
+        </li>
+      </ol>
+
+      <h2>6. What You Receive (Outputs Explained)</h2>
+      <p>Every run automatically creates three synchronized deliverables using the same building IDs and measurements:</p>
+      <table>
+        <thead>
+          <tr>
+            <th style="width: 26%;">Deliverable</th>
+            <th style="width: 34%;">What It Looks Like</th>
+            <th style="width: 40%;">Typical Uses</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Building Footprints</strong><br />(Polygons)</td>
+            <td>Clean, squared building outlines (and circles for silos/tanks) with height &amp; area attributes.</td>
+            <td>Site planning, wildfire structure-protection maps, 3D city scenes, parcel inventory.</td>
+          </tr>
+          <tr>
+            <td><strong>Building Points</strong><br />(<code>_points</code>)</td>
+            <td>One point guaranteed to sit inside every building footprint, carrying all the same attributes.</td>
+            <td>Structure counts, address matching, emergency dispatch lists, heat maps.</td>
+          </tr>
+          <tr>
+            <td><strong>Google Earth File</strong><br />(<code>.kml</code>)</td>
+            <td>Self-contained styled map file with clickable pop-up cards showing area and building height.</td>
+            <td>Instant sharing with field crews, local governments, stakeholders, or leadership without GIS software.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>Information Recorded for Every Building</h3>
+      <p>
+        Each building automatically includes its unique <strong>Building ID</strong>, <strong>Footprint Area (m²)</strong>,
+        <strong>Perimeter (m)</strong>, <strong>Shape Type</strong> (Polygon or Circle), <strong>Ground Elevation</strong>,
+        <strong>Roof Elevation</strong> (minimum, mean, and peak ridge), and <strong>Estimated Building Height</strong>
+        (both peak and average height above ground — ready for instant 3D extrusion).
+      </p>
+
+      <h2>7. Frequently Asked Questions</h2>
+      <div class="callout">
+        <div class="callout-title">How large an area can I run at once?</div>
+        Because the tool downloads and processes one LiDAR tile at a time and cleans up scratch files between tiles,
+        you can run anything from a single rural property up to a 30–60+ tile watershed or community without running
+        out of disk space. Very large areas simply take proportionally longer to download and process.
+      </div>
+      <div class="callout success">
+        <div class="callout-title">Does it work if I am offline or have my own LiDAR files?</div>
+        Yes. You can point the tool at local <code>.laz</code> or <code>.las</code> files (or an entire folder of
+        tiles). If internet access is unavailable, the online imagery and BC road/bridge checks gracefully step aside
+        and the tool finishes cleanly using built-in offline LiDAR checks. Your original LiDAR files are never modified.
+      </div>
+      <div class="callout">
+        <div class="callout-title">Need deeper technical details?</div>
+        See the companion <strong>Technical Reference &amp; Operations Guide</strong>
+        (<code>BCGov_Lidar_Building_Footprints_Technical_Guide.pdf</code>) for architecture details, algorithm
+        thresholds, external BC Open Data endpoints, command-line parameters, and troubleshooting.
+      </div>
+    </main>
+
+    <footer class="bc-footer">
+      <div>Province of British Columbia &nbsp;|&nbsp; LiDAR Building Footprint Extraction Suite</div>
+      <div>Document Type: Executive &amp; User Overview &nbsp;|&nbsp; November 2026</div>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,11 @@
+# Backend API + Open-Source LiDAR Engine dependencies
+fastapi>=0.111
+uvicorn[standard]>=0.29
+pydantic>=2.7
+laspy[lazrs]>=2.5
+numpy>=1.24
+scipy>=1.11
+rasterio>=1.3
+shapely>=2.0
+geopandas>=0.14
+pyproj>=3.6

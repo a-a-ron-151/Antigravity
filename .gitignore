@@ -1,0 +1,18 @@
+# Large LiDAR point clouds, FGDB binaries & transfer zips
+*.laz
+*.las
+*.zlas
+*.lasd
+*.gdb/
+*.lock
+*.tif
+*.tiff
+*.zip
+
+# Python & OS artifacts
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db
+*.log

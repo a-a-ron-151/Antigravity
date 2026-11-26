@@ -1,0 +1,15 @@
+# Large LiDAR point clouds & temporary GIS artifacts
+*.laz
+*.las
+*.zlas
+*.lasd
+*.gdb/
+*.lock
+*.tif
+*.tiff
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,3186 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>TEST_AOI_Shawnigan_FOOTPRINTS</name>
+    <Style id="buildingFootprintStyle">
+      <LineStyle>
+        <color>ff0055ff</color>
+        <width>1.5</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>8000aaff</color>
+      </PolyStyle>
+    </Style>
+    <Style id="buildingPointStyle">
+      <IconStyle>
+        <color>ff0055ff</color>
+        <scale>0.7</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0.75</scale>
+      </LabelStyle>
+    </Style>
+    <Folder>
+      <name>Building Footprints</name>
+      <Placemark>
+        <name>Building 1</name>
+        <styleUrl>#buildingFootprintStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;1&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;175.5&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;60.81&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;7.86&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;5.68&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;64.74&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;67.47&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;72.6&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;70.42&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>1</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>175.5</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>60.81</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>7.86</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>5.68</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>64.74</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>67.47</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>72.6</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>70.42</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>-123.4445077,48.5168940,0 -123.4447328,48.5168936,0 -123.4447331,48.5169827,0 -123.4444555,48.5169832,0 -123.4444553,48.5169577,0 -123.4445080,48.5169576,0 -123.4445077,48.5168940,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Building 2</name>
+        <styleUrl>#buildingFootprintStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;2&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;150.63&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;56.57&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;5.63&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;4.59&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;52.39&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;55.39&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;58.02&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;56.99&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>2</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>150.63</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>56.57</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>5.63</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>4.59</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>52.39</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>55.39</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>58.02</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>56.99</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>-123.4427086,48.5167918,0 -123.4428088,48.5167974,0 -123.4428012,48.5168576,0 -123.4428251,48.5168589,0 -123.4428215,48.5168874,0 -123.4425734,48.5168737,0 -123.4425822,48.5168040,0 -123.4427062,48.5168108,0 -123.4427086,48.5167918,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Building 3</name>
+        <styleUrl>#buildingFootprintStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;319.13&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;91.22&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;5.94&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;4.86&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;61.47&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;63.6&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;67.41&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;66.33&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>3</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>319.13</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>91.22</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>5.94</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>4.86</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>61.47</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>63.6</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>67.41</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>66.33</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>-123.4438015,48.5168799,0 -123.4437998,48.5169054,0 -123.4438237,48.5169060,0 -123.4438216,48.5169378,0 -123.4436303,48.5169323,0 -123.4436326,48.5168974,0 -123.4435991,48.5168964,0 -123.4435983,48.5169091,0 -123.4435505,48.5169077,0 -123.4435565,48.5168156,0 -123.4436521,48.5168183,0 -123.4436534,48.5167993,0 -123.4437347,48.5168016,0 -123.4437386,48.5167412,0 -123.4438438,48.5167443,0 -123.4438349,48.5168809,0 -123.4438015,48.5168799,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Building 4</name>
+        <styleUrl>#buildingFootprintStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;4&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;19.0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;19.09&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;2.61&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;2.54&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;53.89&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;56.33&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;56.5&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;56.43&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>4</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>19.0</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>19.09</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>2.61</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>2.54</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>53.89</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>56.33</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>56.5</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>56.43</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>-123.4428928,48.5167070,0 -123.4429056,48.5166471,0 -123.4429435,48.5166507,0 -123.4429307,48.5167105,0 -123.4428928,48.5167070,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Building 5</name>
+        <styleUrl>#buildingFootprintStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;5&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;46.0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;27.58&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3.19&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;2.94&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;47.37&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;50.13&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;50.56&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;50.31&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>5</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>46.0</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>27.58</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>3.19</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>2.94</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>47.37</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>50.13</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>50.56</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>50.31</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>-123.4422878,48.5166810,0 -123.4421779,48.5166861,0 -123.4421726,48.5166354,0 -123.4422824,48.5166302,0 -123.4422878,48.5166810,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Building 6</name>
+        <styleUrl>#buildingFootprintStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;6&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;36.0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;36.77&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;5.0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;2.64&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;59.59&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;60.84&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;64.59&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;62.23&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>6</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>36.0</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>36.77</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>5.0</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>2.64</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>59.59</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>60.84</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>64.59</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>62.23</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>-123.4438095,48.5164390,0 -123.4438121,48.5164580,0 -123.4437454,48.5164621,0 -123.4437467,48.5164716,0 -123.4437991,48.5164684,0 -123.4438004,48.5164779,0 -123.4437194,48.5164828,0 -123.4437102,48.5164163,0 -123.4437626,48.5164131,0 -123.4437666,48.5164416,0 -123.4438095,48.5164390,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Building 7</name>
+        <styleUrl>#buildingFootprintStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;7&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;33.75&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;23.33&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3.58&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3.08&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;62.46&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;64.96&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;66.05&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;65.54&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>7</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>33.75</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>23.33</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>3.58</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>3.08</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>62.46</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>64.96</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>66.05</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>65.54</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>-123.4443043,48.5163856,0 -123.4443062,48.5164333,0 -123.4442201,48.5164348,0 -123.4442181,48.5163871,0 -123.4443043,48.5163856,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Building 8</name>
+        <styleUrl>#buildingFootprintStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;8&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;322.63&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;103.24&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;6.43&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;4.53&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;53.02&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;55.72&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;59.44&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;57.55&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>8</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>322.63</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>103.24</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>6.43</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>4.53</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>53.02</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>55.72</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>59.44</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>57.55</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>-123.4428945,48.5164676,0 -123.4429041,48.5163596,0 -123.4432816,48.5163744,0 -123.4432741,48.5164601,0 -123.4433649,48.5164636,0 -123.4433629,48.5164859,0 -123.4431765,48.5164786,0 -123.4431804,48.5164341,0 -123.4430992,48.5164310,0 -123.4430953,48.5164754,0 -123.4428945,48.5164676,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Building 9</name>
+        <styleUrl>#buildingFootprintStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;9&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;35.0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;26.16&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3.52&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;2.61&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;48.06&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;49.88&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;51.58&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;50.68&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>9</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>35.0</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>26.16</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>3.52</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>2.61</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>48.06</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>49.88</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>51.58</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>50.68</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>-123.4425786,48.5163642,0 -123.4425021,48.5163675,0 -123.4424981,48.5163262,0 -123.4426128,48.5163213,0 -123.4426156,48.5163499,0 -123.4425773,48.5163515,0 -123.4425786,48.5163642,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Building 10</name>
+        <styleUrl>#buildingFootprintStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;10&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;295.88&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;106.07&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;6.03&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3.73&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;51.2&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;52.76&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;57.23&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;54.93&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>10</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>295.88</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>106.07</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>6.03</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>3.73</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>51.2</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>52.76</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>57.23</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>54.93</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>-123.4452423,48.5164373,0 -123.4452282,48.5163712,0 -123.4452946,48.5163649,0 -123.4452993,48.5163870,0 -123.4453230,48.5163847,0 -123.4453028,48.5162903,0 -123.4454450,48.5162769,0 -123.4454497,48.5162989,0 -123.4455161,48.5162927,0 -123.4455369,48.5163903,0 -123.4453047,48.5164122,0 -123.4453181,48.5164751,0 -123.4452802,48.5164787,0 -123.4452862,48.5165071,0 -123.4451962,48.5165155,0 -123.4451928,48.5164998,0 -123.4452165,48.5164976,0 -123.4452044,48.5164409,0 -123.4452423,48.5164373,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Building 11</name>
+        <styleUrl>#buildingFootprintStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;11&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;189.12&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;81.32&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;6.91&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;4.58&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;49.6&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;51.76&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;56.52&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;54.19&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>11</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>189.12</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>81.32</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>6.91</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>4.58</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>49.6</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>51.76</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>56.52</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>54.19</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>-123.4427715,48.5162926,0 -123.4428702,48.5162802,0 -123.4428622,48.5162520,0 -123.4429610,48.5162396,0 -123.4429735,48.5162834,0 -123.4429876,48.5162816,0 -123.4429796,48.5162535,0 -123.4430925,48.5162393,0 -123.4431058,48.5162862,0 -123.4430023,48.5162992,0 -123.4430050,48.5163085,0 -123.4429627,48.5163139,0 -123.4429689,48.5163357,0 -123.4427572,48.5163623,0 -123.4427474,48.5163279,0 -123.4427803,48.5163238,0 -123.4427715,48.5162926,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Building 12</name>
+        <styleUrl>#buildingFootprintStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;12&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;150.37&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;53.74&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;5.85&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3.86&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;51.95&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;53.15&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;57.8&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;55.81&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>12</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>150.37</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>53.74</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>5.85</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>3.86</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>51.95</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>53.15</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>57.8</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>55.81</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>-123.4456191,48.5162167,0 -123.4455953,48.5162180,0 -123.4455898,48.5161704,0 -123.4457282,48.5161633,0 -123.4457454,48.5163124,0 -123.4456308,48.5163182,0 -123.4456191,48.5162167,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Building 13</name>
+        <styleUrl>#buildingFootprintStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;13&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;167.5&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;58.69&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;10.85&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;5.78&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;53.4&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;54.9&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;64.25&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;59.18&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>13</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>167.5</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>58.69</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>10.85</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>5.78</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>53.4</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>54.9</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>64.25</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>59.18</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>-123.4451302,48.5161499,0 -123.4451277,48.5161880,0 -123.4451516,48.5161887,0 -123.4451487,48.5162332,0 -123.4451152,48.5162322,0 -123.4451113,48.5162926,0 -123.4449630,48.5162883,0 -123.4449692,48.5161930,0 -123.4450075,48.5161941,0 -123.4450100,48.5161560,0 -123.4451008,48.5161586,0 -123.4451015,48.5161490,0 -123.4451302,48.5161499,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Building 14</name>
+        <styleUrl>#buildingFootprintStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;14&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;45.25&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;31.82&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3.62&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;2.41&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;47.53&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;49.38&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;51.15&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;49.94&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>14</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>45.25</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>31.82</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>3.62</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>2.41</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>47.53</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>49.38</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>51.15</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>49.94</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>-123.4426487,48.5162032,0 -123.4427247,48.5161762,0 -123.4427157,48.5161650,0 -123.4427706,48.5161455,0 -123.4428022,48.5161848,0 -123.4426713,48.5162313,0 -123.4426487,48.5162032,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Building 15</name>
+        <styleUrl>#buildingFootprintStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;15&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;322.75&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;78.49&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;8.89&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;6.28&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;59.71&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;61.4&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;68.59&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;65.99&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>15</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>322.75</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>78.49</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>8.89</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>6.28</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>59.71</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>61.4</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>68.59</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>65.99</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>-123.4442416,48.5161429,0 -123.4444179,48.5161310,0 -123.4444439,48.5163019,0 -123.4444153,48.5163038,0 -123.4444192,48.5163292,0 -123.4442144,48.5163429,0 -123.4442038,48.5162733,0 -123.4442323,48.5162714,0 -123.4442266,48.5162334,0 -123.4442551,48.5162315,0 -123.4442416,48.5161429,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Building 16</name>
+        <styleUrl>#buildingFootprintStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;16&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;42.0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;26.16&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;5.1&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3.83&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;59.13&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;61.43&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;64.22&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;62.95&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>16</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>42.0</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>26.16</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>5.1</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>3.83</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>59.13</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>61.43</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>64.22</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>62.95</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>-123.4445430,48.5161077,0 -123.4445737,48.5161714,0 -123.4445007,48.5161869,0 -123.4444701,48.5161232,0 -123.4445430,48.5161077,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Building 17</name>
+        <styleUrl>#buildingFootprintStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;17&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;267.75&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;73.54&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;12.13&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;5.04&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;58.5&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;61.67&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;70.63&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;63.54&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>17</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>267.75</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>73.54</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>12.13</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>5.04</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>58.5</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>61.67</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>70.63</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>63.54</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>-123.4447699,48.5161022,0 -123.4448015,48.5161985,0 -123.4448343,48.5161938,0 -123.4448546,48.5162559,0 -123.4448079,48.5162627,0 -123.4448048,48.5162534,0 -123.4446270,48.5162791,0 -123.4445781,48.5161299,0 -123.4446062,48.5161259,0 -123.4446011,48.5161103,0 -123.4446245,48.5161069,0 -123.4446296,48.5161225,0 -123.4447699,48.5161022,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Building 18</name>
+        <styleUrl>#buildingFootprintStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;18&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;353.63&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;99.7&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;8.56&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;6.63&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;53.21&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;57.42&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;61.77&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;59.85&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>18</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>353.63</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>99.7</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>8.56</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>6.63</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>53.21</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>57.42</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>61.77</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>59.85</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>-123.4436280,48.5159719,0 -123.4436094,48.5159619,0 -123.4436815,48.5159025,0 -123.4438380,48.5159863,0 -123.4438140,48.5160061,0 -123.4438438,48.5160221,0 -123.4437898,48.5160667,0 -123.4438084,48.5160766,0 -123.4437663,48.5161113,0 -123.4438372,48.5161492,0 -123.4437741,48.5162012,0 -123.4437592,48.5161933,0 -123.4437411,48.5162081,0 -123.4436554,48.5161622,0 -123.4437155,48.5161127,0 -123.4435887,48.5160448,0 -123.4436248,48.5160151,0 -123.4435950,48.5159991,0 -123.4436280,48.5159719,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Building 19</name>
+        <styleUrl>#buildingFootprintStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;19&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;290.25&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;80.61&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;8.76&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;5.09&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;52.91&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;53.85&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;61.67&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;58.0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>19</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>290.25</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>80.61</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>8.76</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>5.09</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>52.91</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>53.85</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>61.67</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>58.0</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>-123.4440244,48.5159116,0 -123.4439718,48.5159106,0 -123.4439722,48.5159011,0 -123.4438717,48.5158992,0 -123.4438721,48.5158897,0 -123.4437812,48.5158880,0 -123.4437854,48.5157862,0 -123.4438237,48.5157869,0 -123.4438261,48.5157297,0 -123.4439027,48.5157311,0 -123.4439022,48.5157439,0 -123.4440266,48.5157462,0 -123.4440254,48.5157748,0 -123.4439919,48.5157742,0 -123.4439903,48.5158123,0 -123.4440286,48.5158130,0 -123.4440244,48.5159116,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Building 20</name>
+        <styleUrl>#buildingFootprintStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;20&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;159.75&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;55.15&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;7.22&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;4.49&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;54.35&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;55.37&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;61.57&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;58.84&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>20</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>159.75</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>55.15</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>7.22</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>4.49</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>54.35</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>55.37</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>61.57</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>58.84</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>-123.4446596,48.5157363,0 -123.4446919,48.5157304,0 -123.4447021,48.5157549,0 -123.4446652,48.5157617,0 -123.4446881,48.5158169,0 -123.4445082,48.5158499,0 -123.4444686,48.5157549,0 -123.4446532,48.5157210,0 -123.4446596,48.5157363,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Building 21</name>
+        <styleUrl>#buildingFootprintStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;21&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;40.0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;33.94&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3.58&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;2.7&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;47.86&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;49.99&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;51.44&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;50.56&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>21</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>40.0</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>33.94</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>3.58</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>2.7</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>47.86</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>49.99</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>51.44</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>50.56</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>-123.4436403,48.5157641,0 -123.4436419,48.5157196,0 -123.4435989,48.5157189,0 -123.4436003,48.5156807,0 -123.4437056,48.5156824,0 -123.4437042,48.5157206,0 -123.4436611,48.5157199,0 -123.4436594,48.5157644,0 -123.4436403,48.5157641,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Building 22</name>
+        <styleUrl>#buildingFootprintStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;22&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;32.5&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;23.33&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3.45&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;2.82&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;54.52&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;56.59&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;57.97&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;57.34&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>22</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>32.5</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>23.33</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>3.45</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>2.82</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>54.52</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>56.59</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>57.97</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>57.34</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>-123.4443752,48.5156717,0 -123.4444702,48.5156795,0 -123.4444626,48.5157205,0 -123.4443676,48.5157127,0 -123.4443752,48.5156717,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Building 23</name>
+        <styleUrl>#buildingFootprintStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;23&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;156.37&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;60.1&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;8.91&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;6.85&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;52.03&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;56.54&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;60.95&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;58.88&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>23</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>156.37</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>60.1</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>8.91</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>6.85</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>52.03</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>56.54</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>60.95</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>58.88</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>-123.4446018,48.5157009,0 -123.4446012,48.5157168,0 -123.4445199,48.5157154,0 -123.4445202,48.5157059,0 -123.4444819,48.5157053,0 -123.4444846,48.5156353,0 -123.4447478,48.5156397,0 -123.4447466,48.5156715,0 -123.4447705,48.5156719,0 -123.4447693,48.5157037,0 -123.4446018,48.5157009,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Building 24</name>
+        <styleUrl>#buildingFootprintStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;24&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;163.25&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;70.0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;8.24&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;5.53&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;50.96&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;53.6&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;59.2&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;56.5&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>24</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>163.25</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>70.0</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>8.24</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>5.53</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>50.96</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>53.6</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>59.2</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>56.5</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>-123.4441360,48.5156723,0 -123.4441391,48.5157104,0 -123.4441057,48.5157116,0 -123.4441049,48.5157021,0 -123.4439376,48.5157082,0 -123.4439373,48.5157050,0 -123.4437987,48.5157101,0 -123.4437924,48.5156339,0 -123.4439836,48.5156269,0 -123.4439859,48.5156555,0 -123.4440098,48.5156546,0 -123.4440117,48.5156768,0 -123.4441360,48.5156723,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Building 25</name>
+        <styleUrl>#buildingFootprintStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;25&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;12.0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;15.56&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;2.39&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;2.31&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;53.03&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;55.2&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;55.42&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;55.33&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>25</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>12.0</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>15.56</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>2.39</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>2.31</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>53.03</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>55.2</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>55.42</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>55.33</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>-123.4442582,48.5155628,0 -123.4442426,48.5156127,0 -123.4442145,48.5156088,0 -123.4442301,48.5155589,0 -123.4442582,48.5155628,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Building 26</name>
+        <styleUrl>#buildingFootprintStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;26&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;38.5&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;25.46&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;4.78&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;2.77&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;47.36&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;48.46&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;52.14&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;50.12&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>26</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>38.5</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>25.46</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>4.78</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>2.77</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>47.36</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>48.46</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>52.14</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>50.12</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>-123.4435817,48.5156076,0 -123.4435911,48.5155380,0 -123.4436578,48.5155419,0 -123.4436484,48.5156116,0 -123.4435817,48.5156076,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Building 27</name>
+        <styleUrl>#buildingFootprintStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;27&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;321.62&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;82.02&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;8.3&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;5.39&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;50.5&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;51.9&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;58.8&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;55.89&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>27</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>321.62</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>82.02</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>8.3</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>5.39</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>50.5</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>51.9</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>58.8</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>55.89</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>-123.4445770,48.5153796,0 -123.4446105,48.5153791,0 -123.4446122,48.5154236,0 -123.4446457,48.5154231,0 -123.4446467,48.5154517,0 -123.4446898,48.5154510,0 -123.4446943,48.5155750,0 -123.4446704,48.5155754,0 -123.4446713,48.5156008,0 -123.4445134,48.5156034,0 -123.4445107,48.5155302,0 -123.4444724,48.5155308,0 -123.4444693,48.5154450,0 -123.4444884,48.5154447,0 -123.4444863,48.5153875,0 -123.4445773,48.5153860,0 -123.4445770,48.5153796,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Building 28</name>
+        <styleUrl>#buildingFootprintStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;28&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;52.5&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;31.11&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3.45&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;2.96&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;47.55&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;50.03&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;51.01&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;50.51&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>28</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>52.5</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>31.11</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>3.45</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>2.96</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>47.55</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>50.03</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>51.01</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>50.51</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>-123.4447313,48.5154301,0 -123.4446840,48.5153985,0 -123.4447859,48.5153313,0 -123.4448332,48.5153628,0 -123.4447313,48.5154301,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Building 29</name>
+        <styleUrl>#buildingFootprintStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;29&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;37.5&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;26.16&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3.11&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;2.58&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;47.81&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;48.49&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;50.92&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;50.39&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>29</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>37.5</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>26.16</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>3.11</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>2.58</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>47.81</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>48.49</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>50.92</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>50.39</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>-123.4441222,48.5152939,0 -123.4440976,48.5152594,0 -123.4442058,48.5152254,0 -123.4442304,48.5152599,0 -123.4441222,48.5152939,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Building 30</name>
+        <styleUrl>#buildingFootprintStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;30&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;216.5&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;75.0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;CIRCLE&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;18.59&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;6.34&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;64.46&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;67.17&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;83.04&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;70.79&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>30</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>216.5</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>75.0</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>CIRCLE</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>18.59</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>6.34</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>64.46</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>67.17</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>83.04</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>70.79</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>-123.4443737,48.5167525,0 -123.4443669,48.5167526,0 -123.4443669,48.5167571,0 -123.4443737,48.5167570,0 -123.4443737,48.5167525,0 -123.4443804,48.5167525,0 -123.4443805,48.5167570,0 -123.4443940,48.5167570,0 -123.4443940,48.5167615,0 -123.4444008,48.5167614,0 -123.4444009,48.5167659,0 -123.4443941,48.5167660,0 -123.4443941,48.5167705,0 -123.4443874,48.5167705,0 -123.4443874,48.5167750,0 -123.4443738,48.5167750,0 -123.4443738,48.5167705,0 -123.4443670,48.5167706,0 -123.4443671,48.5167751,0 -123.4443332,48.5167752,0 -123.4443332,48.5167707,0 -123.4443264,48.5167707,0 -123.4443263,48.5167572,0 -123.4442654,48.5167575,0 -123.4442653,48.5167530,0 -123.4442247,48.5167531,0 -123.4442247,48.5167486,0 -123.4442179,48.5167486,0 -123.4442169,48.5166362,0 -123.4442304,48.5166361,0 -123.4442304,48.5166271,0 -123.4442371,48.5166271,0 -123.4442372,48.5166316,0 -123.4442439,48.5166316,0 -123.4442440,48.5166361,0 -123.4442778,48.5166360,0 -123.4442778,48.5166315,0 -123.4443117,48.5166313,0 -123.4443116,48.5166268,0 -123.4443184,48.5166268,0 -123.4443183,48.5166223,0 -123.4443387,48.5166222,0 -123.4443387,48.5166267,0 -123.4443658,48.5166266,0 -123.4443658,48.5166311,0 -123.4443794,48.5166311,0 -123.4443794,48.5166356,0 -123.4444133,48.5166354,0 -123.4444133,48.5166399,0 -123.4444201,48.5166399,0 -123.4444201,48.5166444,0 -123.4444269,48.5166444,0 -123.4444277,48.5167343,0 -123.4444209,48.5167344,0 -123.4444210,48.5167434,0 -123.4444074,48.5167434,0 -123.4444074,48.5167389,0 -123.4443938,48.5167390,0 -123.4443939,48.5167435,0 -123.4443803,48.5167435,0 -123.4443804,48.5167480,0 -123.4443736,48.5167480,0 -123.4443737,48.5167525,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Building 31</name>
+        <styleUrl>#buildingFootprintStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;31&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;271.25&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;78.0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;CIRCLE&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;5.75&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;4.09&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;52.02&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;53.65&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;57.78&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;56.11&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>31</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>271.25</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>78.0</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>CIRCLE</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>5.75</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>4.09</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>52.02</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>53.65</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>57.78</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>56.11</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>-123.4426337,48.5167727,0 -123.4426337,48.5167682,0 -123.4426202,48.5167683,0 -123.4426201,48.5167638,0 -123.4426134,48.5167638,0 -123.4426133,48.5167593,0 -123.4426065,48.5167593,0 -123.4426064,48.5167414,0 -123.4425996,48.5167414,0 -123.4425996,48.5167369,0 -123.4425725,48.5167370,0 -123.4425723,48.5167100,0 -123.4425655,48.5167100,0 -123.4425654,48.5167010,0 -123.4425586,48.5167011,0 -123.4425585,48.5166876,0 -123.4425518,48.5166876,0 -123.4425517,48.5166831,0 -123.4425585,48.5166831,0 -123.4425585,48.5166786,0 -123.4425517,48.5166786,0 -123.4425516,48.5166741,0 -123.4425584,48.5166741,0 -123.4425579,48.5166201,0 -123.4425647,48.5166201,0 -123.4425647,48.5166156,0 -123.4425714,48.5166155,0 -123.4425715,48.5166200,0 -123.4425783,48.5166200,0 -123.4425783,48.5166245,0 -123.4425851,48.5166245,0 -123.4425850,48.5166200,0 -123.4425918,48.5166200,0 -123.4425918,48.5166155,0 -123.4425985,48.5166154,0 -123.4425985,48.5166109,0 -123.4427204,48.5166105,0 -123.4427204,48.5166150,0 -123.4427272,48.5166149,0 -123.4427272,48.5166194,0 -123.4427340,48.5166194,0 -123.4427340,48.5166239,0 -123.4427543,48.5166238,0 -123.4427544,48.5166283,0 -123.4427611,48.5166283,0 -123.4427617,48.5166913,0 -123.4427685,48.5166913,0 -123.4427685,48.5166957,0 -123.4427753,48.5166957,0 -123.4427753,48.5167002,0 -123.4428024,48.5167001,0 -123.4428024,48.5167046,0 -123.4428092,48.5167046,0 -123.4428097,48.5167631,0 -123.4428029,48.5167631,0 -123.4428030,48.5167676,0 -123.4427691,48.5167677,0 -123.4427692,48.5167722,0 -123.4426473,48.5167727,0 -123.4426473,48.5167682,0 -123.4426405,48.5167682,0 -123.4426405,48.5167727,0 -123.4426337,48.5167727,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Building 32</name>
+        <styleUrl>#buildingFootprintStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;32&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;15.0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;13.73&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;CIRCLE&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;4.3&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3.69&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;49.08&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;52.41&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;53.38&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;52.77&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>32</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>15.0</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>13.73</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>CIRCLE</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>4.3</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>3.69</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>49.08</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>52.41</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>53.38</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>52.77</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Building 33</name>
+        <styleUrl>#buildingFootprintStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;33&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;301.25&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;88.0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;CIRCLE&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;8.76&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;6.28&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;57.51&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;60.25&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;66.26&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;63.78&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>33</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>301.25</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>88.0</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>CIRCLE</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>8.76</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>6.28</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>57.51</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>60.25</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>66.26</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>63.78</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>-123.4445420,48.5158747,0 -123.4445425,48.5159287,0 -123.4445357,48.5159287,0 -123.4445358,48.5159332,0 -123.4445425,48.5159332,0 -123.4445426,48.5159377,0 -123.4445629,48.5159376,0 -123.4445629,48.5159421,0 -123.4445697,48.5159421,0 -123.4445697,48.5159466,0 -123.4446103,48.5159464,0 -123.4446104,48.5159554,0 -123.4446172,48.5159554,0 -123.4446172,48.5159599,0 -123.4446105,48.5159599,0 -123.4446106,48.5159779,0 -123.4446174,48.5159779,0 -123.4446177,48.5160094,0 -123.4446109,48.5160094,0 -123.4446109,48.5160139,0 -123.4446042,48.5160139,0 -123.4446042,48.5160229,0 -123.4446110,48.5160229,0 -123.4446111,48.5160274,0 -123.4445840,48.5160275,0 -123.4445839,48.5160230,0 -123.4445704,48.5160231,0 -123.4445704,48.5160276,0 -123.4445637,48.5160276,0 -123.4445637,48.5160321,0 -123.4445569,48.5160321,0 -123.4445570,48.5160366,0 -123.4445367,48.5160367,0 -123.4445366,48.5160322,0 -123.4445298,48.5160322,0 -123.4445299,48.5160367,0 -123.4444690,48.5160370,0 -123.4444689,48.5160325,0 -123.4444621,48.5160325,0 -123.4444622,48.5160370,0 -123.4444283,48.5160371,0 -123.4444283,48.5160326,0 -123.4444215,48.5160326,0 -123.4444216,48.5160371,0 -123.4443539,48.5160374,0 -123.4443537,48.5160194,0 -123.4443469,48.5160194,0 -123.4443468,48.5160104,0 -123.4443401,48.5160105,0 -123.4443398,48.5159745,0 -123.4443330,48.5159745,0 -123.4443330,48.5159700,0 -123.4443397,48.5159700,0 -123.4443397,48.5159655,0 -123.4443329,48.5159655,0 -123.4443329,48.5159610,0 -123.4443396,48.5159610,0 -123.4443394,48.5159385,0 -123.4443462,48.5159385,0 -123.4443461,48.5159295,0 -123.4443597,48.5159294,0 -123.4443596,48.5159249,0 -123.4443935,48.5159248,0 -123.4443931,48.5158753,0 -123.4443998,48.5158753,0 -123.4443998,48.5158708,0 -123.4444133,48.5158707,0 -123.4444133,48.5158662,0 -123.4445149,48.5158658,0 -123.4445149,48.5158703,0 -123.4445284,48.5158703,0 -123.4445285,48.5158748,0 -123.4445420,48.5158747,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Building 34</name>
+        <styleUrl>#buildingFootprintStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;34&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;163.25&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;67.0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;CIRCLE&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;5.92&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;4.52&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;50.36&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;53.69&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;56.28&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;54.88&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>34</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>163.25</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>67.0</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>CIRCLE</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>5.92</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>4.52</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>50.36</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>53.69</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>56.28</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>54.88</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>-123.4441191,48.5155210,0 -123.4441191,48.5155165,0 -123.4440988,48.5155166,0 -123.4440988,48.5155121,0 -123.4440581,48.5155123,0 -123.4440581,48.5155033,0 -123.4440513,48.5155033,0 -123.4440513,48.5155078,0 -123.4440446,48.5155078,0 -123.4440445,48.5155033,0 -123.4440310,48.5155034,0 -123.4440309,48.5154944,0 -123.4440106,48.5154944,0 -123.4440105,48.5154854,0 -123.4440037,48.5154855,0 -123.4440037,48.5154810,0 -123.4439969,48.5154810,0 -123.4439969,48.5154765,0 -123.4439901,48.5154765,0 -123.4439901,48.5154720,0 -123.4439833,48.5154721,0 -123.4439832,48.5154586,0 -123.4439900,48.5154585,0 -123.4439899,48.5154540,0 -123.4439967,48.5154540,0 -123.4439966,48.5154495,0 -123.4440034,48.5154495,0 -123.4440034,48.5154450,0 -123.4440101,48.5154450,0 -123.4440101,48.5154405,0 -123.4440236,48.5154404,0 -123.4440236,48.5154359,0 -123.4440304,48.5154359,0 -123.4440303,48.5154314,0 -123.4440371,48.5154314,0 -123.4440371,48.5154269,0 -123.4440438,48.5154268,0 -123.4440438,48.5154223,0 -123.4440506,48.5154223,0 -123.4440505,48.5154178,0 -123.4440573,48.5154178,0 -123.4440573,48.5154133,0 -123.4440640,48.5154133,0 -123.4440640,48.5154088,0 -123.4440708,48.5154087,0 -123.4440707,48.5154042,0 -123.4440775,48.5154042,0 -123.4440775,48.5153997,0 -123.4440842,48.5153997,0 -123.4440842,48.5153952,0 -123.4440977,48.5153951,0 -123.4440977,48.5153906,0 -123.4441112,48.5153906,0 -123.4441113,48.5153951,0 -123.4441180,48.5153951,0 -123.4441181,48.5154041,0 -123.4441249,48.5154040,0 -123.4441249,48.5154085,0 -123.4441452,48.5154085,0 -123.4441452,48.5154040,0 -123.4441655,48.5154039,0 -123.4441656,48.5154129,0 -123.4441724,48.5154129,0 -123.4441724,48.5154173,0 -123.4441792,48.5154173,0 -123.4441792,48.5154218,0 -123.4441860,48.5154218,0 -123.4441860,48.5154263,0 -123.4441928,48.5154263,0 -123.4441928,48.5154308,0 -123.4441996,48.5154307,0 -123.4441997,48.5154397,0 -123.4442132,48.5154397,0 -123.4442133,48.5154532,0 -123.4442066,48.5154532,0 -123.4442067,48.5154667,0 -123.4442135,48.5154667,0 -123.4442136,48.5154847,0 -123.4442068,48.5154847,0 -123.4442069,48.5154892,0 -123.4442001,48.5154892,0 -123.4442001,48.5154937,0 -123.4441934,48.5154937,0 -123.4441934,48.5154982,0 -123.4441866,48.5154983,0 -123.4441868,48.5155118,0 -123.4441800,48.5155118,0 -123.4441800,48.5155163,0 -123.4441733,48.5155163,0 -123.4441733,48.5155208,0 -123.4441530,48.5155209,0 -123.4441530,48.5155164,0 -123.4441462,48.5155164,0 -123.4441462,48.5155209,0 -123.4441191,48.5155210,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Building Points</name>
+      <Placemark>
+        <name>Building 1</name>
+        <styleUrl>#buildingPointStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;1&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;175.5&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;60.81&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;7.86&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;5.68&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;64.74&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;67.47&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;72.6&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;70.42&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>1</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>175.5</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>60.81</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>7.86</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>5.68</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>64.74</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>67.47</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>72.6</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>70.42</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-123.4446117,48.5169404,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Building 2</name>
+        <styleUrl>#buildingPointStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;2&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;150.63&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;56.57&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;5.63&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;4.59&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;52.39&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;55.39&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;58.02&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;56.99&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>2</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>150.63</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>56.57</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>5.63</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>4.59</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>52.39</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>55.39</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>58.02</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>56.99</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-123.4427015,48.5168418,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Building 3</name>
+        <styleUrl>#buildingPointStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;319.13&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;91.22&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;5.94&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;4.86&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;61.47&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;63.6&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;67.41&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;66.33&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>3</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>319.13</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>91.22</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>5.94</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>4.86</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>61.47</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>63.6</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>67.41</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>66.33</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-123.4437162,48.5168508,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Building 4</name>
+        <styleUrl>#buildingPointStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;4&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;19.0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;19.09&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;2.61&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;2.54&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;53.89&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;56.33&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;56.5&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;56.43&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>4</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>19.0</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>19.09</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>2.61</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>2.54</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>53.89</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>56.33</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>56.5</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>56.43</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-123.4429182,48.5166788,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Building 5</name>
+        <styleUrl>#buildingPointStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;5&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;46.0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;27.58&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3.19&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;2.94&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;47.37&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;50.13&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;50.56&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;50.31&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>5</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>46.0</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>27.58</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>3.19</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>2.94</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>47.37</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>50.13</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>50.56</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>50.31</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-123.4422302,48.5166582,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Building 6</name>
+        <styleUrl>#buildingPointStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;6&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;36.0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;36.77&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;5.0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;2.64&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;59.59&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;60.84&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;64.59&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;62.23&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>6</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>36.0</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>36.77</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>5.0</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>2.64</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>59.59</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>60.84</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>64.59</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>62.23</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-123.4437520,48.5164490,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Building 7</name>
+        <styleUrl>#buildingPointStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;7&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;33.75&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;23.33&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3.58&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3.08&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;62.46&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;64.96&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;66.05&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;65.54&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>7</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>33.75</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>23.33</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>3.58</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>3.08</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>62.46</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>64.96</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>66.05</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>65.54</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-123.4442622,48.5164102,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Building 8</name>
+        <styleUrl>#buildingPointStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;8&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;322.63&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;103.24&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;6.43&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;4.53&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;53.02&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;55.72&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;59.44&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;57.55&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>8</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>322.63</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>103.24</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>6.43</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>4.53</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>53.02</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>55.72</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>59.44</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>57.55</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-123.4430148,48.5164181,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Building 9</name>
+        <styleUrl>#buildingPointStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;9&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;35.0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;26.16&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3.52&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;2.61&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;48.06&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;49.88&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;51.58&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;50.68&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>9</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>35.0</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>26.16</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>3.52</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>2.61</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>48.06</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>49.88</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>51.58</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>50.68</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-123.4425529,48.5163430,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Building 10</name>
+        <styleUrl>#buildingPointStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;10&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;295.88&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;106.07&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;6.03&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3.73&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;51.2&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;52.76&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;57.23&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;54.93&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>10</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>295.88</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>106.07</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>6.03</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>3.73</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>51.2</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>52.76</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>57.23</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>54.93</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-123.4454547,48.5163482,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Building 11</name>
+        <styleUrl>#buildingPointStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;11&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;189.12&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;81.32&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;6.91&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;4.58&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;49.6&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;51.76&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;56.52&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;54.19&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>11</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>189.12</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>81.32</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>6.91</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>4.58</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>49.6</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>51.76</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>56.52</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>54.19</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-123.4429178,48.5162971,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Building 12</name>
+        <styleUrl>#buildingPointStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;12&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;150.37&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;53.74&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;5.85&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3.86&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;51.95&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;53.15&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;57.8&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;55.81&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>12</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>150.37</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>53.74</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>5.85</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>3.86</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>51.95</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>53.15</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>57.8</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>55.81</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-123.4456749,48.5162378,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Building 13</name>
+        <styleUrl>#buildingPointStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;13&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;167.5&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;58.69&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;10.85&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;5.78&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;53.4&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;54.9&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;64.25&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;59.18&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>13</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>167.5</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>58.69</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>10.85</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>5.78</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>53.4</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>54.9</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>64.25</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>59.18</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-123.4450540,48.5162247,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Building 14</name>
+        <styleUrl>#buildingPointStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;14&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;45.25&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;31.82&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3.62&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;2.41&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;47.53&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;49.38&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;51.15&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;49.94&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>14</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>45.25</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>31.82</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>3.62</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>2.41</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>47.53</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>49.38</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>51.15</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>49.94</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-123.4427287,48.5161892,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Building 15</name>
+        <styleUrl>#buildingPointStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;15&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;322.75&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;78.49&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;8.89&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;6.28&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;59.71&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;61.4&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;68.59&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;65.99&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>15</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>322.75</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>78.49</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>8.89</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>6.28</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>59.71</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>61.4</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>68.59</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>65.99</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-123.4443293,48.5162413,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Building 16</name>
+        <styleUrl>#buildingPointStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;16&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;42.0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;26.16&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;5.1&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3.83&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;59.13&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;61.43&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;64.22&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;62.95&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>16</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>42.0</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>26.16</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>5.1</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>3.83</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>59.13</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>61.43</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>64.22</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>62.95</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-123.4445219,48.5161473,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Building 17</name>
+        <styleUrl>#buildingPointStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;17&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;267.75&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;73.54&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;12.13&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;5.04&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;58.5&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;61.67&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;70.63&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;63.54&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>17</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>267.75</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>73.54</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>12.13</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>5.04</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>58.5</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>61.67</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>70.63</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>63.54</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-123.4447065,48.5161924,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Building 18</name>
+        <styleUrl>#buildingPointStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;18&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;353.63&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;99.7&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;8.56&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;6.63&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;53.21&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;57.42&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;61.77&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;59.85&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>18</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>353.63</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>99.7</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>8.56</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>6.63</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>53.21</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>57.42</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>61.77</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>59.85</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-123.4437173,48.5160176,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Building 19</name>
+        <styleUrl>#buildingPointStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;19&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;290.25&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;80.61&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;8.76&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;5.09&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;52.91&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;53.85&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;61.67&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;58.0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>19</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>290.25</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>80.61</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>8.76</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>5.09</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>52.91</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>53.85</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>61.67</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>58.0</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-123.4439082,48.5158232,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Building 20</name>
+        <styleUrl>#buildingPointStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;20&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;159.75&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;55.15&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;7.22&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;4.49&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;54.35&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;55.37&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;61.57&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;58.84&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>20</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>159.75</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>55.15</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>7.22</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>4.49</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>54.35</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>55.37</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>61.57</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>58.84</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-123.4445837,48.5157837,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Building 21</name>
+        <styleUrl>#buildingPointStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;21&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;40.0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;33.94&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3.58&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;2.7&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;47.86&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;49.99&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;51.44&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;50.56&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>21</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>40.0</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>33.94</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>3.58</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>2.7</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>47.86</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>49.99</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>51.44</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>50.56</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-123.4436520,48.5157079,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Building 22</name>
+        <styleUrl>#buildingPointStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;22&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;32.5&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;23.33&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3.45&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;2.82&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;54.52&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;56.59&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;57.97&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;57.34&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>22</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>32.5</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>23.33</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>3.45</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>2.82</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>54.52</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>56.59</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>57.97</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>57.34</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-123.4444189,48.5156961,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Building 23</name>
+        <styleUrl>#buildingPointStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;23&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;156.37&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;60.1&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;8.91&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;6.85&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;52.03&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;56.54&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;60.95&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;58.88&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>23</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>156.37</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>60.1</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>8.91</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>6.85</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>52.03</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>56.54</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>60.95</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>58.88</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-123.4446156,48.5156731,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Building 24</name>
+        <styleUrl>#buildingPointStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;24&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;163.25&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;70.0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;8.24&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;5.53&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;50.96&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;53.6&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;59.2&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;56.5&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>24</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>163.25</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>70.0</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>8.24</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>5.53</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>50.96</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>53.6</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>59.2</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>56.5</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-123.4439351,48.5156738,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Building 25</name>
+        <styleUrl>#buildingPointStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;25&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;12.0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;15.56&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;2.39&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;2.31&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;53.03&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;55.2&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;55.42&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;55.33&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>25</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>12.0</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>15.56</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>2.39</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>2.31</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>53.03</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>55.2</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>55.42</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>55.33</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-123.4442363,48.5155858,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Building 26</name>
+        <styleUrl>#buildingPointStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;26&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;38.5&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;25.46&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;4.78&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;2.77&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;47.36&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;48.46&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;52.14&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;50.12&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>26</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>38.5</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>25.46</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>4.78</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>2.77</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>47.36</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>48.46</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>52.14</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>50.12</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-123.4436198,48.5155748,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Building 27</name>
+        <styleUrl>#buildingPointStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;27&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;321.62&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;82.02&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;8.3&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;5.39&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;50.5&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;51.9&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;58.8&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;55.89&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>27</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>321.62</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>82.02</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>8.3</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>5.39</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>50.5</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>51.9</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>58.8</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>55.89</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-123.4445811,48.5154975,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Building 28</name>
+        <styleUrl>#buildingPointStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;28&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;52.5&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;31.11&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3.45&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;2.96&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;47.55&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;50.03&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;51.01&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;50.51&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>28</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>52.5</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>31.11</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>3.45</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>2.96</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>47.55</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>50.03</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>51.01</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>50.51</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-123.4447586,48.5153807,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Building 29</name>
+        <styleUrl>#buildingPointStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;29&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;37.5&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;26.16&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;POLYGON&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3.11&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;2.58&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;47.81&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;48.49&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;50.92&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;50.39&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>29</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>37.5</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>26.16</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>POLYGON</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>3.11</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>2.58</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>47.81</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>48.49</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>50.92</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>50.39</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-123.4441640,48.5152596,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Building 30</name>
+        <styleUrl>#buildingPointStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;30&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;216.5&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;75.0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;CIRCLE&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;18.59&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;6.34&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;64.46&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;67.17&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;83.04&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;70.79&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>30</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>216.5</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>75.0</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>CIRCLE</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>18.59</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>6.34</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>64.46</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>67.17</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>83.04</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>70.79</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-123.4443220,48.5166954,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Building 31</name>
+        <styleUrl>#buildingPointStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;31&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;271.25&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;78.0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;CIRCLE&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;5.75&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;4.09&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;52.02&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;53.65&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;57.78&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;56.11&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>31</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>271.25</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>78.0</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>CIRCLE</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>5.75</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>4.09</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>52.02</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>53.65</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>57.78</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>56.11</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-123.4426773,48.5166934,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Building 32</name>
+        <styleUrl>#buildingPointStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;32&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;15.0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;13.73&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;CIRCLE&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;4.3&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;3.69&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;49.08&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;52.41&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;53.38&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;52.77&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>32</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>15.0</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>13.73</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>CIRCLE</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>4.3</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>3.69</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>49.08</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>52.41</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>53.38</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>52.77</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-123.4433071,48.5160755,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Building 33</name>
+        <styleUrl>#buildingPointStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;33&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;301.25&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;88.0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;CIRCLE&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;8.76&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;6.28&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;57.51&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;60.25&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;66.26&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;63.78&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>33</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>301.25</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>88.0</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>CIRCLE</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>8.76</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>6.28</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>57.51</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>60.25</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>66.26</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>63.78</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-123.4444702,48.5159620,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Building 34</name>
+        <styleUrl>#buildingPointStyle</styleUrl>
+        <description>&lt;table border='1' cellpadding='3' cellspacing='0'&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;BLDG_ID&lt;/b&gt;&lt;/td&gt;&lt;td&gt;34&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Area_SqM&lt;/b&gt;&lt;/td&gt;&lt;td&gt;163.25&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Perim_M&lt;/b&gt;&lt;/td&gt;&lt;td&gt;67.0&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Shape_Type&lt;/b&gt;&lt;/td&gt;&lt;td&gt;CIRCLE&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Bldg_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;5.92&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Mean_Ht&lt;/b&gt;&lt;/td&gt;&lt;td&gt;4.52&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Ground_Z&lt;/b&gt;&lt;/td&gt;&lt;td&gt;50.36&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MinZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;53.69&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MaxZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;56.28&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Roof_MeanZ&lt;/b&gt;&lt;/td&gt;&lt;td&gt;54.88&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Source_Las&lt;/b&gt;&lt;/td&gt;&lt;td&gt;bc_092b053_2_2_3_xyes_8_utm10_2019.laz&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</description>
+        <ExtendedData>
+          <Data name="BLDG_ID">
+            <value>34</value>
+          </Data>
+          <Data name="Area_SqM">
+            <value>163.25</value>
+          </Data>
+          <Data name="Perim_M">
+            <value>67.0</value>
+          </Data>
+          <Data name="Shape_Type">
+            <value>CIRCLE</value>
+          </Data>
+          <Data name="Bldg_Ht">
+            <value>5.92</value>
+          </Data>
+          <Data name="Mean_Ht">
+            <value>4.52</value>
+          </Data>
+          <Data name="Ground_Z">
+            <value>50.36</value>
+          </Data>
+          <Data name="Roof_MinZ">
+            <value>53.69</value>
+          </Data>
+          <Data name="Roof_MaxZ">
+            <value>56.28</value>
+          </Data>
+          <Data name="Roof_MeanZ">
+            <value>54.88</value>
+          </Data>
+          <Data name="Source_Las">
+            <value>bc_092b053_2_2_3_xyes_8_utm10_2019.laz</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-123.4441085,48.5154614,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

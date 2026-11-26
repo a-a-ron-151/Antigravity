@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LiDAR Building Footprint Extraction — Technical Reference Guide | Province of British Columbia</title>
+  <style>
+    :root {
+      --bc-blue: #003366;
+      --bc-blue-mid: #1A5A96;
+      --bc-blue-soft: #38598A;
+      --bc-gold: #FCBA19;
+      --bc-gold-tint: #FEF6E0;
+      --bc-info-bg: #EBF4FA;
+      --bc-info-border: #1A5A96;
+      --bc-warn-bg: #FFF8E6;
+      --bc-warn-border: #D98A00;
+      --bc-success-bg: #EAF5EC;
+      --bc-success: #2E8540;
+      --bc-text: #313132;
+      --bc-muted: #5A5A5C;
+      --bc-border: #D4D8DF;
+      --bc-surface: #F6F8FA;
+      --bc-code-bg: #F0F3F7;
+      --bc-white: #FFFFFF;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: #ECEFF3;
+      color: var(--bc-text);
+      font-family: "BC Sans", "Noto Sans", "Segoe UI", Calibri, Arial, sans-serif;
+      font-size: 14.5px;
+      line-height: 1.58;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .page-shell {
+      max-width: 1040px;
+      margin: 22px auto;
+      background: var(--bc-white);
+      box-shadow: 0 4px 20px rgba(0, 51, 102, 0.10);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+
+    /* BC Gov Banner */
+    .bc-header {
+      background: var(--bc-blue);
+      color: var(--bc-white);
+      border-bottom: 5px solid var(--bc-gold);
+      padding: 24px 38px 22px;
+    }
+
+    .bc-header-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .bc-wordmark {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 12.5px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #D9E6F2;
+      font-weight: 600;
+    }
+
+    .bc-mark-bar {
+      width: 6px;
+      height: 22px;
+      background: var(--bc-gold);
+      border-radius: 1px;
+      display: inline-block;
+    }
+
+    .doc-badge {
+      background: var(--bc-gold);
+      color: var(--bc-blue);
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 3px;
+    }
+
+    .bc-header h1 {
+      margin: 0 0 6px 0;
+      font-size: 28px;
+      line-height: 1.2;
+      font-weight: 700;
+    }
+
+    .bc-header .subtitle {
+      margin: 0;
+      font-size: 15px;
+      color: #DCE8F5;
+      max-width: 820px;
+    }
+
+    .meta-bar {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      background: var(--bc-surface);
+      border-bottom: 1px solid var(--bc-border);
+      padding: 11px 38px;
+      font-size: 12.5px;
+      color: var(--bc-muted);
+    }
+
+    .meta-bar strong { color: var(--bc-blue); }
+
+    .content {
+      padding: 28px 38px 38px;
+    }
+
+    /* TOC */
+    .toc {
+      background: var(--bc-surface);
+      border: 1px solid var(--bc-border);
+      border-left: 4px solid var(--bc-blue);
+      padding: 14px 20px;
+      margin-bottom: 24px;
+      border-radius: 0 4px 4px 0;
+    }
+
+    .toc-title {
+      font-weight: 700;
+      color: var(--bc-blue);
+      margin-bottom: 8px;
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .toc ol {
+      margin: 0;
+      padding-left: 20px;
+      columns: 2;
+      column-gap: 32px;
+      font-size: 13.5px;
+    }
+
+    .toc a {
+      color: var(--bc-blue-mid);
+      text-decoration: none;
+    }
+
+    .toc a:hover { text-decoration: underline; }
+
+    h2 {
+      color: var(--bc-blue);
+      font-size: 20px;
+      margin: 30px 0 10px 0;
+      padding-bottom: 5px;
+      border-bottom: 2px solid var(--bc-gold);
+      page-break-after: avoid;
+    }
+
+    h3 {
+      color: var(--bc-blue-mid);
+      font-size: 15.5px;
+      margin: 18px 0 6px 0;
+      page-break-after: avoid;
+    }
+
+    p { margin: 0 0 11px 0; }
+    ul, ol { margin: 6px 0 14px 0; padding-left: 22px; }
+    li { margin-bottom: 4px; }
+
+    code {
+      font-family: Consolas, "Cascadia Code", "Courier New", monospace;
+      font-size: 12px;
+      background: var(--bc-code-bg);
+      color: #0E3459;
+      padding: 1.5px 5px;
+      border-radius: 3px;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+
+    pre {
+      background: #142233;
+      color: #EAF1F8;
+      padding: 14px 16px;
+      border-radius: 4px;
+      border-left: 4px solid var(--bc-gold);
+      overflow-x: auto;
+      font-family: Consolas, "Cascadia Code", "Courier New", monospace;
+      font-size: 12.5px;
+      line-height: 1.5;
+      margin: 10px 0 16px;
+      page-break-inside: avoid;
+    }
+
+    pre code {
+      background: transparent;
+      color: inherit;
+      padding: 0;
+    }
+
+    /* Callouts */
+    .callout {
+      background: var(--bc-info-bg);
+      border-left: 5px solid var(--bc-info-border);
+      padding: 13px 18px;
+      margin: 14px 0 18px;
+      border-radius: 0 4px 4px 0;
+      page-break-inside: avoid;
+    }
+
+    .callout.warn {
+      background: var(--bc-warn-bg);
+      border-left-color: var(--bc-warn-border);
+    }
+
+    .callout.success {
+      background: var(--bc-success-bg);
+      border-left-color: var(--bc-success);
+    }
+
+    .callout-title {
+      font-weight: 700;
+      color: var(--bc-blue);
+      margin-bottom: 4px;
+    }
+
+    /* Tables */
+    table {
+      width: 100%;
+      table-layout: fixed;
+      border-collapse: collapse;
+      margin: 12px 0 18px;
+      font-size: 13px;
+    }
+
+    thead th {
+      background: var(--bc-blue);
+      color: var(--bc-white);
+      text-align: left;
+      padding: 8px 10px;
+      font-weight: 600;
+      overflow-wrap: break-word;
+    }
+
+    tbody td {
+      padding: 7.5px 10px;
+      border-bottom: 1px solid var(--bc-border);
+      vertical-align: top;
+      overflow-wrap: break-word;
+    }
+
+    tbody tr:nth-child(even) {
+      background: var(--bc-surface);
+    }
+
+    tr { page-break-inside: avoid; }
+
+    .tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 1.5px 7px;
+      border-radius: 3px;
+      background: #DCE8F5;
+      color: var(--bc-blue);
+      white-space: nowrap;
+    }
+
+    .tag.gold { background: #FDE9B0; color: #5C3D00; }
+    .tag.green { background: #D9EFE0; color: #1E5E2B; }
+
+    .diagram-box {
+      background: var(--bc-surface);
+      border: 1px solid var(--bc-border);
+      border-radius: 4px;
+      padding: 16px 12px 10px;
+      margin: 14px 0 20px;
+      text-align: center;
+      page-break-inside: avoid;
+    }
+
+    .diagram-caption {
+      font-size: 12px;
+      color: var(--bc-muted);
+      margin-top: 6px;
+    }
+
+    .bc-footer {
+      background: var(--bc-blue);
+      color: #D9E6F2;
+      border-top: 4px solid var(--bc-gold);
+      padding: 14px 38px;
+      font-size: 12px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .bc-footer code {
+      background: rgba(255, 255, 255, 0.14);
+      color: #FFE08A;
+    }
+
+    @media (max-width: 780px) {
+      .meta-bar { grid-template-columns: repeat(2, 1fr); }
+      .toc ol { columns: 1; }
+      .bc-header, .meta-bar, .content, .bc-footer { padding-left: 18px; padding-right: 18px; }
+    }
+
+    @media print {
+      @page { size: letter; margin: 0.5in; }
+      html, body { background: #FFFFFF; font-size: 10pt; }
+      .page-shell { margin: 0; box-shadow: none; border-radius: 0; max-width: 100%; }
+      .bc-header { padding: 16px 22px 14px; }
+      .meta-bar { padding: 8px 22px; }
+      .content { padding: 18px 22px 22px; }
+      .bc-footer { padding: 10px 22px; }
+      pre { font-size: 8.5pt; }
+      table { font-size: 8.8pt; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-shell">
+    <!-- BC Gov Banner -->
+    <header class="bc-header">
+      <div class="bc-header-top">
+        <div class="bc-wordmark">
+          <span class="bc-mark-bar"></span>
+          <span>Province of British Columbia &nbsp;|&nbsp; Geospatial &amp; LiDAR Engineering</span>
+        </div>
+        <span class="doc-badge">Technical Reference Guide</span>
+      </div>
+      <h1>LiDAR Building Footprint Extraction Suite</h1>
+      <p class="subtitle">
+        System architecture, streaming tile-processing pipeline, BC Open Data integrations (LidarBC, GeoBC WMS, DataBC WFS),
+        filtering algorithms, CLI reference, and operational tuning.
+      </p>
+    </header>
+
+    <div class="meta-bar">
+      <div><strong>Suite:</strong> ArcGIS Pro <code>.pyt</code> + Open-Source Python CLI</div>
+      <div><strong>CRS Support:</strong> UTM / BC Albers / Any Projected CRS</div>
+      <div><strong>Source Data:</strong> LAS 1.2–1.4 / LAZ / ZLAS &amp; BC LidarBC</div>
+      <div><strong>Version Date:</strong> November 2026</div>
+    </div>
+
+    <main class="content">
+      <nav class="toc">
+        <div class="toc-title">Contents</div>
+        <ol>
+          <li><a href="#s1">Repository &amp; Component Inventory</a></li>
+          <li><a href="#s2">Prerequisites &amp; Licensing Matrix</a></li>
+          <li><a href="#s3">End-to-End Processing Architecture</a></li>
+          <li><a href="#s4">BC Open Data &amp; Network Endpoints</a></li>
+          <li><a href="#s5">Classification, Filtering &amp; Regularization Logic</a></li>
+          <li><a href="#s6">Output Schema &amp; Derived Deliverables</a></li>
+          <li><a href="#s7">ArcGIS Pro Parameters &amp; CLI Flag Reference</a></li>
+          <li><a href="#s8">Performance, Scratch Sizing &amp; Troubleshooting</a></li>
+        </ol>
+      </nav>
+
+      <!-- SECTION 1 -->
+      <h2 id="s1">1. Repository &amp; Component Inventory</h2>
+      <p>
+        The suite provides two functionally aligned extraction engines sharing identical output schemas,
+        BC LidarBC tile-streaming logic, and DataBC bridge/road integrations:
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th style="width: 28%;">File</th>
+            <th style="width: 18%;">Runtime</th>
+            <th style="width: 54%;">Role &amp; Capabilities</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>LidarBuildingFootprints.pyt</code></td>
+            <td><span class="tag">ArcGIS Pro</span></td>
+            <td>
+              Native Python Toolbox (<code>ExtractBuildingFootprints</code>). Supports interactive map AOI sketching
+              (via embedded <code>CIMRowTemplate</code> <code>.lyrx</code>), selected-feature AOI mode, uploaded
+              <code>.kml/.kmz/.geojson/.shp</code> AOIs, tile-by-tile LidarBC streaming, 3D Analyst classification &amp;
+              regularization, spectral vegetation filtering (GeoBC WMS / local ortho), DataBC WFS bridge filtering,
+              contextual isolation filtering, and automatic <code>_points</code> + <code>.kml</code> export.
+            </td>
+          </tr>
+          <tr>
+            <td><code>run_headless_arcpy.py</code><br /><code>run_headless_arcpy.bat</code></td>
+            <td><span class="tag">propy.bat</span></td>
+            <td>
+              Headless CLI wrapper that loads <code>LidarBuildingFootprints.pyt</code> via ArcGIS Pro's standalone
+              <code>propy.bat</code> environment with live stdout/log streaming, <code>--fetch-lidarbc</code>, and
+              <code>--per-tile</code> batch execution.
+            </td>
+          </tr>
+          <tr>
+            <td><code>extract_buildings_opensource.py</code></td>
+            <td><span class="tag green">Open Source</span></td>
+            <td>
+              Zero-Esri-license Python CLI. Streams <code>.laz</code> natively in 2M-point chunks via
+              <code>laspy[lazrs]</code> (zero <code>.las</code> decompression), processes one LidarBC tile at a time
+              with immediate temp cleanup, supports <code>--aoi</code> (<code>.gdb</code>, <code>.gpkg</code>,
+              <code>.shp</code>, <code>.geojson</code>, <code>.kml</code>, <code>.kmz</code>) and <code>--bbox</code>,
+              and writes to <code>.gdb</code> (GDAL OpenFileGDB), <code>.gpkg</code>, or <code>.shp</code> plus
+              <code>_points</code> and <code>.kml</code>.
+            </td>
+          </tr>
+          <tr>
+            <td><code>requirements_opensource.txt</code></td>
+            <td><span class="tag green">pip</span></td>
+            <td>Pinned open-source dependencies: <code>laspy[lazrs]</code>, <code>numpy</code>, <code>scipy</code>, <code>rasterio</code>, <code>shapely&gt;=2.0</code>, <code>geopandas</code>, <code>pyproj</code>.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <!-- SECTION 2 -->
+      <h2 id="s2">2. Prerequisites &amp; Licensing Matrix</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Component</th>
+            <th>ArcGIS Pro Edition</th>
+            <th>Open-Source CLI Edition</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Software / Python</strong></td>
+            <td>ArcGIS Pro 2.9+ / 3.x (includes <code>arcgispro-py3</code>)</td>
+            <td>Python 3.9+ with packages in <code>requirements_opensource.txt</code></td>
+          </tr>
+          <tr>
+            <td><strong>Commercial Licenses</strong></td>
+            <td><strong>3D Analyst</strong> + <strong>Spatial Analyst</strong> (checked out automatically in <code>execute()</code>)</td>
+            <td><strong>None</strong> (100% open-source)</td>
+          </tr>
+          <tr>
+            <td><strong>Peak Temp Disk (per tile)</strong></td>
+            <td>~6–8 GB (1.2 GB <code>.laz</code> &rarr; ~5.7 GB temp <code>.las</code> &rarr; clipped &rarr; deleted immediately)</td>
+            <td>~1.5 GB (single downloaded <code>.laz</code> streamed directly; deleted immediately)</td>
+          </tr>
+          <tr>
+            <td><strong>Peak RAM</strong></td>
+            <td>~1–3 GB (managed by ArcGIS Pro / 3D Analyst)</td>
+            <td>~250–600 MB (2M-point chunked streaming + per-tile NumPy grids)</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <!-- SECTION 3 -->
+      <h2 id="s3">3. End-to-End Processing Architecture</h2>
+      <div class="diagram-box">
+        <svg viewBox="0 0 920 260" width="100%" height="auto" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Technical streaming pipeline architecture">
+          <defs>
+            <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="#003366"/>
+            </marker>
+          </defs>
+
+          <!-- Top Row: Input & Tile Discovery -->
+          <rect x="12" y="14" width="175" height="68" rx="4" fill="#003366"/>
+          <text x="99" y="37" text-anchor="middle" fill="#FCBA19" font-size="10.5" font-weight="700">1. AOI RESOLUTION</text>
+          <text x="99" y="54" text-anchor="middle" fill="#FFFFFF" font-size="11">Sketch / Layer / Selected</text>
+          <text x="99" y="69" text-anchor="middle" fill="#DCE8F5" font-size="10.5">KML / KMZ / GeoJSON / BBox</text>
+
+          <line x1="187" y1="48" x2="215" y2="48" stroke="#003366" stroke-width="2" marker-end="url(#arr)"/>
+
+          <rect x="220" y="14" width="195" height="68" rx="4" fill="#1A5A96"/>
+          <text x="317" y="37" text-anchor="middle" fill="#FCBA19" font-size="10.5" font-weight="700">2. TILE QUEUE &amp; BCGS MATH</text>
+          <text x="317" y="54" text-anchor="middle" fill="#FFFFFF" font-size="11">Local .laz/.las OR S3 ListV2</text>
+          <text x="317" y="69" text-anchor="middle" fill="#DCE8F5" font-size="10.5">nrs.objectstore.gov.bc.ca/gdwuts</text>
+
+          <line x1="415" y1="48" x2="443" y2="48" stroke="#003366" stroke-width="2" marker-end="url(#arr)"/>
+
+          <!-- Dashed streaming loop box -->
+          <rect x="448" y="8" width="458" height="82" rx="5" fill="#EBF4FA" stroke="#1A5A96" stroke-width="1.5" stroke-dasharray="5,3"/>
+          <text x="677" y="24" text-anchor="middle" fill="#003366" font-size="10.5" font-weight="700">3. PER-TILE STREAMING LOOP (1 TILE ON DISK AT A TIME &rarr; IMMEDIATE CLEANUP)</text>
+
+          <rect x="460" y="32" width="136" height="48" rx="3" fill="#FFFFFF" stroke="#1A5A96"/>
+          <text x="528" y="52" text-anchor="middle" fill="#003366" font-size="10.5" font-weight="700">Download &amp; Clip</text>
+          <text x="528" y="67" text-anchor="middle" fill="#5A5A5C" font-size="9.8">+25 m AOI buffer</text>
+
+          <line x1="596" y1="56" x2="612" y2="56" stroke="#003366" stroke-width="1.8" marker-end="url(#arr)"/>
+
+          <rect x="616" y="32" width="136" height="48" rx="3" fill="#FFFFFF" stroke="#1A5A96"/>
+          <text x="684" y="52" text-anchor="middle" fill="#003366" font-size="10.5" font-weight="700">Classify / nDSM</text>
+          <text x="684" y="67" text-anchor="middle" fill="#5A5A5C" font-size="9.8">C6 or Ground+Roof</text>
+
+          <line x1="752" y1="56" x2="768" y2="56" stroke="#003366" stroke-width="1.8" marker-end="url(#arr)"/>
+
+          <rect x="772" y="32" width="124" height="48" rx="3" fill="#FFFFFF" stroke="#1A5A96"/>
+          <text x="834" y="52" text-anchor="middle" fill="#003366" font-size="10.5" font-weight="700">Raw Polys + DTM</text>
+          <text x="834" y="67" text-anchor="middle" fill="#5A5A5C" font-size="9.8">Delete tile scratch</text>
+
+          <!-- Connector down to Row 2 -->
+          <path d="M 677 90 L 677 112 L 105 112 L 105 130" fill="none" stroke="#003366" stroke-width="2" marker-end="url(#arr)"/>
+
+          <!-- Row 2: Seam-Free Merge, Filters, Output -->
+          <rect x="12" y="134" width="188" height="72" rx="4" fill="#38598A"/>
+          <text x="106" y="156" text-anchor="middle" fill="#FCBA19" font-size="10.5" font-weight="700">4. SEAM-FREE MERGE</text>
+          <text x="106" y="173" text-anchor="middle" fill="#FFFFFF" font-size="11">Dissolve across tile seams</text>
+          <text x="106" y="188" text-anchor="middle" fill="#DCE8F5" font-size="10">Area filter, hole fill, CIRCLE</text>
+          <text x="106" y="200" text-anchor="middle" fill="#DCE8F5" font-size="10">vs RIGHT_ANGLES reg.</text>
+
+          <line x1="200" y1="170" x2="224" y2="170" stroke="#003366" stroke-width="2" marker-end="url(#arr)"/>
+
+          <rect x="229" y="134" width="210" height="72" rx="4" fill="#38598A"/>
+          <text x="334" y="156" text-anchor="middle" fill="#FCBA19" font-size="10.5" font-weight="700">5. FALSE-POSITIVE FILTERS</text>
+          <text x="334" y="173" text-anchor="middle" fill="#FFFFFF" font-size="11">Spectral Veg (GeoBC WMS / NDVI)</text>
+          <text x="334" y="188" text-anchor="middle" fill="#DCE8F5" font-size="10">Bridges (MoTI + DRA + Rail + DTM)</text>
+          <text x="334" y="200" text-anchor="middle" fill="#DCE8F5" font-size="10">Rural Timber Isolation Filter</text>
+
+          <line x1="439" y1="170" x2="463" y2="170" stroke="#003366" stroke-width="2" marker-end="url(#arr)"/>
+
+          <rect x="468" y="134" width="196" height="72" rx="4" fill="#38598A"/>
+          <text x="566" y="156" text-anchor="middle" fill="#FCBA19" font-size="10.5" font-weight="700">6. 3D HEIGHT ATTRIBUTION</text>
+          <text x="566" y="173" text-anchor="middle" fill="#FFFFFF" font-size="11">Ground_Z, Roof Min/Max/Mean</text>
+          <text x="566" y="188" text-anchor="middle" fill="#DCE8F5" font-size="10">Bldg_Ht &amp; Mean_Ht above DTM</text>
+          <text x="566" y="200" text-anchor="middle" fill="#DCE8F5" font-size="10">(area-weighted in OS CLI)</text>
+
+          <line x1="664" y1="170" x2="688" y2="170" stroke="#003366" stroke-width="2" marker-end="url(#arr)"/>
+
+          <rect x="693" y="134" width="213" height="72" rx="4" fill="#2E8540"/>
+          <text x="799" y="156" text-anchor="middle" fill="#FFE08A" font-size="10.5" font-weight="700">7. OUTPUT DELIVERABLES</text>
+          <text x="799" y="173" text-anchor="middle" fill="#FFFFFF" font-size="11">&lt;Name&gt; Polygons (.gdb/.gpkg/.shp)</text>
+          <text x="799" y="188" text-anchor="middle" fill="#E9F7EC" font-size="10">&lt;Name&gt;_points (guaranteed interior)</text>
+          <text x="799" y="200" text-anchor="middle" fill="#E9F7EC" font-size="10">&lt;Name&gt;.kml (WGS84 KML 2.2)</text>
+
+          <text x="460" y="242" text-anchor="middle" fill="#5A5A5C" font-size="11">
+            Source .laz files are strictly read-only. All temporary decompression/rasters occur inside local %TEMP% (or --scratch-folder) and are removed automatically.
+          </text>
+        </svg>
+        <div class="diagram-caption">
+          Figure 1 — Tile-by-tile streaming architecture shared by <code>LidarBuildingFootprints.pyt</code> and <code>extract_buildings_opensource.py</code>.
+        </div>
+      </div>
+
+      <h3>BCGS Quadtree Tile Math (LidarBC Discovery)</h3>
+      <p>
+        Given an AOI in WGS84, the suite maps each intersecting 1:2,500 sub-tile using the BC Geographic System
+        (BCGS) hierarchy: 1:250k NTS serpentine lettering (<code>a–p</code>), 1:20k grid (West&rarr;East, South&rarr;North,
+        <code>001–100</code>), and three levels of quadtree subdivision (<code>1=SW, 2=SE, 3=NW, 4=NE</code>,
+        producing IDs such as <code>bc_092b062_2_2_3</code>). It queries anonymous S3 XML listings on
+        <code>gdwuts</code>, selects the newest available acquisition year per tile (unless pinned via
+        <code>lidarbc_year</code>), and verifies the count against <code>max_download_tiles</code> (default <code>64</code>;
+        <code>0</code> = unlimited).
+      </p>
+
+      <!-- SECTION 4 -->
+      <h2 id="s4">4. BC Open Data &amp; Network Endpoints</h2>
+      <p>
+        All remote services are public, anonymous (zero API keys required), and fail gracefully to offline fallbacks
+        when run behind a strict firewall or without internet access:
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th style="width: 22%;">Service</th>
+            <th style="width: 34%;">Endpoint / Layer</th>
+            <th style="width: 14%;">Protocol</th>
+            <th style="width: 30%;">Purpose &amp; Offline Fallback</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>BC LidarBC Open Data</strong></td>
+            <td><code>https://nrs.objectstore.gov.bc.ca/gdwuts/</code></td>
+            <td>HTTPS / S3 ListV2</td>
+            <td>Auto-discovery &amp; streaming download of <code>.laz</code> point clouds. Offline: supply local <code>.laz/.las</code>.</td>
+          </tr>
+          <tr>
+            <td><strong>GeoBC Orthophoto WMS</strong></td>
+            <td><code>https://openmaps.gov.bc.ca/ecwp/ecw_wms.dll</code><br />Layer: <code>IMAGES</code></td>
+            <td>WMS 1.1.1 (RGB)</td>
+            <td>Primary sub-meter RGB orthophoto source inside BC for GLI vegetation filtering (ArcGIS Pro). Fallback: Esri World Imagery REST.</td>
+          </tr>
+          <tr>
+            <td><strong>Esri World Imagery</strong></td>
+            <td><code>services.arcgisonline.com/.../World_Imagery/MapServer/export</code></td>
+            <td>ArcGIS REST</td>
+            <td>Global RGB fallback if GeoBC WMS is unreachable or AOI is outside BC. Offline: skips veg filter or uses local ortho.</td>
+          </tr>
+          <tr>
+            <td><strong>BC MoTI Road Structures</strong></td>
+            <td><code>https://openmaps.gov.bc.ca/geo/pub/ows</code><br /><code>pub:WHSE_IMAGERY_AND_BASE_MAPS.MOT_ROAD_STRUCTURE_SP</code></td>
+            <td>WFS 2.0.0 GeoJSON</td>
+            <td>Official highway &amp; pedestrian bridges/overpasses (4.0 m proximity drop). Offline: falls back to DTM abutment check.</td>
+          </tr>
+          <tr>
+            <td><strong>BC Digital Road Atlas</strong></td>
+            <td><code>https://openmaps.gov.bc.ca/geo/pub/ows</code><br /><code>pub:WHSE_BASEMAPPING.DRA_DGTL_ROAD_ATLAS_MPAR_SP</code></td>
+            <td>WFS 2.0.0 GeoJSON</td>
+            <td>Road/FSR bridge through-traversal check (excludes <code>driveway</code>) + reused as road context for rural isolation filter.</td>
+          </tr>
+          <tr>
+            <td><strong>BC Railway Tracks</strong></td>
+            <td><code>https://openmaps.gov.bc.ca/geo/pub/ows</code><br /><code>pub:WHSE_BASEMAPPING.GBA_RAILWAY_TRACKS_SP</code></td>
+            <td>WFS 2.0.0 GeoJSON</td>
+            <td>Catches rail bridges &amp; timber trestles via centerline through-traversal.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <!-- SECTION 5 -->
+      <h2 id="s5">5. Classification, Filtering &amp; Regularization Logic</h2>
+
+      <h3>5.1 Point Cloud Classification</h3>
+      <ul>
+        <li>
+          <strong>ArcGIS Pro (<code>LidarBuildingFootprints.pyt</code>):</strong> Decompresses <code>.laz</code> to
+          temporary local <code>.las</code> via <code>ConvertLas</code> (required by <code>CreateLasDataset</code>),
+          clips to a <code>+25 m</code> buffered AOI via <code>ExtractLas</code>, immediately deletes the full tile
+          <code>.las</code>, and inspects ASPRS class counts. In <code>AUTO</code> mode, existing ASPRS Class 6
+          (&ge;50 pts) is used directly; otherwise temporary <code>[3, 4, 5, 12]</code> classes are reset to Class 1 via
+          <code>ChangeLasClassCodes</code> (preserving <code>2, 7, 9, 10, 11, 17, 18</code>), ground is classified if
+          Class 2 is absent (<code>ClassifyLasGround</code>), and <code>ClassifyLasBuilding</code> runs (default
+          <code>AGGRESSIVE</code>, <code>10 m²</code>, <code>2.0 m</code>). Rasterization uses
+          <code>LasPointStatsAsRaster(PREDOMINANT_CLASS)</code> + 8-neighbor <code>MajorityFilter</code>.
+        </li>
+        <li>
+          <strong>Open-Source CLI (<code>extract_buildings_opensource.py</code>):</strong> Streams <code>.laz</code> in
+          <code>2,000,000</code>-point chunks via <code>laspy[lazrs]</code>. Excludes ASPRS Classes
+          <code>2, 7, 9, 10, 11, 17, 18</code> from roof candidates. Uses Class 6 directly if &ge;50 pts exist;
+          otherwise builds a Delaunay-interpolated bare-earth DTM from Class 2 (or morphological grey opening fallback)
+          and detects roof cells via:
+          <code>HAG &ge; 2.0 m</code> &and; <code>single_return_ratio &ge; 0.55</code> &and;
+          <code>cell_z_range &le; 1.2 m</code> &and; <code>3&times;3 local_roughness &le; 0.45 m</code>,
+          followed by <code>3&times;3</code> binary closing and 8-neighbor majority filter.
+        </li>
+      </ul>
+
+      <h3>5.2 Seam-Free Multi-Tile Dissolve &amp; Shape-Aware Regularization</h3>
+      <ul>
+        <li>
+          Raw building polygons from all tiles are dissolved across tile seams (<code>Dissolve(SINGLE_PART)</code> in
+          ArcPy; <code>unary_union</code> with area-weighted elevation merge in Open-Source), filtered by
+          <code>min_building_area</code> (default <code>10 m²</code>), and interior roof holes smaller than
+          <code>fill_holes_area</code> (default <code>10 m²</code>) are filled.
+        </li>
+        <li>
+          <strong>Circular Structure Detection:</strong> Polygons with convex-hull compactness
+          <code>4&pi;A<sub>hull</sub> / P<sub>hull</sub>² &ge; 0.90</code> and solidity
+          <code>A / A<sub>hull</sub> &ge; 0.88</code> are tagged <code>Shape_Type = "CIRCLE"</code> and regularized
+          with <code>CIRCLE</code> (ArcPy) or area-equivalent circular buffer (Open-Source); remaining footprints
+          use <code>RIGHT_ANGLES</code> (default) or orthogonal MBR-aligned snapping.
+        </li>
+      </ul>
+
+      <h3>5.3 Spectral Vegetation Filter (ArcGIS Pro)</h3>
+      <ul>
+        <li><strong>3-Band RGB (Auto GeoBC WMS / Esri / Local RGB):</strong> Computes Green Leaf Index <code>GLI = (2G &minus; R &minus; B) / (2G + R + B)</code>; vegetation pixels where <code>GLI &gt; 0.08</code>.</li>
+        <li><strong>4-Band RGB+NIR (Local Ortho):</strong> Computes <code>NDVI = (NIR &minus; R) / (NIR + R)</code>; vegetation pixels where <code>NDVI &gt; 0.25</code>.</li>
+        <li>Computes zonal mean <code>Veg_Frac</code> (0.0–1.0) per building and drops polygons exceeding <code>max_veg_fraction</code> (default <code>0.60</code>).</li>
+      </ul>
+
+      <h3>5.4 3-Layer Bridge &amp; Overpass Filter (Both Editions)</h3>
+      <table>
+        <thead>
+          <tr>
+            <th style="width: 18%;">Layer</th>
+            <th style="width: 42%;">Detection Criterion</th>
+            <th style="width: 40%;">Why It Protects Real Buildings</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>1. ASPRS Classes</strong></td>
+            <td>Excludes Classes <code>10</code> (Rail), <code>11</code> (Road Surface), and <code>17</code> (Bridge Deck) upfront.</td>
+            <td>Uses authoritative vendor/GeoBC classification where present.</td>
+          </tr>
+          <tr>
+            <td><strong>2. DataBC WFS Network</strong></td>
+            <td>
+              <strong>Pass A:</strong> Within <code>4.0 m</code> of <code>MOT_ROAD_STRUCTURE_SP</code>.<br />
+              <strong>Pass B:</strong> Traversed by DRA road (excl. <code>driveway</code>), BC Rail, or local <code>--roads</code>:
+              clipped interior length &ge; <code>2.5 m</code> AND (&ge;2 boundary crossings OR length &ge; <code>0.55 &times; short_side</code>).
+            </td>
+            <td>Houses sit beside roads; road centerlines grazing a roof corner by &lt;2.5 m or dead-end driveways do not trigger removal.</td>
+          </tr>
+          <tr>
+            <td><strong>3. Offline DTM &amp; Water Check</strong></td>
+            <td>
+              Evaluated only on elongated structures (<code>aspect &ge; 2.5</code>, <code>width &le; 22 m</code>, <code>length &ge; 8 m</code>):<br />
+              &bull; <strong>Abutment Ramp:</strong> BOTH short ends within <code>1.2 m</code> of DTM AND BOTH long sides drop &ge; <code>2.0 m</code>.<br />
+              &bull; <strong>Water/Void Flanks (OS):</strong> &ge;35% Class 9/no-return voids on both long flanks + 1 ground-flush end.
+            </td>
+            <td>Barns/mobile homes drop &ge;2 m on all 4 sides; hillside walk-outs only meet ground on one side; boathouses have raised roofs.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>5.5 Contextual Rural Isolation Filter</h3>
+      <p>
+        Removes small polygons (<code>Area_SqM &lt; 25 m²</code>) located farther than <code>150 m</code> from
+        <strong>both</strong> any primary building (<code>&ge; 25 m²</code>) and any road feature (local
+        <code>in_roads</code> / <code>--roads</code>, or automatically reusing the fetched BC DRA road network).
+        If neither primary buildings nor roads exist in the extent, small structures are safely retained.
+      </p>
+
+      <!-- SECTION 6 -->
+      <h2 id="s6">6. Output Schema &amp; Derived Deliverables</h2>
+      <p>
+        Every run produces three synchronized outputs: <code>&lt;OutputName&gt;</code> (polygons),
+        <code>&lt;OutputName&gt;_points</code> (guaranteed interior <code>labelPoint</code> / <code>representative_point()</code>
+        in the same container), and <code>&lt;OutputName&gt;.kml</code> (WGS84 KML 2.2 with styled polygon &amp; point
+        folders, HTML popup cards, and <code>&lt;ExtendedData&gt;</code>, placed in the parent directory containing the
+        <code>.gdb</code>). All field names are &le;10 characters for seamless <code>.gdb</code> / <code>.gpkg</code> /
+        <code>.shp</code> compatibility:
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th style="width: 16%;">Field</th>
+            <th style="width: 12%;">Type</th>
+            <th style="width: 14%;">Availability</th>
+            <th style="width: 58%;">Definition</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><code>BLDG_ID</code></td><td>Long</td><td>Both</td><td>Sequential building identifier (<code>1..N</code>), renumbered after all filters.</td></tr>
+          <tr><td><code>Area_SqM</code></td><td>Double</td><td>Both</td><td>Planar footprint area in square meters (geodesic if geographic CRS).</td></tr>
+          <tr><td><code>Perim_M</code></td><td>Double</td><td>Both</td><td>Planar footprint perimeter in meters.</td></tr>
+          <tr><td><code>Shape_Type</code></td><td>Text (16)</td><td>Both</td><td><code>POLYGON</code> or <code>CIRCLE</code> (silos / storage tanks).</td></tr>
+          <tr><td><code>Veg_Frac</code></td><td>Double</td><td>ArcGIS Pro</td><td>Mean spectral vegetation pixel fraction (<code>0.00–1.00</code>) inside footprint.</td></tr>
+          <tr><td><code>Ground_Z</code></td><td>Double</td><td>Both</td><td>Mean bare-earth DTM elevation beneath the footprint (Z units).</td></tr>
+          <tr><td><code>Roof_MinZ</code></td><td>Double</td><td>Both</td><td>Minimum roof elevation inside the footprint (Z units).</td></tr>
+          <tr><td><code>Roof_MaxZ</code></td><td>Double</td><td>Both</td><td>Maximum roof / ridge elevation inside the footprint (Z units).</td></tr>
+          <tr><td><code>Roof_MeanZ</code></td><td>Double</td><td>Both</td><td>Mean roof elevation inside the footprint (Z units).</td></tr>
+          <tr><td><code>Bldg_Ht</code></td><td>Double</td><td>Both</td><td>Maximum height above ground: <code>max(0, Roof_MaxZ &minus; Ground_Z)</code>.</td></tr>
+          <tr><td><code>Mean_Ht</code></td><td>Double</td><td>Both</td><td>Mean height above ground: <code>max(0, Roof_MeanZ &minus; Ground_Z)</code> (ideal for 3D extrusion).</td></tr>
+          <tr><td><code>Source_Las</code></td><td>Text (120)</td><td>Both</td><td>Source <code>.laz</code> filename or multi-tile summary string.</td></tr>
+        </tbody>
+      </table>
+
+      <!-- SECTION 7 -->
+      <h2 id="s7">7. ArcGIS Pro Parameters &amp; CLI Flag Reference</h2>
+
+      <h3>Key CLI Examples</h3>
+<pre><code># 1. Open-Source CLI — Auto-download BC LidarBC using a geojson.io or Google Earth KML AOI
+python extract_buildings_opensource.py ^
+  --fetch-lidarbc ^
+  --aoi my_study_area.geojson ^
+  --max-download-tiles 0 ^
+  -o out\MyArea_Buildings.gpkg
+
+# 2. Open-Source CLI — Quick WGS84 bounding box (min_lon,min_lat,max_lon,max_lat)
+python extract_buildings_opensource.py ^
+  --fetch-lidarbc ^
+  --bbox -123.66,48.61,-123.62,48.63 ^
+  -o Lidar_building_footprints.gdb\Shawnigan_OS
+
+# 3. Headless ArcPy CLI (ArcGIS Pro propy.bat) — Auto-download LidarBC with GDB AOI
+run_headless_arcpy.bat ^
+  --fetch-lidarbc ^
+  --aoi Lidar_building_footprints.gdb\TEST_AOI\TEST_AOI_Shawnigan ^
+  -o Lidar_building_footprints.gdb\Shawnigan_ArcPy ^
+  --log-file run.log</code></pre>
+
+      <h3>Parameter &amp; Flag Mapping</h3>
+      <table>
+        <thead>
+          <tr>
+            <th style="width: 24%;">ArcGIS Pro Parameter</th>
+            <th style="width: 26%;">Headless ArcPy Flag</th>
+            <th style="width: 26%;">Open-Source CLI Flag</th>
+            <th style="width: 24%;">Default</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><code>in_lidar</code></td><td><code>-i / --input</code></td><td><code>-i / --input</code></td><td>Optional if auto-fetch</td></tr>
+          <tr><td><code>out_footprints</code></td><td><code>-o / --output</code></td><td><code>-o / --output</code></td><td>Required</td></tr>
+          <tr><td><code>aoi_boundary</code> / <code>aoi_file</code></td><td><code>--aoi</code></td><td><code>--aoi</code> / <code>--bbox</code></td><td>Optional (req. for fetch)</td></tr>
+          <tr><td><code>aoi_selected_only</code></td><td>— (GUI layer selection)</td><td>—</td><td><code>False</code></td></tr>
+          <tr><td><code>auto_fetch_lidarbc</code></td><td><code>--fetch-lidarbc</code></td><td><code>--fetch-lidarbc</code></td><td><code>True</code> (GUI) / flag (CLI)</td></tr>
+          <tr><td><code>lidarbc_year</code></td><td><code>--lidarbc-year</code></td><td><code>--lidarbc-year</code></td><td>Newest available</td></tr>
+          <tr><td><code>max_download_tiles</code></td><td><code>--max-download-tiles</code></td><td><code>--max-download-tiles</code></td><td><code>64</code> (<code>0</code> = unlimited)</td></tr>
+          <tr><td><code>classification_mode</code></td><td><code>--mode</code></td><td><code>--mode</code> (<code>auto|class6|ndsm</code>)</td><td><code>AUTO</code> / <code>auto</code></td></tr>
+          <tr><td><code>cell_size</code></td><td><code>--cell-size</code></td><td><code>--cell-size</code></td><td><code>0.5</code> m</td></tr>
+          <tr><td><code>min_building_area</code></td><td><code>--min-area</code></td><td><code>--min-area</code></td><td><code>10</code> m²</td></tr>
+          <tr><td><code>min_rooftop_height</code></td><td><code>--min-height</code></td><td><code>--min-height</code></td><td><code>2.0</code> m</td></tr>
+          <tr><td><code>regularize_footprints</code></td><td><code>--no-regularize</code></td><td><code>--no-regularize</code></td><td>Enabled (tol <code>1.0</code> m)</td></tr>
+          <tr><td><code>detect_circles</code></td><td><code>--no-detect-circles</code></td><td><code>--no-detect-circles</code></td><td>Enabled</td></tr>
+          <tr><td><code>veg_filter_mode</code> / <code>max_veg</code></td><td><code>--veg-filter</code> / <code>--max-veg-fraction</code></td><td>— (use nDSM return/roughness)</td><td><code>AUTO_OPEN_IMAGERY</code> / <code>0.60</code></td></tr>
+          <tr><td><code>enable_bridge_filter</code></td><td><code>--no-bridge-filter</code></td><td><code>--no-bridge-filter</code> / <code>--no-bc-wfs</code></td><td>Enabled</td></tr>
+          <tr><td><code>enable_context_filter</code></td><td><code>--no-context-filter</code></td><td><code>--no-context-filter</code></td><td>Enabled (<code>25 m²</code>, <code>150 m</code>)</td></tr>
+          <tr><td><code>in_roads</code></td><td><code>--roads</code></td><td><code>--roads</code></td><td>Optional (auto BC DRA)</td></tr>
+          <tr><td>— (nDSM tuning)</td><td>—</td><td><code>--single-return-ratio</code> / <code>--max-roughness</code> / <code>--max-cell-z-range</code></td><td><code>0.55</code> / <code>0.45</code> / <code>1.2</code></td></tr>
+        </tbody>
+      </table>
+
+      <!-- SECTION 8 -->
+      <h2 id="s8">8. Performance, Scratch Sizing &amp; Troubleshooting</h2>
+      <div class="callout warn">
+        <div class="callout-title">Scratch Drive Placement on VDI / Network Shares</div>
+        Always keep scratch processing on a local SSD (defaults to <code>%TEMP%</code>, e.g., <code>T:\</code> or
+        <code>C:\Temp</code>), never on a mapped network drive (<code>W:\</code>). While tile-by-tile streaming limits
+        peak scratch disk to a single tile (~6–8 GB in ArcGIS Pro, ~1.5 GB in Open-Source), ensure at least
+        <strong>10–15 GB free</strong> on your local temp drive before running large multi-tile AOIs.
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th style="width: 30%;">Symptom</th>
+            <th style="width: 34%;">Likely Cause</th>
+            <th style="width: 36%;">Resolution</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>AOI exceeds max tile safety limit</strong></td>
+            <td>Large AOI intersects &gt;64 LidarBC tiles.</td>
+            <td>Set <strong>Max Auto-Download Tiles</strong> to <code>0</code> (unlimited) or pass <code>--max-download-tiles 0</code>.</td>
+          </tr>
+          <tr>
+            <td><strong>Dense forest canopy appearing as buildings (Open-Source nDSM)</strong></td>
+            <td>Conifer crowns passing single-return &amp; curvature thresholds.</td>
+            <td>Raise <code>--single-return-ratio 0.65</code> and/or tighten <code>--max-roughness 0.35</code>.</td>
+          </tr>
+          <tr>
+            <td><strong>Small sheds under overhanging trees missed</strong></td>
+            <td>Tree canopy causes multi-returns or high greenness fraction.</td>
+            <td>Lower <code>--single-return-ratio 0.45</code> (OS) or raise <code>max_veg_fraction</code> to <code>0.70–0.75</code> (ArcGIS Pro).</td>
+          </tr>
+          <tr>
+            <td><strong>Zero Class 6 points found</strong></td>
+            <td>GeoBC tile is ground+unclassified only, and mode was set to <code>USE_EXISTING_CLASS6</code>.</td>
+            <td>Use <code>AUTO</code> mode (default) and keep <em>Include Vegetation/Overlap Points (3, 4, 5, 12)</em> checked.</td>
+          </tr>
+          <tr>
+            <td><strong>ArcGIS Pro toolbox UI looks stale after update</strong></td>
+            <td>ArcGIS Pro caches <code>.pyt</code> parameter definitions until refreshed.</td>
+            <td>Right-click <code>LidarBuildingFootprints.pyt</code> in Catalog &rarr; <strong>Refresh</strong> (or restart Pro).</td>
+          </tr>
+        </tbody>
+      </table>
+    </main>
+
+    <footer class="bc-footer">
+      <div>Province of British Columbia &nbsp;|&nbsp; LiDAR Building Footprint Extraction Suite — Technical Reference</div>
+      <div>Companion document: <code>BCGov_Lidar_Building_Footprints_Overview.pdf</code> &nbsp;|&nbsp; November 2026</div>
+    </footer>
+  </div>
+</body>
+</html>

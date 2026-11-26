@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#003366" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="BC Buildings" />
+  <title>BC LiDAR Building Footprints</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">
+      <span class="brand-bar"></span>
+      <div>
+        <div class="brand-title">BC LiDAR Buildings</div>
+        <div class="brand-sub">LidarBC Open Data &bull; Mobile Extractor</div>
+      </div>
+    </div>
+    <div class="header-actions">
+      <button id="btnLocate" class="icon-btn" title="Locate Me (GPS)" aria-label="Locate Me">&#9678;</button>
+      <button id="btnSettings" class="icon-btn" title="Settings &amp; Server URL" aria-label="Settings">&#9881;</button>
+    </div>
+  </header>
+
+  <div id="map"></div>
+
+  <!-- Active drawing instructions banner -->
+  <div id="drawBanner" class="draw-banner hidden">
+    <span id="drawBannerText">Drag 1 finger to draw your study area</span>
+    <button id="btnFinishPoly" class="hidden">Finish</button>
+    <button id="btnCancelDraw">Cancel</button>
+  </div>
+
+  <!-- Right-side map tools -->
+  <div class="basemap-bar">
+    <button id="btnBasemap" class="map-fab" title="Switch Basemap (Satellite / GeoBC Ortho / Streets)">&#128506;</button>
+    <button id="btnTapPoly" class="map-fab" title="Tap-Corners Polygon Mode">&#9671;</button>
+  </div>
+
+  <!-- Bottom mobile dock -->
+  <section class="bottom-dock" aria-label="Extraction Controls">
+    <div class="aoi-summary">
+      <span id="aoiStatus">Tap <strong>Draw AOI</strong> to sketch an area in BC</span>
+      <span id="basemapLabel">Satellite</span>
+    </div>
+
+    <div class="btn-row">
+      <button id="btnDrawFreehand" class="btn btn-gold">&#9998; Draw AOI</button>
+      <button id="btnExtract" class="btn btn-primary" disabled>&#9654; Extract</button>
+      <button id="btnClear" class="btn btn-secondary" title="Clear AOI &amp; Results">&#10005;</button>
+    </div>
+
+    <!-- Live Job Progress -->
+    <div id="progressPanel" class="progress-panel hidden">
+      <div class="progress-head">
+        <span id="progressStage">Submitting job...</span>
+        <span id="progressPct">0%</span>
+      </div>
+      <div class="progress-track">
+        <div id="progressFill" class="progress-fill"></div>
+      </div>
+      <div id="progressLog" class="log-line">Connecting to LiDAR processing server...</div>
+    </div>
+
+    <!-- Results KPIs & 1-Tap Downloads -->
+    <div id="resultsPanel" class="results-panel hidden">
+      <div class="result-kpis">
+        <div class="kpi-pill">
+          <div id="kpiCount" class="val">0</div>
+          <div class="lbl">Buildings</div>
+        </div>
+        <div class="kpi-pill">
+          <div id="kpiAvgHt" class="val">—</div>
+          <div class="lbl">Avg Height</div>
+        </div>
+        <div class="kpi-pill">
+          <div id="kpiArea" class="val">—</div>
+          <div class="lbl">Total Area</div>
+        </div>
+      </div>
+      <div class="download-row">
+        <a id="dlKml" class="btn btn-gold btn-sm" download>&#8681; KML</a>
+        <a id="dlGpkg" class="btn btn-primary btn-sm" download>&#8681; GPKG</a>
+        <a id="dlGeojson" class="btn btn-secondary btn-sm" download>&#8681; GeoJSON</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Settings Modal -->
+  <div id="settingsModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+    <div class="modal-sheet">
+      <div class="modal-header">
+        <h2 id="settingsTitle">Extraction Settings</h2>
+        <button id="btnCloseSettings" class="btn btn-secondary btn-sm">Done</button>
+      </div>
+
+      <div class="field-group">
+        <label for="inpApiUrl">Processing Server URL</label>
+        <input id="inpApiUrl" type="url" placeholder="Leave blank if hosted with backend (or https://...modal.run)" />
+        <div class="help-text">
+          Leave blank when using the combined Modal / Cloud Run / Docker URL. Set this if hosting the frontend separately on GitHub Pages or Cloudflare Pages.
+        </div>
+      </div>
+
+      <div class="field-row">
+        <div class="field-group">
+          <label for="inpMinArea">Min Building Area (m&sup2;)</label>
+          <input id="inpMinArea" type="number" min="4" max="500" step="1" value="10" />
+        </div>
+        <div class="field-group">
+          <label for="inpMinHeight">Min Roof Height (m)</label>
+          <input id="inpMinHeight" type="number" min="1" max="20" step="0.5" value="2.0" />
+        </div>
+      </div>
+
+      <div class="field-row">
+        <div class="field-group">
+          <label for="inpCellSize">Raster Cell Size (m)</label>
+          <select id="inpCellSize">
+            <option value="0.5" selected>0.5 m (High Detail)</option>
+            <option value="0.75">0.75 m (Balanced)</option>
+            <option value="1.0">1.0 m (Faster / Rural)</option>
+          </select>
+        </div>
+        <div class="field-group">
+          <label for="inpMaxTiles">Max LidarBC Tiles</label>
+          <input id="inpMaxTiles" type="number" min="1" max="32" step="1" value="12" />
+        </div>
+      </div>
+
+      <div class="field-group">
+        <label for="inpYear">LidarBC Year (Optional)</label>
+        <input id="inpYear" type="text" maxlength="4" placeholder="Blank = newest available per tile" />
+      </div>
+
+      <div class="toggle-row">
+        <span>Square Roof Footprints (Regularize)</span>
+        <input id="chkRegularize" type="checkbox" checked />
+      </div>
+      <div class="toggle-row">
+        <span>Detect Circular Structures (Silos / Tanks)</span>
+        <input id="chkCircles" type="checkbox" checked />
+      </div>
+      <div class="toggle-row">
+        <span>Filter Bridges (BC MoTI / DRA / Rail + DTM)</span>
+        <input id="chkBridges" type="checkbox" checked />
+      </div>
+      <div class="toggle-row">
+        <span>Filter Isolated Deep-Timber Noise</span>
+        <input id="chkContext" type="checkbox" checked />
+      </div>
+
+      <div style="margin-top: 14px; display: flex; gap: 8px;">
+        <button id="btnTestServer" class="btn btn-secondary btn-sm" style="flex:1;">Test Server Connection</button>
+        <span id="serverStatusText" style="font-size:12px; align-self:center; color:#5F6368;"></span>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="./app.js"></script>
+</body>
+</html>

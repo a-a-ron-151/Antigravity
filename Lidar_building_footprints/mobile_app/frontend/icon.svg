@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#003366"/>
+  <rect x="0" y="424" width="512" height="28" fill="#FCBA19"/>
+  <!-- Stylized building footprints & roof heights -->
+  <polygon points="96,210 220,140 310,192 186,262" fill="#1A5A96" stroke="#FCBA19" stroke-width="10" stroke-linejoin="round"/>
+  <polygon points="96,210 186,262 186,348 96,296" fill="#2A6FB0" stroke="#FCBA19" stroke-width="8" stroke-linejoin="round"/>
+  <polygon points="186,262 310,192 310,278 186,348" fill="#0E447A" stroke="#FCBA19" stroke-width="8" stroke-linejoin="round"/>
+  <!-- Secondary building / shed -->
+  <polygon points="295,285 375,240 428,270 348,315" fill="#2E8540" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+  <polygon points="295,285 348,315 348,370 295,340" fill="#236B32" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round"/>
+  <polygon points="348,315 428,270 428,325 348,370" fill="#1A5226" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round"/>
+  <!-- Interior pin dot -->
+  <circle cx="203" cy="201" r="14" fill="#FCBA19" stroke="#FFFFFF" stroke-width="5"/>
+</svg>
