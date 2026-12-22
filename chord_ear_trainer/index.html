@@ -3135,16 +3135,19 @@
     function updatePlayButtons(playing, bassOnly = false) {
       const icon = document.getElementById('prog-play-icon');
       const label = document.getElementById('prog-play-label');
+      const fullBtn = document.getElementById('prog-play-full-btn');
       const fullIcon = document.getElementById('prog-full-icon');
       const fullLabel = document.getElementById('prog-full-label');
       const repeatMode = isRepeatBarMode() && !progState.checked;
 
+      // Only show secondary "Loop All 4" button when primary button is in single-bar repeat mode
+      if (fullBtn) fullBtn.style.display = repeatMode ? '' : 'none';
+
       if (playing && !bassOnly && progState.playbackMode === 'all4') {
         if (fullIcon) fullIcon.textContent = '🔁';
         if (fullLabel) fullLabel.textContent = 'Looping All 4';
-        icon.textContent = '▶';
-        label.textContent = repeatMode ? `Loop Bar ${progState.selectedSlot + 1}` : 'Looping All 4';
-        if (!repeatMode) icon.textContent = '🔁';
+        icon.textContent = repeatMode ? '▶' : '🔁';
+        label.textContent = repeatMode ? `Loop Bar ${progState.selectedSlot + 1}` : (progState.checked ? 'Playing All 4' : 'Looping All 4');
       } else if (playing && !bassOnly && progState.playbackMode === 'bar') {
         icon.textContent = '🔁';
         label.textContent = `Looping Bar ${progState.selectedSlot + 1}`;
@@ -3152,7 +3155,7 @@
         if (fullLabel) fullLabel.textContent = 'Loop All 4';
       } else {
         icon.textContent = '▶';
-        label.textContent = repeatMode ? `Loop Bar ${progState.selectedSlot + 1}` : 'Loop All 4';
+        label.textContent = repeatMode ? `Loop Bar ${progState.selectedSlot + 1}` : (progState.checked ? 'Play All 4' : 'Loop All 4');
         if (fullIcon) fullIcon.textContent = '▶';
         if (fullLabel) fullLabel.textContent = 'Loop All 4';
       }
