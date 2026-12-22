@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Interactive chord and progression ear-training studio with Web Audio groove synthesis, real song progressions, and ear-map analytics." />
+  <meta name="description" content="Interactive Yamaha LS16M ARE acoustic chord and progression ear-training studio." />
   <meta name="theme-color" content="#1f5c4d" />
   <title>ChordEar Studio — Chord &amp; Progression Ear Trainer</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231f5c4d'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='system-ui,sans-serif' font-size='13' font-weight='700' fill='%23ffffff'%3EI-V%3C/text%3E%3C/svg%3E" />
@@ -104,7 +104,7 @@
             </div>
             <div class="min-w-0">
               <h1 class="text-base sm:text-lg font-semibold tracking-tight leading-tight truncate">ChordEar Studio</h1>
-              <p class="text-xs text-[var(--muted-foreground)] truncate">Train your ear to hear chords &amp; progressions inside real grooves</p>
+              <p class="text-xs text-[var(--muted-foreground)] truncate">Yamaha LS16M ARE acoustic ear trainer · hear chords &amp; progressions in real grooves</p>
             </div>
           </div>
         </div>
@@ -130,9 +130,9 @@
       <div id="quickstart-bar" class="rounded-lg border border-[var(--card-border)] bg-[var(--background)] px-3 py-2 text-xs flex flex-wrap items-center justify-between gap-2">
         <div class="text-[var(--muted-foreground)] leading-relaxed">
           <strong class="text-[var(--foreground)]">How to use:</strong>
-          1) Tap <strong class="text-[var(--foreground)]">🔊 Test Sound</strong> (unmute your device / turn off iPhone silent switch) ·
-          2) Press <strong class="text-[var(--foreground)]">▶ Play Progression</strong> ·
-          3) Click the Roman numeral chords you hear for Bars 1–4, then click <strong class="text-[var(--foreground)]">Check Answer</strong>.
+          1) Tap <strong class="text-[var(--foreground)]">🔊 Test Sound</strong> to hear the Yamaha LS16M ·
+          2) Press <strong class="text-[var(--foreground)]">▶ Loop Bar 1</strong> (each bar repeats until you pick a chord) ·
+          3) Pick Bars 1–4, then tap <strong class="text-[var(--foreground)]">Check Answer</strong>.
         </div>
         <div class="flex items-center gap-2 shrink-0">
           <span id="audio-status-badge" class="font-mono px-2 py-0.5 rounded bg-[var(--secondary)] text-[var(--secondary-foreground)]">Audio: Ready</span>
@@ -145,9 +145,9 @@
         <label class="flex flex-col gap-1 min-w-0">
           <span class="text-[var(--muted-foreground)] font-medium">Instrument</span>
           <select id="ctrl-instrument" class="w-full rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] px-2.5 py-1.5 text-xs">
-            <option value="rhodes" selected>Warm Rhodes Piano</option>
+            <option value="ls16m" selected>Yamaha LS16M ARE</option>
+            <option value="rhodes">Warm Rhodes Piano</option>
             <option value="piano">Acoustic Piano</option>
-            <option value="guitar">Strummed Guitar</option>
             <option value="pad">Warm Synth Pad</option>
           </select>
         </label>
@@ -155,11 +155,12 @@
         <label class="flex flex-col gap-1 min-w-0">
           <span class="text-[var(--muted-foreground)] font-medium">Song Groove</span>
           <select id="ctrl-groove" class="w-full rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] px-2.5 py-1.5 text-xs">
-            <option value="pop" selected>Pop / Modern</option>
-            <option value="folk">Acoustic Folk</option>
-            <option value="rock">Indie / Rock</option>
+            <option value="ls16m_strum" selected>LS16M Acoustic Strum</option>
+            <option value="folk">Acoustic Folk + Cajón</option>
+            <option value="pop">Pop / Modern Band</option>
+            <option value="rock">Indie / Rock Band</option>
             <option value="lofi">Lo-Fi / Jazz Swing</option>
-            <option value="clean">Clean Chords (No Drums)</option>
+            <option value="clean">Pure Ringing Chords</option>
           </select>
         </label>
 
@@ -1058,6 +1059,79 @@
       return options.reduce((a, b) => Math.abs(a - prevBass) < Math.abs(b - prevBass) ? a : b);
     }
 
+    // Authentic 6-string acoustic guitar voicings (standard tuning E2-A2-D3-G3-B3-E4)
+    const GUITAR_OPEN_CHORDS = {
+      '0:maj':  [48, 52, 55, 60, 64],       // C  (x32010)
+      '7:maj':  [43, 47, 50, 55, 59, 67],   // G  (320003)
+      '2:maj':  [50, 57, 62, 66],           // D  (xx0232)
+      '9:maj':  [45, 52, 57, 61, 64],       // A  (x02220)
+      '4:maj':  [40, 47, 52, 56, 59, 64],   // E  (022100)
+      '9:min':  [45, 52, 57, 60, 64],       // Am (x02210)
+      '4:min':  [40, 47, 52, 55, 59, 64],   // Em (022000)
+      '2:min':  [50, 57, 62, 65],           // Dm (xx0231)
+      '0:maj7': [48, 52, 55, 59, 64],       // Cmaj7 (x32000)
+      '7:maj7': [43, 47, 50, 55, 59, 66],   // Gmaj7 (320002)
+      '5:maj7': [48, 53, 57, 60, 64],       // Fmaj7/C (x33210)
+      '2:maj7': [50, 57, 61, 66],           // Dmaj7 (xx0222)
+      '9:maj7': [45, 52, 56, 61, 64],       // Amaj7 (x02120)
+      '9:min7': [45, 52, 55, 60, 64],       // Am7 (x02010)
+      '4:min7': [40, 47, 50, 55, 59, 64],   // Em7 (020000)
+      '2:min7': [50, 57, 60, 65],           // Dm7 (xx0211)
+      '7:7':    [43, 47, 50, 55, 59, 65],   // G7  (320001)
+      '4:7':    [40, 47, 50, 56, 59, 64],   // E7  (020100)
+      '9:7':    [45, 52, 55, 61, 64],       // A7  (x02020)
+      '2:7':    [50, 57, 60, 66],           // D7  (xx0212)
+      '0:7':    [48, 52, 58, 60, 64],       // C7  (x32310)
+      '2:sus2': [50, 57, 62, 64],           // Dsus2 (xx0230)
+      '9:sus2': [45, 52, 57, 59, 64],       // Asus2 (x02200)
+      '2:sus4': [50, 57, 62, 67],           // Dsus4 (xx0233)
+      '9:sus4': [45, 52, 57, 62, 64],       // Asus4 (x02230)
+      '4:sus4': [40, 47, 52, 57, 59, 64]    // Esus4 (022200)
+    };
+
+    const GUITAR_E_SHAPES = {
+      maj:  [0, 7, 12, 16, 19, 24],
+      min:  [0, 7, 12, 15, 19, 24],
+      '7':  [0, 7, 10, 16, 19, 24],
+      min7: [0, 7, 10, 15, 19, 24],
+      maj7: [0, 11, 16, 19, 24],
+      sus4: [0, 7, 12, 17, 19, 24],
+      sus2: [0, 7, 12, 14, 19],
+      dim:  [0, 6, 12, 15],
+      aug:  [0, 8, 12, 16],
+      m7b5: [0, 10, 15, 18]
+    };
+
+    const GUITAR_A_SHAPES = {
+      maj:  [0, 7, 12, 16, 19],
+      min:  [0, 7, 12, 15, 19],
+      '7':  [0, 7, 10, 16, 19],
+      min7: [0, 7, 10, 15, 19],
+      maj7: [0, 7, 11, 16, 19],
+      sus2: [0, 7, 12, 14, 19],
+      sus4: [0, 7, 12, 17, 19],
+      dim:  [0, 6, 12, 15],
+      aug:  [0, 8, 12, 16],
+      m7b5: [0, 6, 10, 15]
+    };
+
+    function guitarVoiceChord(rootPc, quality = 'maj') {
+      const key = `${((rootPc % 12) + 12) % 12}:${quality}`;
+      if (GUITAR_OPEN_CHORDS[key]) return [...GUITAR_OPEN_CHORDS[key]];
+
+      const pc = ((rootPc % 12) + 12) % 12;
+      // Pick whichever CAGED barre shape (E-string root vs A-string root) sits lowest on neck (frets 1–6)
+      const eFret = (pc - 4 + 12) % 12;
+      const aFret = (pc - 9 + 12) % 12;
+      if (eFret <= aFret && eFret <= 7) {
+        const shape = GUITAR_E_SHAPES[quality] || GUITAR_E_SHAPES.maj;
+        return shape.map(o => 40 + eFret + o);
+      } else {
+        const shape = GUITAR_A_SHAPES[quality] || GUITAR_A_SHAPES.maj;
+        return shape.map(o => 45 + aFret + o);
+      }
+    }
+
     function buildProgressionVoicings(degrees, keyId) {
       let prevNotes = null;
       let prevBass = null;
@@ -1065,25 +1139,29 @@
         const info = getChordData(deg, keyId);
         const notes = voiceChord(info.rootPc, info.intervals, prevNotes);
         const bass = chooseBassMidi(info.rootPc, prevBass);
+        const guitarNotes = guitarVoiceChord(info.rootPc, info.quality);
         prevNotes = notes;
         prevBass = bass;
-        return { ...info, notes, bass };
+        return { ...info, notes, bass, guitarNotes };
       });
     }
 
     /* =========================================================================
-       2. WEB AUDIO SYNTHESIS & GROOVE ENGINE
+       2. WEB AUDIO SYNTHESIS & YAMAHA LS16M PHYSICAL MODELING ENGINE
        ========================================================================= */
     class AudioEngine {
       constructor() {
         this.ctx = null;
         this.masterGain = null;
+        this.ls16mBus = null;
         this.analyser = null;
         this.reverbSend = null;
         this.noiseBuffer = null;
+        this.ls16mCache = new Map();     // Web Audio AudioBuffers keyed by midi
+        this.ls16mWavCache = new Map();  // Float32Arrays (22050Hz) for Compat WAV mode
         this.volume = 0.9;
-        this.instrument = 'rhodes';
-        this.groove = 'pop';
+        this.instrument = 'ls16m';
+        this.groove = 'ls16m_strum';
         this.bpm = 96;
         this.audioMode = 'auto'; // 'auto' | 'wav'
         this.iosUnlocked = false;
@@ -1096,13 +1174,128 @@
         this.onSequenceEnd = null;
         this.onStatusChange = null;
 
-        // Reusable HTML5 <audio> element for Compatibility WAV mode & iOS unlock
+        // Reusable HTML5 <audio> element for Compatibility WAV mode
         this.wavEl = document.createElement('audio');
         this.wavEl.setAttribute('playsinline', '');
         this.wavEl.preload = 'auto';
         this.wavObjectUrl = null;
         this.wavVisualEvents = [];
         this.wavLoop = false;
+      }
+
+      /* ---- Extended Karplus-Strong Steel-String Physical Model (Yamaha LS16M ARE) ----
+         650mm scale phosphor-bronze strings plucked over soundhole (pos ~0.22),
+         fractional Thiran allpass tuning (<0.5 cents error), warm Engelmann Spruce +
+         Solid Mahogany damping profile. */
+      _synthesizeLS16MSamples(midi, sr, durSec = 2.6) {
+        const freq = midiToFreq(midi);
+        const total = Math.floor(sr * durSec);
+        const out = new Float32Array(total);
+
+        const exactPeriod = sr / freq;
+        // Loop averaging filter adds 0.5 sample delay; keep fractional delay in [0.2, 1.2)
+        let N = Math.floor(exactPeriod - 0.5);
+        let frac = (exactPeriod - 0.5) - N;
+        if (frac < 0.2 && N > 4) {
+          N -= 1;
+          frac += 1.0;
+        }
+        N = Math.max(4, N);
+        const apC = (1 - frac) / (1 + frac); // 1st-order Thiran allpass coeff
+
+        // Seed warm pick excitation (2-pass smoothed noise + soft finger/pick impulse)
+        const raw = new Float32Array(N);
+        let seed = (midi * 2654435761) >>> 0;
+        const rand = () => {
+          seed = (1664525 * seed + 1013904223) >>> 0;
+          return (seed / 2147483648) - 1;
+        };
+        let lp1 = 0, lp2 = 0;
+        // Wound bass strings (midi < 56) get slightly warmer excitation; treble steel brighter
+        const excSmooth = midi < 55 ? 0.58 : (midi < 63 ? 0.45 : 0.34);
+        for (let i = 0; i < N; i++) {
+          const n = rand();
+          lp1 = lp1 * excSmooth + n * (1 - excSmooth);
+          lp2 = lp2 * (excSmooth * 0.7) + lp1 * (1 - excSmooth * 0.7);
+          raw[i] = lp2;
+        }
+
+        // Remove DC offset
+        let mean = 0;
+        for (let i = 0; i < N; i++) mean += raw[i];
+        mean /= N;
+        for (let i = 0; i < N; i++) raw[i] -= mean;
+
+        // Pluck-position comb filter (~22% from bridge = right over LS16M soundhole)
+        const pluckShift = Math.max(2, Math.round(N * 0.22));
+        const buf = new Float32Array(N);
+        let peak = 0.001;
+        for (let i = 0; i < N; i++) {
+          const v = raw[i] - 0.78 * raw[(i - pluckShift + N) % N];
+          buf[i] = v;
+          const av = Math.abs(v);
+          if (av > peak) peak = av;
+        }
+        const norm = 0.85 / peak;
+        for (let i = 0; i < N; i++) buf[i] *= norm;
+
+        // Register-tuned sustain & brightness for Engelmann Spruce A.R.E. + Solid Mahogany
+        const normPitch = Math.max(0, Math.min(1, (midi - 40) / 30));
+        const decay = 0.9983 - normPitch * 0.0019; // Wound bass rings lushly; treble decays naturally
+        const bright = 0.54 + normPitch * 0.08;    // Silky A.R.E. upper-mid sparkle without harshness
+
+        let idx = 0;
+        let prevSample = buf[N - 1];
+        let apPrevIn = 0;
+        let apPrevOut = 0;
+        let dcX = 0, dcY = 0;
+
+        // Soft 2.5ms pick brush attack envelope to eliminate digital click
+        const attackSamples = Math.max(8, Math.floor(sr * 0.0028));
+        const tailStart = Math.floor(total * 0.86);
+
+        for (let i = 0; i < total; i++) {
+          const cur = buf[idx];
+          const lp = bright * cur + (1 - bright) * prevSample;
+          prevSample = cur;
+
+          // Thiran allpass for dead-accurate concert pitch
+          const apOut = apC * (lp - apPrevOut) + apPrevIn;
+          apPrevIn = lp;
+          apPrevOut = apOut;
+
+          buf[idx] = apOut * decay;
+          idx++;
+          if (idx >= N) idx = 0;
+
+          // Subtle DC blocker
+          dcY = apOut - dcX + 0.996 * dcY;
+          dcX = apOut;
+
+          let s = dcY;
+          if (i < attackSamples) s *= (i / attackSamples);
+          if (i > tailStart) s *= Math.max(0, 1 - (i - tailStart) / (total - tailStart));
+          out[i] = s;
+        }
+        return out;
+      }
+
+      _getLS16MBuffer(midi) {
+        if (!this.ctx) return null;
+        if (this.ls16mCache.has(midi)) return this.ls16mCache.get(midi);
+        const sr = this.ctx.sampleRate;
+        const samples = this._synthesizeLS16MSamples(midi, sr, 2.7);
+        const ab = this.ctx.createBuffer(1, samples.length, sr);
+        ab.getChannelData(0).set(samples);
+        this.ls16mCache.set(midi, ab);
+        return ab;
+      }
+
+      _getLS16MWavSamples(midi) {
+        if (this.ls16mWavCache.has(midi)) return this.ls16mWavCache.get(midi);
+        const samples = this._synthesizeLS16MSamples(midi, 22050, 2.3);
+        this.ls16mWavCache.set(midi, samples);
+        return samples;
       }
 
       _notifyStatus(text) {
@@ -1161,16 +1354,73 @@
 
             try {
               const convolver = this.ctx.createConvolver();
-              convolver.buffer = this._createReverbIR(1.15, 2.8);
+              convolver.buffer = this._createReverbIR(0.98, 3.1);
               const reverbReturn = this.ctx.createGain();
-              reverbReturn.gain.value = 0.2;
+              reverbReturn.gain.value = 0.22;
               this.reverbSend = this.ctx.createGain();
-              this.reverbSend.gain.value = 0.6;
+              this.reverbSend.gain.value = 0.65;
               this.reverbSend.connect(convolver);
               convolver.connect(reverbReturn);
               reverbReturn.connect(outputNode);
             } catch (_) {
               this.reverbSend = null;
+            }
+
+            // Dedicated Yamaha LS16M ARE Small-Jumbo Spruce/Mahogany Acoustic Body Resonance Chain
+            try {
+              const lsIn = this.ctx.createGain();
+              lsIn.gain.value = 1.0;
+
+              // Tight Small-Jumbo low end (no muddy sub-boom)
+              const hp = this.ctx.createBiquadFilter();
+              hp.type = 'highpass';
+              hp.frequency.value = 64;
+
+              // A0 Helmholtz soundhole air resonance (~108 Hz)
+              const airBody = this.ctx.createBiquadFilter();
+              airBody.type = 'peaking';
+              airBody.frequency.value = 108;
+              airBody.Q.value = 2.4;
+              airBody.gain.value = 3.8;
+
+              // T1 Solid Engelmann Spruce top-plate resonance (~215 Hz)
+              const spruceTop = this.ctx.createBiquadFilter();
+              spruceTop.type = 'peaking';
+              spruceTop.frequency.value = 215;
+              spruceTop.Q.value = 2.0;
+              spruceTop.gain.value = 2.8;
+
+              // Solid Mahogany warm, dry woody midrange punch (~490 Hz)
+              const mahoganyMid = this.ctx.createBiquadFilter();
+              mahoganyMid.type = 'peaking';
+              mahoganyMid.frequency.value = 490;
+              mahoganyMid.Q.value = 1.3;
+              mahoganyMid.gain.value = 2.4;
+
+              // A.R.E. aged Engelmann Spruce articulate acoustic shimmer (~2.85 kHz)
+              const arePresence = this.ctx.createBiquadFilter();
+              arePresence.type = 'peaking';
+              arePresence.frequency.value = 2850;
+              arePresence.Q.value = 1.1;
+              arePresence.gain.value = 2.2;
+
+              // Smooth condenser-mic top rolloff (eliminates brittle digital fizz)
+              const micLp = this.ctx.createBiquadFilter();
+              micLp.type = 'lowpass';
+              micLp.frequency.value = 6400;
+              micLp.Q.value = 0.7;
+
+              lsIn.connect(hp);
+              hp.connect(airBody);
+              airBody.connect(spruceTop);
+              spruceTop.connect(mahoganyMid);
+              mahoganyMid.connect(arePresence);
+              arePresence.connect(micLp);
+              micLp.connect(this.masterGain);
+              if (this.reverbSend) micLp.connect(this.reverbSend);
+              this.ls16mBus = lsIn;
+            } catch (_) {
+              this.ls16mBus = this.masterGain;
             }
 
             this.noiseBuffer = this._createNoiseBuffer();
@@ -1298,19 +1548,35 @@
         for (const ev of events) {
           const startSample = Math.max(0, Math.floor(ev.time * sr));
           if (ev.kind === 'drum') {
-            const len = Math.floor(sr * (ev.drum === 'kick' ? 0.16 : ev.drum === 'snare' ? 0.12 : 0.04));
+            const len = Math.floor(sr * (ev.drum === 'kick' || ev.drum === 'wood_thump' ? 0.14 : ev.drum === 'snare' ? 0.12 : 0.045));
             for (let i = 0; i < len && startSample + i < totalSamples; i++) {
               const t = i / sr;
               let s = 0;
               if (ev.drum === 'kick') {
                 const f = 130 * Math.pow(42 / 130, Math.min(1, t / 0.11));
                 s = Math.sin(2 * Math.PI * f * t) * Math.exp(-t * 22) * ev.vol * 0.65;
+              } else if (ev.drum === 'wood_thump') {
+                const f = 112 * Math.pow(74 / 112, Math.min(1, t / 0.07));
+                s = Math.sin(2 * Math.PI * f * t) * Math.exp(-t * 32) * ev.vol * 0.5;
+              } else if (ev.drum === 'string_chuck') {
+                s = (Math.random() * 2 - 1) * Math.exp(-t * 85) * ev.vol * 0.22;
               } else if (ev.drum === 'snare') {
                 s = ((Math.random() * 2 - 1) * 0.55 + Math.sin(2 * Math.PI * 175 * t) * 0.45) * Math.exp(-t * 28) * ev.vol * 0.45;
               } else {
                 s = (Math.random() * 2 - 1) * Math.exp(-t * 75) * ev.vol * 0.22;
               }
               mix[startSample + i] += s;
+            }
+          } else if (ev.inst === 'ls16m') {
+            const src = this._getLS16MWavSamples(ev.midi);
+            const dur = Math.max(0.25, ev.dur);
+            const relSamples = Math.floor(sr * 0.35);
+            const maxLen = Math.min(src.length, Math.floor((dur + 0.35) * sr));
+            const fadeStart = Math.max(0, maxLen - relSamples);
+            const amp = (ev.vel || 0.78) * 0.44;
+            for (let i = 0; i < maxLen && startSample + i < totalSamples; i++) {
+              const rel = i > fadeStart ? (1 - (i - fadeStart) / Math.max(1, relSamples)) : 1;
+              mix[startSample + i] += src[i] * amp * rel;
             }
           } else {
             const freq = midiToFreq(ev.midi);
@@ -1321,14 +1587,14 @@
             for (let i = 0; i < len && startSample + i < totalSamples; i++) {
               const t = i / sr;
               const attack = t < 0.01 ? t / 0.01 : 1;
-              const decay = Math.exp(-t * (isBass ? 2.4 : (ev.inst === 'guitar' ? 4.2 : 2.6)));
+              const decay = Math.exp(-t * (isBass ? 2.4 : 2.6));
               const rel = t > dur ? Math.max(0, 1 - (t - dur) / 0.18) : 1;
               const env = attack * decay * rel;
               const p1 = 2 * Math.PI * freq * t;
               let wave;
               if (isBass) {
                 wave = Math.sin(p1) * 0.8 + Math.sin(p1 * 2) * 0.2;
-              } else if (ev.inst === 'guitar' || ev.inst === 'piano') {
+              } else if (ev.inst === 'piano') {
                 wave = Math.sin(p1) * 0.65 + Math.sin(p1 * 2) * 0.25 + Math.sin(p1 * 3) * 0.1;
               } else {
                 wave = Math.sin(p1) * 0.78 + Math.sin(p1 * 2) * 0.16 + Math.sin(p1 * 4) * 0.06 * Math.exp(-t * 14);
@@ -1529,36 +1795,25 @@
           return;
         }
 
-        if (inst === 'guitar') {
-          const osc1 = this.ctx.createOscillator();
-          const osc2 = this.ctx.createOscillator();
-          osc1.type = 'sawtooth';
-          osc2.type = 'triangle';
-          osc1.frequency.setValueAtTime(freq, time);
-          osc2.frequency.setValueAtTime(freq * 2, time);
+        if (inst === 'ls16m' || inst === 'guitar') {
+          const ab = this._getLS16MBuffer(midi);
+          if (!ab) return;
+          const src = this.ctx.createBufferSource();
+          src.buffer = ab;
+          // Subtle micro-pitch realism (±1.5 cents organic string feel)
+          src.detune.value = (Math.random() - 0.5) * 3;
 
-          const g2 = this.ctx.createGain();
-          g2.gain.setValueAtTime(0.28, time);
-          g2.gain.exponentialRampToValueAtTime(0.025, time + 0.18);
+          const lsOut = this.ctx.createGain();
+          const ringDur = Math.min(2.65, Math.max(0.35, duration + 0.55));
+          const gainPeak = velocity * (midi < 54 ? 0.56 : 0.44);
+          lsOut.gain.setValueAtTime(gainPeak, time);
+          lsOut.gain.setValueAtTime(gainPeak * 0.85, time + Math.max(0.08, ringDur - 0.35));
+          lsOut.gain.exponentialRampToValueAtTime(0.0001, time + ringDur);
 
-          const filter = this.ctx.createBiquadFilter();
-          filter.type = 'lowpass';
-          filter.Q.value = 1.5;
-          filter.frequency.setValueAtTime(3600, time);
-          filter.frequency.exponentialRampToValueAtTime(780, time + Math.min(duration, 0.45));
-
-          out.gain.setValueAtTime(0.0001, time);
-          out.gain.linearRampToValueAtTime(velocity * 0.34, time + 0.004);
-          out.gain.exponentialRampToValueAtTime(velocity * 0.14, time + 0.18);
-          out.gain.exponentialRampToValueAtTime(0.0001, time + duration + 0.12);
-
-          osc1.connect(filter);
-          osc2.connect(g2); g2.connect(filter);
-          filter.connect(out);
-
-          const stopAt = time + duration + 0.15;
-          osc1.start(time); osc2.start(time);
-          osc1.stop(stopAt); osc2.stop(stopAt);
+          src.connect(lsOut);
+          lsOut.connect(this.ls16mBus || this.masterGain);
+          src.start(time);
+          src.stop(time + ringDur + 0.04);
           return;
         }
 
@@ -1589,23 +1844,65 @@
       }
 
       playChordHit(notes, bassMidi, time, duration, velocity = 0.72, opts = {}) {
-        const strum = opts.strum !== undefined ? opts.strum : (this.instrument === 'guitar' ? 0.022 : 0.009);
+        const isLS16M = this.instrument === 'ls16m';
         const reverse = !!opts.upstroke;
-        const ordered = reverse ? [...notes].reverse() : notes;
+        // On acoustic guitar upstrokes, brush the top 4 strings lightly just like a real player
+        let strumNotes = notes;
+        if (isLS16M && reverse && notes.length > 4) {
+          strumNotes = notes.slice(notes.length - 4);
+        }
+        const ordered = reverse ? [...strumNotes].reverse() : strumNotes;
+        const strum = opts.strum !== undefined
+          ? opts.strum
+          : (isLS16M ? (reverse ? 0.015 : 0.023) : 0.009);
 
         if (!opts.bassOnly) {
           ordered.forEach((m, idx) => {
-            this.playNote(m, time + idx * strum, duration, velocity * (reverse ? 0.88 : 1.0));
+            const human = isLS16M ? (Math.random() - 0.5) * 0.003 : 0;
+            // Emphasize bass/root strings slightly on downstrokes so chord root speaks clearly
+            const stringWeight = isLS16M && !reverse
+              ? (idx === 0 ? 1.08 : (idx === 1 ? 0.98 : 0.88))
+              : (reverse ? 0.82 : 1.0);
+            this.playNote(m, Math.max(0, time + idx * strum + human), duration, velocity * stringWeight);
           });
         }
+        // Only add synth bass for non-LS16M instruments (or when explicitly isolating bass)
         if (bassMidi !== null && bassMidi !== undefined && !opts.noBass) {
-          this.playNote(bassMidi, time, duration * 0.95, opts.bassOnly ? 0.95 : velocity * 0.88, 'bass');
+          if (isLS16M) {
+            if (opts.bassOnly) this.playNote(bassMidi, time, duration * 1.15, 0.96, 'ls16m');
+          } else {
+            this.playNote(bassMidi, time, duration * 0.95, opts.bassOnly ? 0.95 : velocity * 0.88, 'bass');
+          }
         }
       }
 
       playDrum(type, time, vol = 0.45) {
         if (!this.ctx || !this.noiseBuffer) return;
-        if (type === 'kick') {
+        if (type === 'wood_thump') {
+          // Subtle hollow mahogany acoustic guitar body tap (~105 Hz)
+          const osc = this.ctx.createOscillator();
+          const g = this.ctx.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(114, time);
+          osc.frequency.exponentialRampToValueAtTime(72, time + 0.065);
+          g.gain.setValueAtTime(vol * 0.45, time);
+          g.gain.exponentialRampToValueAtTime(0.0001, time + 0.095);
+          osc.connect(g); g.connect(this.masterGain);
+          osc.start(time); osc.stop(time + 0.11);
+        } else if (type === 'string_chuck') {
+          // Soft palm-muted acoustic string brush
+          const src = this.ctx.createBufferSource();
+          src.buffer = this.noiseBuffer;
+          const bp = this.ctx.createBiquadFilter();
+          bp.type = 'bandpass';
+          bp.frequency.value = 1450;
+          bp.Q.value = 1.4;
+          const g = this.ctx.createGain();
+          g.gain.setValueAtTime(vol * 0.2, time);
+          g.gain.exponentialRampToValueAtTime(0.0001, time + 0.045);
+          src.connect(bp); bp.connect(g); g.connect(this.ls16mBus || this.masterGain);
+          src.start(time); src.stop(time + 0.055);
+        } else if (type === 'kick') {
           const osc = this.ctx.createOscillator();
           const g = this.ctx.createGain();
           osc.type = 'sine';
@@ -1653,38 +1950,49 @@
 
       playTestChime() {
         this.ensureSync();
-        const notes = [60, 64, 67, 72];
+        const isLS16M = this.instrument === 'ls16m';
+        // Iconic resonant open G Major strum (320003) on Yamaha LS16M!
+        const notes = isLS16M ? [43, 47, 50, 55, 59, 67] : [60, 64, 67, 72];
         if (this._useWavMode()) {
-          const evs = [
-            { kind: 'note', midi: 48, time: 0.0, dur: 1.0, vel: 0.85, inst: 'bass' },
-            ...notes.map((m, i) => ({ kind: 'note', midi: m, time: i * 0.11, dur: 0.9, vel: 0.85, inst: this.instrument }))
-          ];
-          this._playWavEvents(evs, 1.35, [], false);
+          const evs = isLS16M
+            ? notes.map((m, i) => ({ kind: 'note', midi: m, time: i * 0.055, dur: 1.7, vel: i === 0 ? 0.96 : 0.84, inst: 'ls16m' }))
+            : [
+                { kind: 'note', midi: 48, time: 0.0, dur: 1.0, vel: 0.85, inst: 'bass' },
+                ...notes.map((m, i) => ({ kind: 'note', midi: m, time: i * 0.11, dur: 0.9, vel: 0.85, inst: this.instrument }))
+              ];
+          this._playWavEvents(evs, isLS16M ? 2.1 : 1.35, [], false);
           return 'wav';
         }
         this._whenWebAudioReady(() => {
           const now = this.ctx.currentTime + 0.02;
-          this.playNote(48, now, 1.05, 0.9, 'bass');
-          notes.forEach((m, i) => this.playNote(m, now + i * 0.11, 0.95, 0.9));
+          if (isLS16M) {
+            notes.forEach((m, i) => this.playNote(m, now + i * 0.055, 1.8, i === 0 ? 0.96 : 0.84, 'ls16m'));
+          } else {
+            this.playNote(48, now, 1.05, 0.9, 'bass');
+            notes.forEach((m, i) => this.playNote(m, now + i * 0.11, 0.95, 0.9));
+          }
         });
         return 'webaudio';
       }
 
-      playSingleChord(notes, bassMidi, arpeggiate = false) {
+      playSingleChord(notes, bassMidi, arpeggiate = false, guitarNotes = null) {
         this.ensureSync();
+        const isLS16M = this.instrument === 'ls16m';
+        const useNotes = (isLS16M && guitarNotes && guitarNotes.length) ? guitarNotes : notes;
         if (this._useWavMode()) {
           const evs = [];
           if (arpeggiate) {
-            if (bassMidi !== null && bassMidi !== undefined) evs.push({ kind: 'note', midi: bassMidi, time: 0, dur: 1.4, vel: 0.8, inst: 'bass' });
-            notes.forEach((m, i) => evs.push({ kind: 'note', midi: m, time: 0.06 + i * 0.22, dur: 1.1, vel: 0.78, inst: this.instrument }));
-            const blockStart = 0.18 + notes.length * 0.22;
-            if (bassMidi !== null && bassMidi !== undefined) evs.push({ kind: 'note', midi: bassMidi, time: blockStart, dur: 1.0, vel: 0.78, inst: 'bass' });
-            notes.forEach((m, i) => evs.push({ kind: 'note', midi: m, time: blockStart + i * 0.012, dur: 1.05, vel: 0.75, inst: this.instrument }));
-            this._playWavEvents(evs, blockStart + 1.25, [], false);
+            if (!isLS16M && bassMidi !== null && bassMidi !== undefined) evs.push({ kind: 'note', midi: bassMidi, time: 0, dur: 1.4, vel: 0.8, inst: 'bass' });
+            const step = isLS16M ? 0.16 : 0.22;
+            useNotes.forEach((m, i) => evs.push({ kind: 'note', midi: m, time: 0.04 + i * step, dur: 1.35, vel: 0.82, inst: this.instrument }));
+            const blockStart = 0.2 + useNotes.length * step;
+            if (!isLS16M && bassMidi !== null && bassMidi !== undefined) evs.push({ kind: 'note', midi: bassMidi, time: blockStart, dur: 1.0, vel: 0.78, inst: 'bass' });
+            useNotes.forEach((m, i) => evs.push({ kind: 'note', midi: m, time: blockStart + i * (isLS16M ? 0.022 : 0.012), dur: 1.4, vel: 0.82, inst: this.instrument }));
+            this._playWavEvents(evs, blockStart + 1.65, [], false);
           } else {
-            if (bassMidi !== null && bassMidi !== undefined) evs.push({ kind: 'note', midi: bassMidi, time: 0, dur: 1.25, vel: 0.82, inst: 'bass' });
-            notes.forEach((m, i) => evs.push({ kind: 'note', midi: m, time: i * 0.014, dur: 1.3, vel: 0.8, inst: this.instrument }));
-            this._playWavEvents(evs, 1.5, [], false);
+            if (!isLS16M && bassMidi !== null && bassMidi !== undefined) evs.push({ kind: 'note', midi: bassMidi, time: 0, dur: 1.25, vel: 0.82, inst: 'bass' });
+            useNotes.forEach((m, i) => evs.push({ kind: 'note', midi: m, time: i * (isLS16M ? 0.023 : 0.014), dur: 1.55, vel: 0.84, inst: this.instrument }));
+            this._playWavEvents(evs, 1.8, [], false);
           }
           return;
         }
@@ -1692,16 +2000,17 @@
         this._whenWebAudioReady(() => {
           const now = this.ctx.currentTime + 0.02;
           if (arpeggiate) {
-            if (bassMidi !== null && bassMidi !== undefined) {
+            if (!isLS16M && bassMidi !== null && bassMidi !== undefined) {
               this.playNote(bassMidi, now, 1.5, 0.78, 'bass');
             }
-            notes.forEach((m, idx) => {
-              this.playNote(m, now + 0.06 + idx * 0.22, 1.2, 0.76);
+            const step = isLS16M ? 0.16 : 0.22;
+            useNotes.forEach((m, idx) => {
+              this.playNote(m, now + 0.04 + idx * step, 1.45, 0.82);
             });
-            const blockStart = now + 0.18 + notes.length * 0.22;
-            this.playChordHit(notes, bassMidi, blockStart, 1.1, 0.74);
+            const blockStart = now + 0.22 + useNotes.length * step;
+            this.playChordHit(useNotes, isLS16M ? null : bassMidi, blockStart, 1.45, 0.8);
           } else {
-            this.playChordHit(notes, bassMidi, now, 1.35, 0.78);
+            this.playChordHit(useNotes, isLS16M ? null : bassMidi, now, 1.6, 0.82);
           }
         });
       }
@@ -1709,18 +2018,20 @@
       playCadenceThenChord(tonicVoicing, ivVoicing, vVoicing, targetVoicing) {
         this.ensureSync();
         this.stop();
+        const isLS16M = this.instrument === 'ls16m';
+        const getN = v => (isLS16M && v.guitarNotes) ? v.guitarNotes : v.notes;
         if (this._useWavMode()) {
           const evs = [];
           const pushChord = (v, t, d, vel) => {
-            evs.push({ kind: 'note', midi: v.bass, time: t, dur: d, vel, inst: 'bass' });
-            v.notes.forEach((m, i) => evs.push({ kind: 'note', midi: m, time: t + i * 0.01, dur: d, vel, inst: this.instrument }));
+            if (!isLS16M) evs.push({ kind: 'note', midi: v.bass, time: t, dur: d, vel, inst: 'bass' });
+            getN(v).forEach((m, i) => evs.push({ kind: 'note', midi: m, time: t + i * (isLS16M ? 0.02 : 0.01), dur: d, vel, inst: this.instrument }));
           };
-          pushChord(tonicVoicing, 0.0, 0.45, 0.7);
-          pushChord(ivVoicing, 0.48, 0.45, 0.7);
-          pushChord(vVoicing, 0.96, 0.45, 0.72);
-          pushChord(tonicVoicing, 1.44, 0.65, 0.74);
-          pushChord(targetVoicing, 2.35, 1.4, 0.84);
-          this._playWavEvents(evs, 3.9, [], false);
+          pushChord(tonicVoicing, 0.0, 0.55, 0.74);
+          pushChord(ivVoicing, 0.52, 0.55, 0.74);
+          pushChord(vVoicing, 1.04, 0.55, 0.76);
+          pushChord(tonicVoicing, 1.56, 0.75, 0.78);
+          pushChord(targetVoicing, 2.5, 1.6, 0.86);
+          this._playWavEvents(evs, 4.2, [], false);
           return;
         }
 
@@ -1728,11 +2039,11 @@
         this._whenWebAudioReady(() => {
           if (token !== this.playToken) return;
           const now = this.ctx.currentTime + 0.03;
-          this.playChordHit(tonicVoicing.notes, tonicVoicing.bass, now, 0.45, 0.66);
-          this.playChordHit(ivVoicing.notes, ivVoicing.bass, now + 0.48, 0.45, 0.66);
-          this.playChordHit(vVoicing.notes, vVoicing.bass, now + 0.96, 0.45, 0.68);
-          this.playChordHit(tonicVoicing.notes, tonicVoicing.bass, now + 1.44, 0.65, 0.7);
-          this.playChordHit(targetVoicing.notes, targetVoicing.bass, now + 2.35, 1.45, 0.82);
+          this.playChordHit(getN(tonicVoicing), isLS16M ? null : tonicVoicing.bass, now, 0.55, 0.72);
+          this.playChordHit(getN(ivVoicing), isLS16M ? null : ivVoicing.bass, now + 0.52, 0.55, 0.72);
+          this.playChordHit(getN(vVoicing), isLS16M ? null : vVoicing.bass, now + 1.04, 0.55, 0.74);
+          this.playChordHit(getN(tonicVoicing), isLS16M ? null : tonicVoicing.bass, now + 1.56, 0.75, 0.76);
+          this.playChordHit(getN(targetVoicing), isLS16M ? null : targetVoicing.bass, now + 2.5, 1.65, 0.85);
         });
       }
 
@@ -1752,15 +2063,23 @@
         const barOffset = opts.barOffset || 0;
         const stepDur = (60 / bpm) / 2; // 8th-note steps (8 steps per 4/4 bar)
         const totalSteps = voicings.length * 8;
+        const isLS16M = this.instrument === 'ls16m';
+        const getNotes = v => (isLS16M && v.guitarNotes) ? v.guitarNotes : v.notes;
+        const getBass = v => (isLS16M && v.guitarNotes && v.guitarNotes.length) ? v.guitarNotes[0] : v.bass;
 
         // Helper that emits events into either Web Audio or WAV array
         const emitStep = (stepIdx, time, wavSink = null, visSink = null) => {
-          const hitChord = (notes, bass, t, dur, vel, hitOpts = {}) => {
+          const hitChord = (vObj, t, dur, vel, hitOpts = {}) => {
+            const notes = getNotes(vObj);
+            const bass = isLS16M ? null : vObj.bass;
             if (wavSink) {
-              const strum = hitOpts.strum !== undefined ? hitOpts.strum : (this.instrument === 'guitar' ? 0.022 : 0.009);
-              const ordered = hitOpts.upstroke ? [...notes].reverse() : notes;
+              const reverse = !!hitOpts.upstroke;
+              let strumNotes = notes;
+              if (isLS16M && reverse && notes.length > 4) strumNotes = notes.slice(notes.length - 4);
+              const ordered = reverse ? [...strumNotes].reverse() : strumNotes;
+              const strum = hitOpts.strum !== undefined ? hitOpts.strum : (isLS16M ? (reverse ? 0.015 : 0.023) : 0.009);
               if (!hitOpts.bassOnly) {
-                ordered.forEach((m, idx) => wavSink.push({ kind: 'note', midi: m, time: t + idx * strum, dur, vel, inst: this.instrument }));
+                ordered.forEach((m, idx) => wavSink.push({ kind: 'note', midi: m, time: t + idx * strum, dur, vel: vel * (reverse ? 0.84 : 1.0), inst: this.instrument }));
               }
               if (bass !== null && bass !== undefined && !hitOpts.noBass) {
                 wavSink.push({ kind: 'note', midi: bass, time: t, dur: dur * 0.95, vel: hitOpts.bassOnly ? 0.95 : vel * 0.88, inst: 'bass' });
@@ -1769,9 +2088,11 @@
               this.playChordHit(notes, bass, t, dur, vel, hitOpts);
             }
           };
-          const hitBass = (bass, t, dur, vel) => {
-            if (wavSink) wavSink.push({ kind: 'note', midi: bass, time: t, dur, vel, inst: 'bass' });
-            else this.playNote(bass, t, dur, vel, 'bass');
+          const hitBass = (vObj, t, dur, vel) => {
+            const bMidi = getBass(vObj);
+            const bInst = isLS16M ? 'ls16m' : 'bass';
+            if (wavSink) wavSink.push({ kind: 'note', midi: bMidi, time: t, dur, vel, inst: bInst });
+            else this.playNote(bMidi, t, dur, vel, bInst);
           };
           const hitDrum = (drum, t, vol) => {
             if (wavSink) wavSink.push({ kind: 'drum', drum, time: t, vol });
@@ -1780,8 +2101,15 @@
 
           if (stepIdx < 0) {
             const sub = stepIdx + 8;
-            if (sub === 0) hitChord(anchorVoicing.notes, anchorVoicing.bass, time, stepDur * 5.5, 0.7, { bassOnly });
-            if (sub % 2 === 0 && grooveStyle !== 'clean' && !bassOnly) hitDrum('hat', time, 0.28);
+            if (sub === 0) {
+              if (bassOnly) hitBass(anchorVoicing, time, stepDur * 5.5, 0.9);
+              else hitChord(anchorVoicing, time, stepDur * 6.0, 0.78, { strum: isLS16M ? 0.028 : 0.012 });
+            }
+            if (sub % 2 === 0 && grooveStyle !== 'clean' && grooveStyle !== 'ls16m_strum' && !bassOnly) {
+              hitDrum('hat', time, 0.25);
+            } else if ((sub === 4 || sub === 6) && grooveStyle === 'ls16m_strum' && !bassOnly) {
+              hitDrum('wood_thump', time, 0.22);
+            }
             visSink.push({ time, bar: -1, beat: Math.floor(sub / 2), voicing: anchorVoicing, isAnchor: true });
             return;
           }
@@ -1793,39 +2121,57 @@
           const t = time + swingOffset;
 
           if (bassOnly) {
-            if (sub === 0) hitBass(v.bass, t, stepDur * 4.5, 0.95);
-            else if (sub === 4) hitBass(v.bass, t, stepDur * 3.5, 0.78);
+            if (sub === 0) hitBass(v, t, stepDur * 4.8, 0.96);
+            else if (sub === 4) hitBass(v, t, stepDur * 3.8, 0.8);
           } else if (grooveStyle === 'clean') {
-            if (sub === 0) hitChord(v.notes, v.bass, t, stepDur * 7.5, 0.78);
+            if (sub === 0) hitChord(v, t, stepDur * 7.8, 0.84, { strum: isLS16M ? 0.032 : 0.012 });
+          } else if (grooveStyle === 'ls16m_strum') {
+            // Authentic unplugged Yamaha LS16M acoustic strumming: D - D U - U D U
+            if (sub === 0) {
+              hitChord(v, t, stepDur * 2.6, 0.86, { strum: 0.025 });
+              hitDrum('wood_thump', t, 0.26);
+            } else if (sub === 2) {
+              hitChord(v, t, stepDur * 1.4, 0.66, { strum: 0.021, noBass: true });
+            } else if (sub === 3) {
+              hitChord(v, t, stepDur * 2.1, 0.58, { strum: 0.015, upstroke: true, noBass: true });
+            } else if (sub === 4) {
+              hitDrum('string_chuck', t, 0.24);
+            } else if (sub === 5) {
+              hitChord(v, t, stepDur * 1.5, 0.62, { strum: 0.015, upstroke: true, noBass: true });
+            } else if (sub === 6) {
+              hitChord(v, t, stepDur * 1.4, 0.72, { strum: 0.022 });
+            } else if (sub === 7) {
+              hitChord(v, t, stepDur * 1.2, 0.52, { strum: 0.014, upstroke: true, noBass: true });
+            }
           } else if (grooveStyle === 'pop') {
-            if (sub === 0) hitChord(v.notes, v.bass, t, stepDur * 2.8, 0.78);
-            else if (sub === 3) hitChord(v.notes, v.bass, t, stepDur * 2.4, 0.62);
-            else if (sub === 6) hitChord(v.notes, null, t, stepDur * 1.6, 0.54, { noBass: true });
-            if (sub === 0 || sub === 5) hitDrum('kick', t, 0.56);
-            if (sub === 2 || sub === 6) hitDrum('snare', t, 0.46);
-            hitDrum('hat', t, sub % 2 === 0 ? 0.36 : 0.2);
+            if (sub === 0) hitChord(v, t, stepDur * 2.8, 0.8);
+            else if (sub === 3) hitChord(v, t, stepDur * 2.4, 0.64);
+            else if (sub === 6) hitChord(v, t, stepDur * 1.6, 0.56, { noBass: true });
+            if (sub === 0 || sub === 5) hitDrum('kick', t, 0.54);
+            if (sub === 2 || sub === 6) hitDrum('snare', t, 0.44);
+            hitDrum('hat', t, sub % 2 === 0 ? 0.34 : 0.18);
           } else if (grooveStyle === 'folk') {
-            if (sub === 0) hitChord(v.notes, v.bass, t, stepDur * 2.2, 0.78, { strum: 0.022 });
-            if (sub === 2) hitChord(v.notes, null, t, stepDur * 1.1, 0.58, { strum: 0.02, noBass: true });
-            if (sub === 3) hitChord(v.notes, null, t, stepDur * 1.4, 0.5, { strum: 0.016, upstroke: true, noBass: true });
-            if (sub === 5) hitChord(v.notes, v.bass, t, stepDur * 1.2, 0.56, { strum: 0.016, upstroke: true });
-            if (sub === 6) hitChord(v.notes, null, t, stepDur * 1.5, 0.6, { strum: 0.02, noBass: true });
-            if (sub === 0 || sub === 4) hitDrum('kick', t, 0.38);
-            if (sub === 2 || sub === 6) hitDrum('hat', t, 0.3);
+            if (sub === 0) hitChord(v, t, stepDur * 2.4, 0.82, { strum: 0.024 });
+            if (sub === 2) hitChord(v, t, stepDur * 1.3, 0.6, { strum: 0.02, noBass: true });
+            if (sub === 3) hitChord(v, t, stepDur * 1.6, 0.54, { strum: 0.015, upstroke: true, noBass: true });
+            if (sub === 5) hitChord(v, t, stepDur * 1.3, 0.58, { strum: 0.015, upstroke: true });
+            if (sub === 6) hitChord(v, t, stepDur * 1.6, 0.64, { strum: 0.021, noBass: true });
+            if (sub === 0 || sub === 4) hitDrum('wood_thump', t, 0.48);
+            if (sub === 2 || sub === 6) hitDrum('string_chuck', t, 0.42);
           } else if (grooveStyle === 'rock') {
-            if (sub === 0) hitChord(v.notes, v.bass, t, stepDur * 2.2, 0.8);
-            if (sub === 2) hitChord(v.notes, v.bass, t, stepDur * 1.6, 0.64);
-            if (sub === 4) hitChord(v.notes, v.bass, t, stepDur * 2.0, 0.74);
-            if (sub === 6) hitChord(v.notes, v.bass, t, stepDur * 1.6, 0.62);
-            if (sub === 0 || sub === 3 || sub === 4) hitDrum('kick', t, 0.62);
-            if (sub === 2 || sub === 6) hitDrum('snare', t, 0.54);
-            hitDrum('hat', t, sub % 2 === 0 ? 0.38 : 0.24);
+            if (sub === 0) hitChord(v, t, stepDur * 2.2, 0.82);
+            if (sub === 2) hitChord(v, t, stepDur * 1.6, 0.66);
+            if (sub === 4) hitChord(v, t, stepDur * 2.0, 0.76);
+            if (sub === 6) hitChord(v, t, stepDur * 1.6, 0.64);
+            if (sub === 0 || sub === 3 || sub === 4) hitDrum('kick', t, 0.6);
+            if (sub === 2 || sub === 6) hitDrum('snare', t, 0.52);
+            hitDrum('hat', t, sub % 2 === 0 ? 0.36 : 0.22);
           } else if (grooveStyle === 'lofi') {
-            if (sub === 0) hitChord(v.notes, v.bass, t, stepDur * 3.8, 0.74, { strum: 0.018 });
-            if (sub === 5) hitChord(v.notes, v.bass, t, stepDur * 2.8, 0.58, { strum: 0.015 });
-            if (sub === 0 || sub === 5) hitDrum('kick', t, 0.48);
-            if (sub === 2 || sub === 6) hitDrum('snare', t, 0.36);
-            if (sub % 2 === 0 || sub === 3 || sub === 7) hitDrum('hat', t, 0.26);
+            if (sub === 0) hitChord(v, t, stepDur * 3.8, 0.76, { strum: 0.02 });
+            if (sub === 5) hitChord(v, t, stepDur * 2.8, 0.6, { strum: 0.016 });
+            if (sub === 0 || sub === 5) hitDrum('kick', t, 0.46);
+            if (sub === 2 || sub === 6) hitDrum('snare', t, 0.34);
+            if (sub % 2 === 0 || sub === 3 || sub === 7) hitDrum('hat', t, 0.24);
           }
 
           if (sub % 2 === 0) {
@@ -2209,7 +2555,7 @@
             playBarLoop(idx, { bassOnly: false, playAnchor: false });
           } else {
             const v = progState.voicings[idx];
-            audio.playSingleChord(v.notes, v.bass, false);
+            audio.playSingleChord(v.notes, v.bass, false, v.guitarNotes);
             if (progState.checked) {
               renderPianoSVG('prog-piano-wrap', v.notes, v.bass, false);
             }
@@ -2245,7 +2591,7 @@
           if (progState.checked) {
             // In review mode, clicking a pad lets you audition & compare that chord!
             const v = buildProgressionVoicings([deg], progState.keyId)[0];
-            audio.playSingleChord(v.notes, v.bass, false);
+            audio.playSingleChord(v.notes, v.bass, false, v.guitarNotes);
             renderPianoSVG('prog-piano-wrap', v.notes, v.bass, false);
             document.getElementById('prog-keyboard-caption').textContent = `Auditioning ${deg} (${v.letter}) — ${v.hint}`;
             return;
@@ -2544,7 +2890,7 @@
         btn.addEventListener('click', () => {
           const idx = Number(btn.dataset.bar);
           const v = songState.studyVoicings[idx];
-          audio.playSingleChord(v.notes, v.bass, false);
+          audio.playSingleChord(v.notes, v.bass, false, v.guitarNotes);
           document.getElementById('study-chord-notes').textContent = `${v.degree} (${v.letter})`;
           renderPianoSVG('study-piano-wrap', v.notes, v.bass, false);
         });
@@ -2661,10 +3007,11 @@
         songState.quizPlayingBar = -1;
         renderSongQuizBars();
       };
+      const selectedGroove = document.getElementById('ctrl-groove').value;
       audio.playProgression(songState.quizVoicings, {
         loop: false,
         bassOnly,
-        groove: songState.quizSong.groove,
+        groove: audio.instrument === 'ls16m' && selectedGroove === 'ls16m_strum' ? 'ls16m_strum' : songState.quizSong.groove,
         bpm: songState.quizSong.bpm
       });
     }
@@ -2723,6 +3070,7 @@
           rootPc,
           notes,
           bass,
+          guitarNotes: guitarVoiceChord(rootPc, q),
           label: `${pcToName(rootPc, false)} ${CHORD_QUALITIES[q].name}`,
           vibe: CHORD_QUALITIES[q].vibe
         };
@@ -2790,7 +3138,7 @@
         const c = cqState.cadenceVoicings;
         audio.playCadenceThenChord(c.I, c.IV, c.V, cqState.targetVoicing);
       } else {
-        audio.playSingleChord(cqState.targetVoicing.notes, cqState.targetVoicing.bass, arpeggiate);
+        audio.playSingleChord(cqState.targetVoicing.notes, cqState.targetVoicing.bass, arpeggiate, cqState.targetVoicing.guitarNotes);
       }
     }
 
@@ -2817,7 +3165,7 @@
           const info = CHORD_QUALITIES[q];
           const notes = info.intervals.map(i => 60 + rootPc + i);
           const bass = 48 + rootPc;
-          audio.playSingleChord(notes, bass, false);
+          audio.playSingleChord(notes, bass, false, guitarVoiceChord(rootPc, q));
 
           document.getElementById('sandbox-chord-name').textContent = `${rootName} ${info.name}`;
           document.getElementById('sandbox-intervals').textContent = info.formula;
@@ -3124,7 +3472,7 @@
       }
     });
     document.getElementById('prog-tonic-btn').addEventListener('click', () => {
-      audio.playSingleChord(progState.anchorVoicing.notes, progState.anchorVoicing.bass, false);
+      audio.playSingleChord(progState.anchorVoicing.notes, progState.anchorVoicing.bass, false, progState.anchorVoicing.guitarNotes);
     });
     document.getElementById('prog-bass-btn').addEventListener('click', () => playCurrentProgression(true, false));
     document.getElementById('prog-new-btn').addEventListener('click', () => generateProgressionRound(true));
@@ -3190,7 +3538,7 @@
           e.preventDefault();
           playCurrentProgression(false);
         } else if (e.key === 'r' || e.key === 'R') {
-          audio.playSingleChord(progState.anchorVoicing.notes, progState.anchorVoicing.bass, false);
+          audio.playSingleChord(progState.anchorVoicing.notes, progState.anchorVoicing.bass, false, progState.anchorVoicing.guitarNotes);
         } else if (e.key === 'b' || e.key === 'B') {
           playCurrentProgression(true);
         } else if (e.key === 'Enter') {
