@@ -233,10 +233,10 @@
     <section id="panel-progressions" class="tab-panel space-y-4">
       <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-4">
 
-        <!-- Level & Session Options -->
+        <!-- Level, Key & Session Options -->
         <div class="flex flex-wrap items-center justify-between gap-2.5 pb-3 border-b border-[var(--card-border)]">
           <div class="flex flex-wrap items-center gap-2">
-            <label class="flex items-center gap-2 text-xs">
+            <label class="flex items-center gap-1.5 text-xs">
               <span class="text-[var(--muted-foreground)] font-medium">Level</span>
               <select id="prog-level" class="rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] px-2.5 py-1.5 text-xs font-medium">
                 <option value="1">Lvl 1 · The Big Three (I, IV, V)</option>
@@ -246,6 +246,30 @@
                 <option value="5">Lvl 5 · Songwriter Twists (Borrowed bVII, iv, III, II)</option>
                 <option value="6">Lvl 6 · Jazz &amp; Neo-Soul 7ths</option>
               </select>
+            </label>
+
+            <label class="flex items-center gap-1.5 text-xs">
+              <span class="text-[var(--muted-foreground)] font-medium">Key</span>
+              <select id="prog-key" class="rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] px-2.5 py-1.5 text-xs font-medium">
+                <option value="random" selected>Random Key</option>
+                <option value="C">C</option>
+                <option value="Db">D♭</option>
+                <option value="D">D</option>
+                <option value="Eb">E♭</option>
+                <option value="E">E</option>
+                <option value="F">F</option>
+                <option value="F#">F♯</option>
+                <option value="G">G</option>
+                <option value="Ab">A♭</option>
+                <option value="A">A</option>
+                <option value="Bb">B♭</option>
+                <option value="B">B</option>
+              </select>
+            </label>
+
+            <label class="flex items-center gap-1.5 text-xs text-[var(--foreground)] font-medium select-none px-2.5 py-1.5 rounded-lg bg-[var(--secondary)] border border-[var(--border)]">
+              <input id="prog-repeat-bar" type="checkbox" checked class="accent-[var(--primary)]" />
+              <span>🔁 Repeat each bar until selected</span>
             </label>
 
             <label class="flex items-center gap-1.5 text-xs text-[var(--muted-foreground)] select-none px-2 py-1 rounded-lg bg-[var(--background)] border border-[var(--border)]">
@@ -268,8 +292,12 @@
         <div class="flex flex-wrap items-center gap-2">
           <button id="prog-play-btn" type="button" class="px-4 py-2 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] text-xs sm:text-sm font-medium flex items-center gap-2 hover:opacity-90">
             <span id="prog-play-icon">▶</span>
-            <span id="prog-play-label">Play Progression</span>
+            <span id="prog-play-label">Loop Bar 1</span>
             <span class="hidden sm:inline opacity-75 text-xs font-mono">[Space]</span>
+          </button>
+
+          <button id="prog-play-full-btn" type="button" class="px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--background)] text-xs sm:text-sm font-medium hover:bg-[var(--secondary)]" title="Hear all 4 bars in sequence">
+            ▶ Play All 4
           </button>
 
           <button id="prog-stop-btn" type="button" class="px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--background)] text-xs sm:text-sm font-medium hover:bg-[var(--secondary)]">
@@ -366,12 +394,26 @@
           <!-- Left: Progression List -->
           <div class="lg:col-span-5 space-y-2">
             <div class="flex items-center gap-2">
-              <select id="song-filter-genre" class="w-full rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] px-2.5 py-1.5 text-xs">
+              <select id="song-filter-genre" class="flex-1 min-w-0 rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] px-2.5 py-1.5 text-xs">
                 <option value="all">All Styles (16 Iconic Progressions)</option>
                 <option value="Pop">Pop &amp; Singer-Songwriter</option>
                 <option value="Rock">Rock &amp; Indie</option>
                 <option value="Minor">Minor &amp; Cinematic</option>
                 <option value="Jazz">Jazz, Soul &amp; R&amp;B</option>
+              </select>
+              <select id="song-key" aria-label="Song Key" class="rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] px-2.5 py-1.5 text-xs font-medium shrink-0">
+                <option value="C" selected>Key: C</option>
+                <option value="Db">Key: D♭</option>
+                <option value="D">Key: D</option>
+                <option value="Eb">Key: E♭</option>
+                <option value="E">Key: E</option>
+                <option value="F">Key: F</option>
+                <option value="F#">Key: F♯</option>
+                <option value="G">Key: G</option>
+                <option value="Ab">Key: A♭</option>
+                <option value="A">Key: A</option>
+                <option value="Bb">Key: B♭</option>
+                <option value="B">Key: B</option>
               </select>
             </div>
             <div id="song-list" class="space-y-1.5 max-h-[380px] overflow-y-auto pr-1"></div>
@@ -1707,6 +1749,7 @@
         const anchorVoicing = opts.anchorVoicing || voicings[0];
         const grooveStyle = opts.groove || this.groove;
         const bpm = opts.bpm || this.bpm;
+        const barOffset = opts.barOffset || 0;
         const stepDur = (60 / bpm) / 2; // 8th-note steps (8 steps per 4/4 bar)
         const totalSteps = voicings.length * 8;
 
@@ -1786,21 +1829,47 @@
           }
 
           if (sub % 2 === 0) {
-            visSink.push({ time: t, bar: barIdx, beat: sub / 2, voicing: v, isAnchor: false });
+            visSink.push({ time: t, bar: barIdx + barOffset, beat: sub / 2, voicing: v, isAnchor: false });
           }
         };
 
         // Use Compatibility WAV <audio> player ONLY when explicitly selected or AudioContext is missing
         if (this._useWavMode()) {
-          const wavEvs = [];
-          const visEvs = [];
-          const startStep = (playAnchor && !loop) ? -8 : 0;
-          let t = 0.02;
-          for (let s = startStep; s < totalSteps; s++) {
-            emitStep(s, t, wavEvs, visEvs);
-            t += stepDur;
+          const playMainWav = () => {
+            if (token !== this.playToken || !this.isPlaying) return;
+            const wavEvs = [];
+            const visEvs = [];
+            let t = 0.02;
+            for (let s = 0; s < totalSteps; s++) {
+              emitStep(s, t, wavEvs, visEvs);
+              t += stepDur;
+            }
+            this._playWavEvents(wavEvs, t, visEvs, loop);
+          };
+
+          if (playAnchor && loop) {
+            const anchorEvs = [];
+            const anchorVis = [];
+            let t = 0.02;
+            for (let s = -8; s < 0; s++) {
+              emitStep(s, t, anchorEvs, anchorVis);
+              t += stepDur;
+            }
+            this._playWavEvents(anchorEvs, t, anchorVis, false);
+            this.wavEl.onended = () => {
+              if (token === this.playToken && this.isPlaying) playMainWav();
+            };
+          } else {
+            const wavEvs = [];
+            const visEvs = [];
+            const startStep = playAnchor ? -8 : 0;
+            let t = 0.02;
+            for (let s = startStep; s < totalSteps; s++) {
+              emitStep(s, t, wavEvs, visEvs);
+              t += stepDur;
+            }
+            this._playWavEvents(wavEvs, t, visEvs, loop);
           }
-          this._playWavEvents(wavEvs, t, visEvs, loop);
           return;
         }
 
@@ -2005,10 +2074,45 @@
       playingBar: -1
     };
 
+    function isRepeatBarMode() {
+      const el = document.getElementById('prog-repeat-bar');
+      return el ? el.checked : true;
+    }
+
     function pickKey() {
-      const sel = document.getElementById('ctrl-key').value;
+      const sel = document.getElementById('prog-key').value || document.getElementById('ctrl-key').value;
       if (sel !== 'random') return sel;
       return KEY_IDS[Math.floor(Math.random() * KEY_IDS.length)];
+    }
+
+    function updateProgKeyBadge() {
+      const lvl = LEVELS[progState.level];
+      const keyObj = KEYS[progState.keyId];
+      document.getElementById('prog-key-badge').textContent = `Key: ${keyObj.label} ${lvl.mode === 'minor' ? 'Minor' : 'Major'}`;
+    }
+
+    function transposeCurrentRoundToKey(keyChoice) {
+      const wasPlaying = audio.isPlaying;
+      audio.stop();
+      progState.keyId = keyChoice === 'random'
+        ? KEY_IDS[Math.floor(Math.random() * KEY_IDS.length)]
+        : keyChoice;
+      const lvl = LEVELS[progState.level];
+      progState.voicings = buildProgressionVoicings(progState.progression, progState.keyId);
+      progState.anchorVoicing = buildProgressionVoicings([lvl.tonic], progState.keyId)[0];
+      progState.playingBar = -1;
+      updateProgKeyBadge();
+      renderProgSlots();
+      renderProgPads();
+      if (progState.checked) {
+        const v = progState.voicings[progState.selectedSlot] || progState.voicings[0];
+        renderPianoSVG('prog-piano-wrap', v.notes, v.bass, false);
+      }
+      if (wasPlaying && !progState.checked) {
+        playCurrentProgression(false, false);
+      } else {
+        updatePlayButtons(false);
+      }
     }
 
     function generateProgressionRound(autoPlay = false) {
@@ -2031,10 +2135,11 @@
       progState.checked = false;
       progState.playingBar = -1;
 
-      const keyObj = KEYS[progState.keyId];
-      document.getElementById('prog-key-badge').textContent = `Key: ${keyObj.label} ${lvl.mode === 'minor' ? 'Minor' : 'Major'}`;
+      updateProgKeyBadge();
       document.getElementById('prog-feedback').innerHTML = '';
-      document.getElementById('prog-status-text').textContent = 'Press Play to hear the 4-bar groove, then pick the chord for each bar.';
+      document.getElementById('prog-status-text').textContent = isRepeatBarMode()
+        ? 'Press Loop Bar 1 — each bar repeats until you pick its chord, then automatically advances.'
+        : 'Press Play to hear the 4-bar groove, then pick the chord for each bar.';
       document.getElementById('prog-keyboard-caption').textContent = 'Keys stay hidden while quizzing so your ear leads — revealed immediately after you check!';
 
       renderProgSlots();
@@ -2042,7 +2147,7 @@
       renderPianoSVG('prog-piano-wrap', [], null, true);
       updatePlayButtons(false);
 
-      if (autoPlay) playCurrentProgression(false);
+      if (autoPlay) playCurrentProgression(false, false);
     }
 
     function renderProgSlots() {
@@ -2074,15 +2179,19 @@
           ? (showLetters ? `${guess} <span class="text-xs font-normal text-[var(--muted-foreground)]">(${getChordData(guess, progState.keyId).letter})</span>` : guess)
           : `<span class="text-[var(--muted-foreground)] font-normal">?</span>`;
 
+        const activeHint = isRepeatBarMode()
+          ? (isPlaying ? '🔁 Repeating bar ' + (idx + 1) : 'Active · pick a chord')
+          : 'Listening for bar ' + (idx + 1);
+
         const revealedSub = progState.checked
           ? `<div class="text-xs text-[var(--muted-foreground)] mt-1">${actualInfo.letter} · ${actualInfo.fn}</div>`
-          : `<div class="text-xs text-[var(--muted-foreground)] mt-1">${isSelected ? 'Listening for bar ' + (idx + 1) : 'Click to select / hear'}</div>`;
+          : `<div class="text-xs text-[var(--muted-foreground)] mt-1">${isSelected ? activeHint : (isRepeatBarMode() ? 'Tap to repeat bar ' + (idx + 1) : 'Click to select / hear')}</div>`;
 
         return `
           <button type="button" data-slot="${idx}" class="prog-slot text-left rounded-xl border-2 p-3 transition-all ${borderClass} ${isPlaying ? 'slot-playing' : ''}">
             <div class="flex items-center justify-between gap-1 text-xs text-[var(--muted-foreground)]">
               <span class="font-mono">Bar ${idx + 1}</span>
-              ${statusBadge || '<span class="opacity-70">🔊</span>'}
+              ${statusBadge || (isPlaying && isRepeatBarMode() ? '<span>🔁</span>' : '<span class="opacity-70">🔊</span>')}
             </div>
             <div class="text-lg sm:text-xl font-bold tracking-tight mt-1">${displayChord}</div>
             ${revealedSub}
@@ -2095,11 +2204,15 @@
           const idx = Number(btn.dataset.slot);
           progState.selectedSlot = idx;
           renderProgSlots();
-          // Audition this specific bar!
-          const v = progState.voicings[idx];
-          audio.playSingleChord(v.notes, v.bass, false);
-          if (progState.checked) {
-            renderPianoSVG('prog-piano-wrap', v.notes, v.bass, false);
+          updatePlayButtons(audio.isPlaying, false);
+          if (!progState.checked && isRepeatBarMode()) {
+            playBarLoop(idx, { bassOnly: false, playAnchor: false });
+          } else {
+            const v = progState.voicings[idx];
+            audio.playSingleChord(v.notes, v.bass, false);
+            if (progState.checked) {
+              renderPianoSVG('prog-piano-wrap', v.notes, v.bass, false);
+            }
           }
         });
       });
@@ -2142,27 +2255,85 @@
       });
     }
 
+    function playBarLoop(slotIdx, opts = {}) {
+      const bassOnly = !!opts.bassOnly;
+      const playAnchor = !!opts.playAnchor;
+      const v = progState.voicings[slotIdx];
+      if (!v) return;
+
+      progState.selectedSlot = slotIdx;
+      updatePlayButtons(true, bassOnly);
+      document.getElementById('prog-status-text').textContent = bassOnly
+        ? `Repeating Bar ${slotIdx + 1} bassline — listen for the root note relative to home.`
+        : (playAnchor
+            ? `Playing tonic anchor, then repeating Bar ${slotIdx + 1} until you pick a chord…`
+            : `Repeating Bar ${slotIdx + 1} — select a chord pad to advance${slotIdx < progState.progression.length - 1 ? ' to Bar ' + (slotIdx + 2) : ''}.`);
+
+      audio.onStepVisual = (ev) => {
+        progState.playingBar = ev.isAnchor ? -1 : ev.bar;
+        updateBeatDots(ev.beat);
+        renderProgSlots();
+      };
+      audio.onSequenceEnd = () => {
+        progState.playingBar = -1;
+        updateBeatDots(-1);
+        renderProgSlots();
+        updatePlayButtons(false);
+      };
+
+      audio.playProgression([v], {
+        loop: true,
+        bassOnly,
+        playAnchor,
+        anchorVoicing: progState.anchorVoicing,
+        barOffset: slotIdx
+      });
+    }
+
     function selectChordForSlot(deg) {
       if (progState.checked) return;
       progState.guesses[progState.selectedSlot] = deg;
-      // Advance to next empty slot
+
+      // Find next empty bar
       const nextEmpty = progState.guesses.findIndex((g, i) => i > progState.selectedSlot && g === null);
-      if (nextEmpty !== -1) {
-        progState.selectedSlot = nextEmpty;
+      const anyEmpty = nextEmpty !== -1 ? nextEmpty : progState.guesses.findIndex(g => g === null);
+
+      if (anyEmpty !== -1) {
+        progState.selectedSlot = anyEmpty;
+        renderProgSlots();
+        if (isRepeatBarMode()) {
+          // Immediately transition the bar loop to the next bar!
+          playBarLoop(anyEmpty, { bassOnly: false, playAnchor: false });
+        }
       } else {
-        const anyEmpty = progState.guesses.findIndex(g => g === null);
-        if (anyEmpty !== -1) progState.selectedSlot = anyEmpty;
-        else if (progState.selectedSlot < progState.guesses.length - 1) progState.selectedSlot++;
+        // All 4 bars filled!
+        if (isRepeatBarMode() && audio.isPlaying) {
+          audio.stop();
+          progState.playingBar = -1;
+          updateBeatDots(-1);
+          updatePlayButtons(false);
+        }
+        renderProgSlots();
+        document.getElementById('prog-status-text').textContent = 'All 4 bars selected! Tap Check Answer, or tap any bar to repeat it again.';
       }
-      renderProgSlots();
     }
 
-    function playCurrentProgression(bassOnly = false) {
+    function playCurrentProgression(bassOnly = false, forceFull = false) {
       const playAnchor = !bassOnly && document.getElementById('prog-play-anchor').checked;
+
+      // In Repeat-Bar mode (unless user clicked "Play All 4" or round is already checked), loop the active bar
+      if (isRepeatBarMode() && !forceFull && !progState.checked) {
+        playBarLoop(progState.selectedSlot, {
+          bassOnly,
+          playAnchor: playAnchor && progState.selectedSlot === 0
+        });
+        return;
+      }
+
       updatePlayButtons(true, bassOnly);
       document.getElementById('prog-status-text').textContent = bassOnly
         ? 'Playing isolated bassline — listen for whether the root steps up, steps down, or leaps.'
-        : (playAnchor ? 'Playing tonic anchor bar, then your 4-chord progression…' : 'Playing 4-chord progression…');
+        : (playAnchor ? 'Playing tonic anchor bar, then all 4 chords…' : 'Playing all 4 chords in sequence…');
 
       audio.onStepVisual = (ev) => {
         progState.playingBar = ev.isAnchor ? -1 : ev.bar;
@@ -2178,7 +2349,9 @@
         renderProgSlots();
         updatePlayButtons(false);
         if (!progState.checked) {
-          document.getElementById('prog-status-text').textContent = 'Select the 4 chords in order, or press Space to replay.';
+          document.getElementById('prog-status-text').textContent = isRepeatBarMode()
+            ? `Tap Loop Bar ${progState.selectedSlot + 1} (or any bar) to repeat a single chord.`
+            : 'Select the 4 chords in order, or press Space to replay.';
         }
       };
 
@@ -2201,12 +2374,13 @@
     function updatePlayButtons(playing, bassOnly = false) {
       const icon = document.getElementById('prog-play-icon');
       const label = document.getElementById('prog-play-label');
+      const repeatMode = isRepeatBarMode() && !progState.checked;
       if (playing && !bassOnly) {
-        icon.textContent = '↻';
-        label.textContent = 'Replay';
+        icon.textContent = repeatMode ? '🔁' : '↻';
+        label.textContent = repeatMode ? `Looping Bar ${progState.selectedSlot + 1}` : 'Replay';
       } else {
         icon.textContent = '▶';
-        label.textContent = 'Play Progression';
+        label.textContent = repeatMode ? `Loop Bar ${progState.selectedSlot + 1}` : 'Play Progression';
       }
     }
 
@@ -2221,7 +2395,12 @@
         return;
       }
 
+      audio.stop();
+      progState.playingBar = -1;
+      updateBeatDots(-1);
       progState.checked = true;
+      updatePlayButtons(false);
+
       let correctCount = 0;
       if (!revealOnly) {
         progState.progression.forEach((actual, idx) => {
@@ -2329,7 +2508,8 @@
     function selectStudySong(id) {
       songState.selectedSongId = id;
       const song = SONG_LIBRARY.find(s => s.id === id) || SONG_LIBRARY[0];
-      const keyCtrl = document.getElementById('ctrl-key').value;
+      const songKeyEl = document.getElementById('song-key');
+      const keyCtrl = songKeyEl ? songKeyEl.value : document.getElementById('ctrl-key').value;
       songState.studyKeyId = keyCtrl === 'random' ? 'C' : keyCtrl;
       songState.studyVoicings = buildProgressionVoicings(song.chords, songState.studyKeyId);
       songState.studyPlayingBar = -1;
@@ -2876,9 +3056,25 @@
     document.getElementById('ctrl-audio-mode').addEventListener('change', e => {
       audio.setAudioMode(e.target.value);
     });
-    document.getElementById('ctrl-key').addEventListener('change', () => {
-      if (activeTab === 'progressions') generateProgressionRound(false);
-      if (activeTab === 'songs' && songState.subMode === 'study') selectStudySong(songState.selectedSongId);
+    function syncKeySelectors(val) {
+      const ctrlKey = document.getElementById('ctrl-key');
+      const progKey = document.getElementById('prog-key');
+      const songKey = document.getElementById('song-key');
+      if (ctrlKey && ctrlKey.value !== val) ctrlKey.value = val;
+      if (progKey && progKey.value !== val) progKey.value = val;
+      if (songKey && val !== 'random' && songKey.value !== val) songKey.value = val;
+    }
+
+    document.getElementById('ctrl-key').addEventListener('change', e => {
+      const val = e.target.value;
+      syncKeySelectors(val);
+      if (activeTab === 'progressions') transposeCurrentRoundToKey(val);
+      if (activeTab === 'songs' && songState.subMode === 'study') {
+        const wasPlaying = audio.isPlaying;
+        audio.stop();
+        selectStudySong(songState.selectedSongId);
+        if (wasPlaying) startStudyLoop();
+      }
     });
     document.getElementById('ctrl-bpm').addEventListener('input', e => {
       audio.bpm = Number(e.target.value);
@@ -2892,11 +3088,29 @@
 
     // Tab 1 events
     document.getElementById('prog-level').addEventListener('change', () => generateProgressionRound(false));
+    document.getElementById('prog-key').addEventListener('change', e => {
+      const val = e.target.value;
+      syncKeySelectors(val);
+      transposeCurrentRoundToKey(val);
+    });
+    document.getElementById('prog-repeat-bar').addEventListener('change', () => {
+      audio.stop();
+      progState.playingBar = -1;
+      updateBeatDots(-1);
+      renderProgSlots();
+      updatePlayButtons(false);
+      if (!progState.checked) {
+        document.getElementById('prog-status-text').textContent = isRepeatBarMode()
+          ? `Repeat-bar mode ON — tap Loop Bar ${progState.selectedSlot + 1} to repeat each bar until you pick a chord.`
+          : 'Repeat-bar mode OFF — press Play Progression to hear all 4 bars in sequence.';
+      }
+    });
     document.getElementById('prog-show-names').addEventListener('change', () => {
       renderProgSlots();
       renderProgPads();
     });
-    document.getElementById('prog-play-btn').addEventListener('click', () => playCurrentProgression(false));
+    document.getElementById('prog-play-btn').addEventListener('click', () => playCurrentProgression(false, false));
+    document.getElementById('prog-play-full-btn').addEventListener('click', () => playCurrentProgression(false, true));
     document.getElementById('prog-stop-btn').addEventListener('click', () => {
       audio.stop();
       progState.playingBar = -1;
@@ -2904,19 +3118,27 @@
       renderProgSlots();
       updatePlayButtons(false);
       if (!progState.checked) {
-        document.getElementById('prog-status-text').textContent = 'Playback stopped. Select the 4 chords in order, or press Space to replay.';
+        document.getElementById('prog-status-text').textContent = isRepeatBarMode()
+          ? `Stopped. Tap Loop Bar ${progState.selectedSlot + 1} (or any bar) to keep listening.`
+          : 'Playback stopped. Select the 4 chords in order, or press Space to replay.';
       }
     });
     document.getElementById('prog-tonic-btn').addEventListener('click', () => {
       audio.playSingleChord(progState.anchorVoicing.notes, progState.anchorVoicing.bass, false);
     });
-    document.getElementById('prog-bass-btn').addEventListener('click', () => playCurrentProgression(true));
+    document.getElementById('prog-bass-btn').addEventListener('click', () => playCurrentProgression(true, false));
     document.getElementById('prog-new-btn').addEventListener('click', () => generateProgressionRound(true));
     document.getElementById('prog-clear-btn').addEventListener('click', () => {
       if (progState.checked) return;
+      const wasPlaying = audio.isPlaying;
       progState.guesses = progState.progression.map(() => null);
       progState.selectedSlot = 0;
       renderProgSlots();
+      if (wasPlaying && isRepeatBarMode()) {
+        playBarLoop(0, { bassOnly: false, playAnchor: false });
+      } else {
+        updatePlayButtons(wasPlaying, false);
+      }
     });
     document.getElementById('prog-check-btn').addEventListener('click', () => checkProgressionAnswer(false));
     document.getElementById('prog-reveal-btn').addEventListener('click', () => checkProgressionAnswer(true));
@@ -2925,6 +3147,14 @@
     document.getElementById('song-mode-study').addEventListener('click', () => setSongSubMode('study'));
     document.getElementById('song-mode-quiz').addEventListener('click', () => setSongSubMode('quiz'));
     document.getElementById('song-filter-genre').addEventListener('change', renderSongList);
+    document.getElementById('song-key').addEventListener('change', e => {
+      const val = e.target.value;
+      syncKeySelectors(val);
+      const wasPlaying = audio.isPlaying;
+      audio.stop();
+      selectStudySong(songState.selectedSongId);
+      if (wasPlaying) startStudyLoop();
+    });
     document.getElementById('study-play-btn').addEventListener('click', startStudyLoop);
     document.getElementById('study-stop-btn').addEventListener('click', () => {
       audio.stop();
